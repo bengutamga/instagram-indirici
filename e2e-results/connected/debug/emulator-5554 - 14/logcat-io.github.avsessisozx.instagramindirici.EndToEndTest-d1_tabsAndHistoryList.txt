@@ -1,0 +1,70 @@
+12-12 17:00:03.853  4519  4541 I TestRunner: started: d1_tabsAndHistoryList(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 17:00:03.938   524   541 W ziparchive: Unable to open '/data/app/~~nsc-y3i-eh_olnc34r7kTA==/io.github.avsessisozx.instagramindirici.test-BzJWhR0YgWOe85Yl_76APw==/base.dm': No such file or directory
+12-12 17:00:03.941  4519  4541 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:00:03.943   524   541 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +266ms
+12-12 17:00:03.964   838   883 D SplashScreenView: Build android.window.SplashScreenView{b99a2ac V.E...... ......ID 0,0-0,0}
+12-12 17:00:03.964   838   883 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:00:03.964   838   883 D SplashScreenView: Branding: view: android.view.View{d02db75 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:00:03.969   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:00:03.977   838   882 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@c210e4c
+12-12 17:00:03.978   524   537 W InputManager-JNI: Input channel object '401e608 Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 17:00:03.991  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@27f61f3 in: PRE_ON_CREATE
+12-12 17:00:03.995  4519  4519 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 17:00:04.012  4519  4519 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 17:00:04.024  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@27f61f3 in: CREATED
+12-12 17:00:04.024  4519  4519 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@27f61f3
+12-12 17:00:04.025  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@27f61f3 in: STARTED
+12-12 17:00:04.026  4519  4519 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@27f61f3
+12-12 17:00:04.026  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@27f61f3 in: RESUMED
+12-12 17:00:04.026  4519  4519 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@27f61f3
+12-12 17:00:04.035   838   907 D EGL_emulation: app_time_stats: avg=1378.88ms min=47.59ms max=2710.17ms count=2
+12-12 17:00:04.112   524   541 W ziparchive: Unable to open '/data/app/~~UzsO3VnCA9pwpCjGoiYQag==/io.github.avsessisozx.instagramindirici-yHBRP4I8ESs08MiDYVg_4g==/base.dm': No such file or directory
+12-12 17:00:04.112   524   541 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +162ms
+12-12 17:00:04.123   838   882 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@b543d98
+12-12 17:00:04.125   524  3454 W InputManager-JNI: Input channel object '1435b98 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 17:00:04.128  5001  5001 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@365d6f5
+12-12 17:00:04.130   524  3454 W InputManager-JNI: Input channel object '522676 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 17:00:04.134   524  1765 I ImeTracker: io.github.avsessisozx.instagramindirici:3f345e7d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 17:00:04.134   524  1765 I ImeTracker: io.github.avsessisozx.instagramindirici:3f345e7d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:04.140  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 17:00:04.147  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 17:00:04.147  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 17:00:04.147  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 17:00:04.150  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 17:00:04.210   335  6145 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 17:00:04.212   335  6146 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:00:04.212   335  6146 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa2e626d490
+12-12 17:00:04.213   335  6146 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:00:04.215   335  6147 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:00:04.215   335  6147 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa2e6271030
+12-12 17:00:04.215   335  6147 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:00:04.471  5523  5523 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-12 17:00:05.678  4519  4584 D EGL_emulation: app_time_stats: avg=222.33ms min=5.16ms max=1241.05ms count=7
+12-12 17:00:05.937  1637  5838 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:00:05.944  1637  5838 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/20_gecmis_sekmesi.png. Uid: 10192
+12-12 17:00:05.961  5523  5895 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+12-12 17:00:05.970  5523  5585 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 180 [CONTEXT service_id=218 ]
+12-12 17:00:07.493  1637  5838 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:00:07.499  1637  5838 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/21_ayarlar_sekmesi.png. Uid: 10192
+12-12 17:00:07.518  5523  5674 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-12 17:00:07.524   838   883 D SplashScreenView: Build android.window.SplashScreenView{63f535b V.E...... ......ID 0,0-0,0}
+12-12 17:00:07.524   838   883 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:00:07.524   838   883 D SplashScreenView: Branding: view: android.view.View{7be67f8 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:00:07.525  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@27f61f3 in: PAUSED
+12-12 17:00:07.525  4519  4519 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@27f61f3
+12-12 17:00:07.536   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:00:07.556  5523  5585 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 43 uptime_millis: 43 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-12 17:00:07.580  5001  5018 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 17:00:07.584  4519  4584 D EGL_emulation: app_time_stats: avg=112.08ms min=13.56ms max=1516.91ms count=17
+12-12 17:00:07.736   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:00:07.744   524  1650 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 17:00:07.745  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:07.745  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-12 17:00:07.745  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:07.746  1111  2181 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=37, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@3079813
+12-12 17:00:07.747  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@27f61f3 in: STOPPED
+12-12 17:00:07.748  4519  4519 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@27f61f3
+12-12 17:00:07.752  4519  4519 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 17:00:07.754  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@27f61f3 in: DESTROYED
+12-12 17:00:07.754  4519  4519 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 17:00:07.755  4519  4541 I TestRunner: finished: d1_tabsAndHistoryList(io.github.avsessisozx.instagramindirici.EndToEndTest)

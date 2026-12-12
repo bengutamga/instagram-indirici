@@ -1,0 +1,107 @@
+12-12 16:58:27.861  4519  4541 I TestRunner: started: posts(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:58:27.865  1921  3719 I GservicesProvider: main update completed
+12-12 16:58:27.885  1749  1749 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task UPDATE_GSERVICES_CONFIG.
+12-12 16:58:27.889  1749  2643 I A       : Updating Gservices keys
+12-12 16:58:27.932  1415  4470 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+12-12 16:58:27.932  1415  4470 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-12 16:58:27.934  1415  4470 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-12 16:58:27.935  1462  3211 I GmsModuleFndr: Beginning GMS chimera module scan
+12-12 16:58:27.939  1462  3211 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-12 16:58:27.953  1415  4469 I Herrevad: [289] aqwl.a: updateListenState
+12-12 16:58:27.956  1462  3211 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
+12-12 16:58:27.956  1462  3211 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+12-12 16:58:27.957  1462  3211 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+12-12 16:58:27.957  1462  3211 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
+12-12 16:58:27.957  1462  3211 I ModuleSetMgr: Download of container feature dck_management is disabled.
+12-12 16:58:27.957  1462  3211 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+12-12 16:58:27.957  1462  3211 I ModuleSetMgr: Download of container feature enterprise is disabled.
+12-12 16:58:27.957  1462  3211 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+12-12 16:58:27.957  1462  3211 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+12-12 16:58:27.958  1462  3211 I ModuleSetMgr: Download of container feature game_platform is disabled.
+12-12 16:58:27.958  1462  3211 I ModuleSetMgr: Download of container feature games is disabled.
+12-12 16:58:27.958  1462  3211 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+12-12 16:58:27.959  1462  3211 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+12-12 16:58:27.959  1462  3211 I ModuleSetMgr: Download of container feature homegraph is disabled.
+12-12 16:58:27.959  1462  3211 I ModuleSetMgr: Download of container feature magictether is disabled.
+12-12 16:58:27.959  1462  3211 I ModuleSetMgr: Download of container feature maps_core is disabled.
+12-12 16:58:27.960  1462  3211 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+12-12 16:58:27.960  1462  3211 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+12-12 16:58:27.961  1462  3211 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-12 16:58:27.961  1462  3211 I ModuleSetMgr: Download of container feature payse is disabled.
+12-12 16:58:27.961  1462  3211 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-12 16:58:27.961  1462  3211 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+12-12 16:58:27.961  1462  3211 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-12 16:58:27.961  1462  3211 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+12-12 16:58:27.961  1462  3211 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+12-12 16:58:27.962  1462  3211 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+12-12 16:58:27.962  1462  3211 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+12-12 16:58:27.963  1462  3211 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+12-12 16:58:27.963  1462  3211 I ModuleSetMgr: Download of container feature vision.face is disabled.
+12-12 16:58:27.963  1462  3211 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+12-12 16:58:27.963  1462  3211 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+12-12 16:58:27.979  1462  3211 I ModuleSetMgr: Pending container module APKs: []
+12-12 16:58:27.979  1462  3211 I ModuleSetMgr: Pending non-container module APKs: []
+12-12 16:58:27.996  1462  3986 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-12 16:58:28.017  1462  1462 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.wallet.service.BIND pkg=com.google.android.gms }
+12-12 16:58:28.027  1462  3959 I SyncIntentOperation: Handling the intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-12 16:58:28.029   524  2479 D CleanupManager: Storing serial number for user 0.
+12-12 16:58:28.034  1462  3524 I DynamiteModule: Considering local module com.google.android.gms.flags:3 and remote module com.google.android.gms.flags:3
+12-12 16:58:28.034  1462  3524 I DynamiteModule: Selected local version of com.google.android.gms.flags
+12-12 16:58:28.036  1415  3458 W VerdictProvider: response is invalid [4] [CONTEXT service_id=257 ]
+12-12 16:58:28.067  1462  3986 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 82707.
+12-12 16:58:28.078  1462  4419 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Initializing auth_folsom
+12-12 16:58:28.083  1462  4419 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.FolsomPublicKeyUpdateService.
+12-12 16:58:28.086  1462  4419 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Enabling com.google.android.gms.auth.folsom.service.GcmReceiverService.
+12-12 16:58:28.090   524  3229 I RecoverableKeyStoreMgr: Initialized secret types.
+12-12 16:58:28.107  1462  3518 I GCM-GMS : Scheduling task to register GMS
+12-12 16:58:28.108  1462  3431 I AccountSeedingPrefetchI: AccountSeedingPrefetchInit intent operation started. [CONTEXT service_id=42 ]
+12-12 16:58:28.115  1647  2970 W ogle.android.as: Long monitor contention with owner aiai-min-shared-0 (2049) at java.lang.Object erb.b()(PG:2) waiters=0 in java.lang.Object erb.b() for 818ms
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:2676)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at cjj.c(PG:7)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at cju.g(PG:8)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at cju.i(Unknown Source:3)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at cju.h(PG:2)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at cjv.a(PG:3)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at dgq.run(PG:41)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at dgq.run(PG:69)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at dgq.run(PG:67)
+12-12 16:58:28.122  1647  2049 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:58:28.169  1462  4419 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Setting vault handle
+12-12 16:58:28.179   524  3456 I RecoverableKeyStoreMgr: Initialized server params.
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: Error reading snapshot for 10131 from disk
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10131.xml: open failed: ENOENT (No such file or directory)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.readFromDisk(RecoverySnapshotStorage.java:152)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.get(RecoverySnapshotStorage.java:104)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.RecoverableKeyStoreManager.getKeyChainSnapshot(RecoverableKeyStoreManager.java:369)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at com.android.server.locksettings.LockSettingsService.getKeyChainSnapshot(LockSettingsService.java:2494)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:838)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-12 16:58:28.181   524  3456 E RecoverySnapshotStorage: 	... 8 more
+12-12 16:58:28.187   524  2689 I RecoverySnapshotLstnrs: Registered listener for agent with uid 10131
+12-12 16:58:28.191  1462  3431 I MobileDataHub: Scheduling periodic tasks
+12-12 16:58:28.198   335  4563 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-12 16:58:28.203   335  4564 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:58:28.203   335  4564 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa256264190
+12-12 16:58:28.203   335  4564 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-12 16:58:28.204   335  4565 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:58:28.204   335  4565 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa1f626e170
+12-12 16:58:28.205   335  4565 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-12 16:58:28.207  1462  4419 D TrafficStats: tagSocket(173) with statsTag=0x30004800, statsUid=-1
+12-12 16:58:28.216  1462  3431 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-12 16:58:28.237  1462  3431 I MS_Utils: version of com.google.android.apps.maps = 1066937505
+12-12 16:58:28.237  4519  4541 I TestRunner: finished: posts(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

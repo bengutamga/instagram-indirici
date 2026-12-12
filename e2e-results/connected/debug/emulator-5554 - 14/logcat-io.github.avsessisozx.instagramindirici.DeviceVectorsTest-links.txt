@@ -1,0 +1,14 @@
+12-12 16:58:27.800  4519  4541 I TestRunner: started: links(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:58:27.846  4049  4077 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10131; state: ENABLED
+12-12 16:58:27.847  1749  4275 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10132; state: ENABLED
+12-12 16:58:27.848  3235  3247 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10131; state: ENABLED
+12-12 16:58:27.848  1638  3954 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10132; state: ENABLED
+12-12 16:58:27.849  3815  3843 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10118; state: ENABLED
+12-12 16:58:27.850  1733  3941 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10156; state: ENABLED
+12-12 16:58:27.852  4029  4058 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10130; state: ENABLED
+12-12 16:58:27.852  2315  2393 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10125; state: ENABLED
+12-12 16:58:27.853  2893  4280 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10128; state: ENABLED
+12-12 16:58:27.854  2627  4281 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10150; state: ENABLED
+12-12 16:58:27.855  1548  1603 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10120; state: ENABLED
+12-12 16:58:27.856  1761  3012 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10139; state: ENABLED
+12-12 16:58:27.859  4519  4541 I TestRunner: finished: links(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

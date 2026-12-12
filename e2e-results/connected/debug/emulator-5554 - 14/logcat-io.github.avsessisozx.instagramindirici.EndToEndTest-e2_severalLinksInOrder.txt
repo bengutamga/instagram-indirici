@@ -1,0 +1,345 @@
+12-12 17:00:26.665  4519  4541 I TestRunner: started: e2_severalLinksInOrder(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 17:00:26.677  1749  2418 I A       : Using proto config with mendel
+12-12 17:00:26.683   838   907 D EGL_emulation: app_time_stats: avg=834.78ms min=47.05ms max=2258.13ms count=3
+12-12 17:00:26.695   524   596 I ImeTracker: com.google.android.apps.nexuslauncher:cbf87904: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 17:00:26.695   524   596 I ImeTracker: com.google.android.apps.nexuslauncher:cbf87904: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:26.697  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 17:00:26.700  4519  4541 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:00:26.701  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 17:00:26.701  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-12 17:00:26.701  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 17:00:26.712  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 17:00:26.724  5523  6220 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 133 uptime_millis: 133 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+12-12 17:00:26.733   838   883 D SplashScreenView: Build android.window.SplashScreenView{2c4f3a5 V.E...... ......ID 0,0-0,0}
+12-12 17:00:26.733   838   883 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:00:26.733   838   883 D SplashScreenView: Branding: view: android.view.View{6b6337a G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:00:26.766  1111  1111 D SearchTargetUtil:  query= size=15
+12-12 17:00:26.766  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new endgame zone world warcraft,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=new endgame zone world warcraft searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f44b1fe6-3ac9-4fb1-8fc2-de92855d99dc
+12-12 17:00:26.766  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=android auto update,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=android auto update searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 368c6e73-a415-4957-91d9-36534d60f551
+12-12 17:00:26.766  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=chilly water brewing company,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=chilly water brewing company searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e03c80be-b902-422d-a184-25d989141953
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=sophie cunningham free agency,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=sophie cunningham free agency searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4bae365d-5221-41ea-9f59-6e507046a559
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=brooklyn chef subway attack,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=brooklyn chef subway attack searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f07e4b09-0f02-4ced-b6d4-3b37deb094c4
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=snow storm weather forecast,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=snow storm weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5de2f883-7d58-48ae-a350-4a98f9085514
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa probe solar system edge,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=nasa probe solar system edge searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 1297a8d0-b8c3-4f71-97a3-20aff3caa59b
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=covid variants,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=covid variants searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 70c64490-afd0-4167-8051-6d283e2cced6
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nintendo switch weekly game updates,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=nintendo switch weekly game updates searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f9b8ccf7-c82f-42e4-9307-0dd4928ba26a
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=college football playoff bracket 2026,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=college football playoff bracket 2026 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a5b2292a-fa17-439a-bad4-73f050dc85e0
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=boil water advisory,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=boil water advisory searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4935c58a-f996-4970-82ac-161225230f2e
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=injustice 3 game,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=injustice 3 game searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 2410b249-3e1e-45c7-917c-14bab8e063b8
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nutribullet blenders recalled,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=nutribullet blenders recalled searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 346e50e8-a8eb-4d90-bb12-209eb2ead552
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=justin timberlake documentary,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=justin timberlake documentary searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e35e99a2-7672-49fe-bb72-931c9a329044
+12-12 17:00:26.767  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=falun gong shen yun,group_id=web114348,response_id=51ff194d-a148-432a-ba37-b7583a66fec2,support_query_builder=false,} searchAction=falun gong shen yun searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: bdbfd499-8f11-4980-aa02-0dbd9f950cf0
+12-12 17:00:26.768  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@8eb7127 in: PRE_ON_CREATE
+12-12 17:00:26.768  4519  4519 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 17:00:26.787  4519  4519 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 17:00:26.811  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@8eb7127 in: CREATED
+12-12 17:00:26.811  4519  4519 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@8eb7127
+12-12 17:00:26.813  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@8eb7127 in: STARTED
+12-12 17:00:26.813  4519  4519 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@8eb7127
+12-12 17:00:26.815  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@8eb7127 in: RESUMED
+12-12 17:00:26.815  4519  4519 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@8eb7127
+12-12 17:00:26.914   524   541 W ziparchive: Unable to open '/data/app/~~UzsO3VnCA9pwpCjGoiYQag==/io.github.avsessisozx.instagramindirici-yHBRP4I8ESs08MiDYVg_4g==/base.dm': No such file or directory
+12-12 17:00:26.915   524   541 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +196ms
+12-12 17:00:26.926   838   882 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@fada434
+12-12 17:00:26.927   524   596 W InputManager-JNI: Input channel object '9367510 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 17:00:26.932  5001  5001 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@33d4c87
+12-12 17:00:26.937   524  2208 W InputManager-JNI: Input channel object '3b1786f io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 17:00:26.941  1111  1111 D TaplTarget: sendStateEventToTest: 0
+12-12 17:00:26.943  1111  2181 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 17:00:26.946  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:26.946  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-12 17:00:26.946  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:26.949  1111  1159 I ImeTracker: com.google.android.apps.nexuslauncher:73e34d07: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 17:00:26.951  1111  1132 I IPCThreadState: oneway function results for code 2 on binder at 0x747c05b960b0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 17:00:26.952   524  2208 I ImeTracker: com.google.android.apps.nexuslauncher:73e34d07: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:26.961  1749  3030 I PBSessionCacheImpl: Deleted sessionId[7693980442587413] from persistence.
+12-12 17:00:26.963  1111  1159 I ImeTracker: com.google.android.apps.nexuslauncher:883ff85c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 17:00:26.968   524  1404 I ImeTracker: com.google.android.apps.nexuslauncher:883ff85c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:26.972  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:26.977   524  2208 I ImeTracker: io.github.avsessisozx.instagramindirici:cf7391c0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 17:00:26.977   524  2208 I ImeTracker: io.github.avsessisozx.instagramindirici:cf7391c0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:26.978  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 17:00:26.978  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 17:00:26.978  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 17:00:26.978  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 17:00:26.979  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 17:00:27.038   335  6233 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 17:00:27.039   335  6234 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:00:27.039   335  6234 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa2e626d490
+12-12 17:00:27.039   335  6234 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:00:27.041   335  6235 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:00:27.042   335  6235 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa2e6271030
+12-12 17:00:27.042   335  6235 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:00:28.479  4519  4584 D EGL_emulation: app_time_stats: avg=222.80ms min=7.80ms max=1203.67ms count=7
+12-12 17:00:28.758  1637  5838 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:00:28.763  1637  5838 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/25_coklu_link.png. Uid: 10192
+12-12 17:00:28.774  5523  5585 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+12-12 17:00:28.776  5523  6219 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+12-12 17:00:28.798   524  2208 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 17:00:28.816  5523  6220 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+12-12 17:00:28.821  5523  6219 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 10 uptime_millis: 10 exec_start_elapsed_seconds: 203 [CONTEXT service_id=218 ]
+12-12 17:00:29.000  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:29.000  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:29.007   838   907 D EGL_emulation: app_time_stats: avg=579.64ms min=8.69ms max=2147.67ms count=4
+12-12 17:00:29.009  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:29.009  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:29.028   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:29.032   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:29.253   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:29.262   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:29.593  4519  4584 D EGL_emulation: app_time_stats: avg=55.66ms min=13.37ms max=371.47ms count=20
+12-12 17:00:30.029  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:30.030  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:30.040   838   907 D EGL_emulation: app_time_stats: avg=172.13ms min=10.55ms max=748.27ms count=6
+12-12 17:00:30.257   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:30.258   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:30.366  5607  6222 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-12 17:00:30.377  5607  6222 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-12 17:00:30.382  5607  6222 I GmsDebugLogger: [73] 1801
+12-12 17:00:30.384  5607  6222 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-12 17:00:30.384  5607  6222 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-12 17:00:30.387  5607  6222 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-12 17:00:30.387  5607  6222 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-12 17:00:30.390  5607  6221 W Vision  : Request for optional module download of ocr failed. Request again.
+12-12 17:00:30.390  5607  6221 W Vision  : Would have logged:
+12-12 17:00:30.390  5607  6221 W Vision  : # dsae@37884fe7
+12-12 17:00:30.390  5607  6221 I Vision  : Schedule retrying download ocr at 205031 with backoff 40 seconds
+12-12 17:00:30.677  4519  4584 D EGL_emulation: app_time_stats: avg=60.22ms min=14.85ms max=611.94ms count=18
+12-12 17:00:31.032  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:31.032  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:31.041  4519  4854 D TrafficStats: tagSocket(200) with statsTag=0xffffffff, statsUid=-1
+12-12 17:00:31.243   838   907 D EGL_emulation: app_time_stats: avg=300.64ms min=49.14ms max=748.20ms count=4
+12-12 17:00:31.253   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:31.257   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:31.893  4519  4584 D EGL_emulation: app_time_stats: avg=405.27ms min=83.64ms max=611.78ms count=3
+12-12 17:00:32.035  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:32.035  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:32.260   838   907 D EGL_emulation: app_time_stats: avg=339.01ms min=50.32ms max=764.20ms count=3
+12-12 17:00:32.270   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:32.272   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:33.039  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:33.039  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:33.110  4519  4584 D EGL_emulation: app_time_stats: avg=608.05ms min=601.19ms max=614.90ms count=2
+12-12 17:00:33.270   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:33.272   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:33.309   838   907 D EGL_emulation: app_time_stats: avg=262.14ms min=47.54ms max=748.80ms count=4
+12-12 17:00:33.548   838   838 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 17:00:33.674  5607  6222 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-12 17:00:33.761  1637  1973 D PickerSyncController: syncAllMedia
+12-12 17:00:33.761  1637  1973 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-12 17:00:33.761  1637  1973 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-12 17:00:33.763  1637  1973 D PickerSyncController:    Latest ID/Gen=1407:97fab871-3bfc-4501-ac70-1a84e69cf1e8:external_primary/111
+12-12 17:00:33.763  1637  1973 D PickerSyncController:    Cached ID/Gen=1407:97fab871-3bfc-4501-ac70-1a84e69cf1e8:external_primary/100
+12-12 17:00:33.764  1637  1973 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=100, latest=Bundle[{last_media_sync_generation=111, media_collection_id=1407:97fab871-3bfc-4501-ac70-1a84e69cf1e8:external_primary}]}
+12-12 17:00:33.764  1637  1973 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-12 17:00:33.765  1637  1973 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=100}]. Result count: 2. Cursor count: 2
+12-12 17:00:33.766  1637  1973 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-12 17:00:33.767  1637  1973 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=100}]. Result count: 0. Cursor count: 0
+12-12 17:00:33.767  1637  1973 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-12 17:00:33.767  1637  1973 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-12 17:00:33.767  1637  1973 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-12 17:00:33.767  1637  1973 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-12 17:00:33.767  1637  1973 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-12 17:00:33.767  1637  1973 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-12 17:00:33.767  1637  1973 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-12 17:00:33.768  1637  1973 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-12 17:00:33.768  1637  1973 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-12 17:00:33.768  1637  1973 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-12 17:00:34.041  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:34.042  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:34.264  4519  4584 D EGL_emulation: app_time_stats: avg=288.40ms min=57.86ms max=554.92ms count=4
+12-12 17:00:34.272   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:34.274   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:34.312   838   907 D EGL_emulation: app_time_stats: avg=334.10ms min=48.23ms max=748.35ms count=3
+12-12 17:00:35.044  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:35.044  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:35.270   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:35.272   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:35.527  4519  4584 D EGL_emulation: app_time_stats: avg=57.22ms min=6.71ms max=415.80ms count=20
+12-12 17:00:36.060  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:36.060  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:36.073   838   907 D EGL_emulation: app_time_stats: avg=440.27ms min=48.27ms max=765.10ms count=4
+12-12 17:00:36.286   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:36.288   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:36.535  4519  4584 D EGL_emulation: app_time_stats: avg=52.97ms min=15.42ms max=408.65ms count=19
+12-12 17:00:37.064  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:37.064  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:37.074   838   907 D EGL_emulation: app_time_stats: avg=333.67ms min=50.08ms max=748.76ms count=3
+12-12 17:00:37.286   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:37.288   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:37.547  4519  4584 D EGL_emulation: app_time_stats: avg=53.27ms min=13.96ms max=552.69ms count=19
+12-12 17:00:38.066  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:38.067  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:38.275   838   907 D EGL_emulation: app_time_stats: avg=300.21ms min=50.02ms max=748.25ms count=4
+12-12 17:00:38.289   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:38.290   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:38.367  5523  5671 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+12-12 17:00:38.410  5523  6220 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.droidguard.DroidGuardGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 46 uptime_millis: 46 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+12-12 17:00:38.430   335  6247 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-12 17:00:38.430   335  6248 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:00:38.432   335  6249 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:00:38.433   335  6249 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa1f62703d0
+12-12 17:00:38.434   335  6249 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-12 17:00:38.437  5523  5671 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+12-12 17:00:38.439   335  6248 I resolv  : res_nsend: used send_dg 260 terrno: 0
+12-12 17:00:38.440   335  6248 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-12 17:00:38.441  3235  3639 D TrafficStats: tagSocket(67) with statsTag=0x1803, statsUid=10131
+12-12 17:00:38.445  5523  6220 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 213 [CONTEXT service_id=218 ]
+12-12 17:00:38.518   524  2689 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-12 17:00:38.549   524   524 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-12 17:00:38.555   524  2689 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-12 17:00:38.558   524  2193 I RemoteProvisionSysSvc: Fetching key 10131 for client 64996061
+12-12 17:00:38.559   524  2193 I RegistrationProxy: getKeyAsync operation started with callback 127106642
+12-12 17:00:38.560  3682  3730 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 40201525
+12-12 17:00:38.561  3682  3730 I RkpdRegistrationBinder: Key successfully assigned to client
+12-12 17:00:38.561   524   524 I RemoteProvisionSysSvc: Successfully fetched key for client 64996061
+12-12 17:00:38.608  3235  6243 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 17:00:38.609  3235  6243 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 17:00:38.607  3235  3235 W IntentService[D: type=1400 audit(0.0:199): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 17:00:38.607  3235  3235 W IntentService[D: type=1400 audit(0.0:200): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 17:00:38.695   335  6253 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-12 17:00:38.695  3235  6243 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-12 17:00:38.696  3235  6243 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-12 17:00:38.697  3235  6243 D TrafficStats: tagSocket(119) with statsTag=0x1809, statsUid=-1
+12-12 17:00:38.740  3235  6243 W SystemServiceRegistry: No service published for: persistent_data_block
+12-12 17:00:38.870   524  1404 I WifiService: releaseWifiLock uid=10192
+12-12 17:00:39.071  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:39.071  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:39.296  4519  4584 D EGL_emulation: app_time_stats: avg=582.79ms min=394.34ms max=749.89ms count=3
+12-12 17:00:39.297   838   907 D EGL_emulation: app_time_stats: avg=204.42ms min=14.69ms max=568.31ms count=5
+12-12 17:00:39.303   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:39.307   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:39.369  5607  5661 E WakeLock: DG:service ** IS FORCE-RELEASED ON TIMEOUT **
+12-12 17:00:39.785   524   769 D ConnectivityService: releasing NetworkRequest [ REQUEST id=145, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-12 17:00:39.786   524   769 I ConnectivityService: Update capabilities for net 101 : -FOREGROUND
+12-12 17:00:39.789   335   375 I netd    : networkSetPermissionForNetwork(101, 1) <2.36ms>
+12-12 17:00:41.497  1637  5838 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.499  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.499  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.499  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.499  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.500  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.500  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.500  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.500  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.500  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.500  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.500  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.500  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.500  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.500  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.500  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.500  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.500  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.500  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.500  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.500  4500  4515 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 17:00:41.500  4500  4515 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 17:00:41.500  4500  4515 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 17:00:41.500  4500  4515 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 17:00:41.502  1637  5838 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/26_coklu_link_bitti.png. Uid: 10192
+12-12 17:00:41.528  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@8eb7127 in: PAUSED
+12-12 17:00:41.528  4519  4519 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@8eb7127
+12-12 17:00:41.529   838   883 D SplashScreenView: Build android.window.SplashScreenView{41c9984 V.E...... ......ID 0,0-0,0}
+12-12 17:00:41.529   838   883 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:00:41.529   838   883 D SplashScreenView: Branding: view: android.view.View{70bc56d G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:00:41.531  5523  6219 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 216 [CONTEXT service_id=218 ]
+12-12 17:00:41.537  5523  5671 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 216 [CONTEXT service_id=218 ]
+12-12 17:00:41.569   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:00:41.600  4519  4584 D EGL_emulation: app_time_stats: avg=127.93ms min=14.17ms max=1538.41ms count=18
+12-12 17:00:41.625  5001  5018 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 17:00:41.635  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@8eb7127 in: STOPPED
+12-12 17:00:41.641  4519  4519 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@8eb7127
+12-12 17:00:41.647  4519  4519 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 17:00:41.652  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@8eb7127 in: DESTROYED
+12-12 17:00:41.653  4519  4519 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 17:00:41.655  4519  4519 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@e579415
+12-12 17:00:41.688  5607  5668 I TelephonySpamChimeraSer: Running Telephony Spam Chimera Service [CONTEXT service_id=150 ]
+12-12 17:00:41.688  5607  5668 I TelephonySpamChimeraSer: Cleaning SIP Header local table of old entries [CONTEXT service_id=150 ]
+12-12 17:00:41.689  5523  6219 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService started execution. cause:5 exec_start_elapsed_seconds: 216 [CONTEXT service_id=218 ]
+12-12 17:00:41.756  5607  5668 I SpamListSync: Call spam module disabled. Skipping cleaning cache sip header table. [CONTEXT service_id=150 ]
+12-12 17:00:41.756  5607  5668 I TelephonySpamChimeraSer: Syncing Call Spam List [CONTEXT service_id=150 ]
+12-12 17:00:41.756  5607  5668 I SpamListSync: SpamListSyncChimeraService.syncSpamList called with tag: telephonyspam.SpamListSyncOneOffTask, extras: Bundle[{SpamList Type=0, Action=1.0}] [CONTEXT service_id=150 ]
+12-12 17:00:41.757  5607  5668 I SpamListSync: Call spam module disabled. Skipping spam list syncing. [CONTEXT service_id=150 ]
+12-12 17:00:41.758   524   541 W ziparchive: Unable to open '/data/app/~~nsc-y3i-eh_olnc34r7kTA==/io.github.avsessisozx.instagramindirici.test-BzJWhR0YgWOe85Yl_76APw==/base.dm': No such file or directory
+12-12 17:00:41.759  5523  5671 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService finished executing. cause:5 result: 1 elapsed_millis: 145 uptime_millis: 145 exec_start_elapsed_seconds: 216 [CONTEXT service_id=218 ]
+12-12 17:00:41.761   524  2890 W InputManager-JNI: Input channel object '6f0e579 io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 17:00:41.762   524   541 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +238ms
+12-12 17:00:41.779  4519  4541 I TestRunner: finished: e2_severalLinksInOrder(io.github.avsessisozx.instagramindirici.EndToEndTest)

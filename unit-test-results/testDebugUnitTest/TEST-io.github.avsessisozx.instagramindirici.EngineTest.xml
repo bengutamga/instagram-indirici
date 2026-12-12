@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.avsessisozx.instagramindirici.EngineTest" tests="33" skipped="0" failures="0" errors="0" timestamp="2026-12-12T16:53:10.771Z" hostname="runnervm5g69j" time="176.061">
+  <properties/>
+  <testcase name="a1_loggedOutProfileStopsAtLoginWall" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="6.955"/>
+  <testcase name="a2_notFound" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="1.606"/>
+  <testcase name="a3_singlePostLoggedOut" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.204"/>
+  <testcase name="a4_cookieAcceptedLogsIn" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="1.803"/>
+  <testcase name="a4_cookieGarbageRejectedBeforeStart" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.042"/>
+  <testcase name="a4_cookieRejectedByInstagram" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.144"/>
+  <testcase name="a4_cookieRejectedKeepsOldSession" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="2.033"/>
+  <testcase name="a4_pageRateLimitedIsRetried" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="2.64"/>
+  <testcase name="b1_fullProfileWithRateLimitAndChallenge" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="6.243"/>
+  <testcase name="b2_restBrokenUsesGraphqlThenScroll" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="12.692"/>
+  <testcase name="b3_privateAndEmpty" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="3.583"/>
+  <testcase name="b4_singleItems" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="2.081"/>
+  <testcase name="b5_videoOnlyWithLimit" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="1.881"/>
+  <testcase name="b6_refusedListsDoNotWait" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="24.318"/>
+  <testcase name="c1_sessionKilledThenContinueFromHistory" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="4.645"/>
+  <testcase name="c2_rateLimitedWaitsAndContinues" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="16.45"/>
+  <testcase name="c3_onlyNewAfterCompleteScan" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="4.368"/>
+  <testcase name="c4_stop" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="2.92"/>
+  <testcase name="d1_videoUsesDashStreams" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.418"/>
+  <testcase name="d2_dashFailureFallsBackToPlainVersion" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.467"/>
+  <testcase name="d3_dashParsingPicksBestStreams" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.09"/>
+  <testcase name="d4_dashPrefersCodecsThePhoneCanMux" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.003"/>
+  <testcase name="d5_dashPicksHigherResolutionEvenIfVp9" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="0.044"/>
+  <testcase name="e1_reelsTabIsCollectedSeparately" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="2.682"/>
+  <testcase name="e2_reelsFallBackToTabPageScroll" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="8.432"/>
+  <testcase name="e3_longCaptionIsSavedNextToMedia" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="2.642"/>
+  <testcase name="e4_missingFilesAreRedownloadedEvenIfHistoryKnowsThem" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="4.386"/>
+  <testcase name="e5_highlightsFallBackToTheirOwnPageWhen500" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="23.656"/>
+  <testcase name="e5b_unansweredHighlightListGoesStraightToPages" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="24.399"/>
+  <testcase name="e6_infoCsvIsWrittenOncePerPost" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="1.978"/>
+  <testcase name="e7_pauseAndResume" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="6.222"/>
+  <testcase name="q1_severalLinksInOrderWithPostDates" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="1.748"/>
+  <testcase name="q2_updateModeForcesHistoryAndOnlyNew" classname="io.github.avsessisozx.instagramindirici.EngineTest" time="4.285"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[[Fatal Error] :1:13: XML document structures must start and end within the same entity.
+]]></system-err>
+</testsuite>

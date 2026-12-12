@@ -1,0 +1,531 @@
+12-12 17:00:11.211  4519  4541 I TestRunner: started: e1_historySearchAndUpdateSelected(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 17:00:11.215  4519  4519 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@971cfa8
+12-12 17:00:11.223   524  2277 W InputManager-JNI: Input channel object '26fd570 io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 17:00:11.224  4519  4541 D TrafficStats: tagSocket(87) with statsTag=0xffffffff, statsUid=-1
+12-12 17:00:11.246   524  1650 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 17:00:11.251  1111  2181 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=45, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@732c8cc
+12-12 17:00:11.259  1749  2418 I A       : Using proto config with mendel
+12-12 17:00:11.261  1749  2334 I A       : group apa_head_suggest not present without account in *
+12-12 17:00:11.261  1749  2334 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.003S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M28.819S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M17.197S (ONE_TO_FIVE_MINUTES))
+12-12 17:00:11.262  1749  2334 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 17:00:11.266  1749  1749 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 17:00:11.278  1647  1871 I AiAiEcho: Predicting[0]:
+12-12 17:00:11.279  1647  1871 I AiAiEcho: EchoTargets:
+12-12 17:00:11.279  1647  1871 I AiAiEcho: Filtered by AiAi flag check:
+12-12 17:00:11.279  1647  1871 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 17:00:11.283  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.283  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.283  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.283  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.283  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.283  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.284  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.284  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.284  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.284  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.284  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.284  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.285  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.285  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.285  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.285  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.285  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.285  1111  1126 W System  : A resource failed to call release.
+12-12 17:00:11.290  1749  2418 I A       : Using proto config with mendel
+12-12 17:00:11.296  1111  1111 D SearchTargetUtil:  query= size=15
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new endgame zone world warcraft,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=new endgame zone world warcraft searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 31f4a3d8-a5b2-416c-b390-ee759376a30b
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=android auto update,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=android auto update searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6dd437ee-3697-4d15-b445-d48232f64165
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=chilly water brewing company,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=chilly water brewing company searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 25a89edc-b2b2-4e8c-b037-cd55cfecb2e1
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=sophie cunningham free agency,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=sophie cunningham free agency searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5de4b80b-3506-4044-8941-f3701988846b
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=brooklyn chef subway attack,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=brooklyn chef subway attack searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 2fbd899f-8b41-48e6-bbba-d7fa2fb0c442
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=snow storm weather forecast,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=snow storm weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c6944f03-febd-4eb0-9059-caab197c9680
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa probe solar system edge,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=nasa probe solar system edge searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 400d36bb-699c-43a1-836c-ec5daa9ea530
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=covid variants,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=covid variants searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: bb8645e3-916d-4876-83ab-3ce4a8307933
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nintendo switch weekly game updates,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=nintendo switch weekly game updates searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 2b036c18-9d7d-4b33-b1fd-2f00c2a62b22
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=college football playoff bracket 2026,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=college football playoff bracket 2026 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 2dbe26c0-0fa1-4b3d-8ee5-b65b3914d401
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=boil water advisory,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=boil water advisory searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9bb72c95-7772-42d6-bf27-dbadbc612de9
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=injustice 3 game,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=injustice 3 game searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a598017e-3053-4799-bc57-9b9a69657df6
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nutribullet blenders recalled,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=nutribullet blenders recalled searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: bfb5883f-8b8a-4298-9b3f-87fd1578096b
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=justin timberlake documentary,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=justin timberlake documentary searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9b7a2edb-8580-4d06-b2d7-3ba36f519d2b
+12-12 17:00:11.297  1647  1871 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 17:00:11.297  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=falun gong shen yun,group_id=web114348,response_id=26b42dc1-c187-4d2e-87a2-6edf7e6e1d43,support_query_builder=false,} searchAction=falun gong shen yun searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e6ec3ea5-c993-46ee-95b9-a5c8fbdba8d9
+12-12 17:00:11.311   524   901 I ImeTracker: com.google.android.apps.nexuslauncher:257f133f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 17:00:11.311   524   901 I ImeTracker: com.google.android.apps.nexuslauncher:257f133f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:11.313  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 17:00:11.316  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 17:00:11.316  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-12 17:00:11.316  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 17:00:11.316  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 17:00:11.683  5001  5001 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@50942bb
+12-12 17:00:11.684   524  2689 W InputManager-JNI: Input channel object 'f0fa32 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 17:00:11.734  4519  4541 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:00:11.742   838   883 D SplashScreenView: Build android.window.SplashScreenView{d68e46f V.E...... ......ID 0,0-0,0}
+12-12 17:00:11.742   838   883 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:00:11.742   838   883 D SplashScreenView: Branding: view: android.view.View{81d457c G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:00:11.752  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0 in: PRE_ON_CREATE
+12-12 17:00:11.753  4519  4519 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 17:00:11.767  4519  4519 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 17:00:11.769   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:00:11.784  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0 in: CREATED
+12-12 17:00:11.785  4519  4519 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0
+12-12 17:00:11.796  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0 in: STARTED
+12-12 17:00:11.797  4519  4519 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0
+12-12 17:00:11.800  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0 in: RESUMED
+12-12 17:00:11.800  4519  4519 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0
+12-12 17:00:11.829   838   907 D EGL_emulation: app_time_stats: avg=226.30ms min=7.02ms max=747.86ms count=6
+12-12 17:00:11.858   524  6193 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 17:00:11.898   524   541 W ziparchive: Unable to open '/data/app/~~UzsO3VnCA9pwpCjGoiYQag==/io.github.avsessisozx.instagramindirici-yHBRP4I8ESs08MiDYVg_4g==/base.dm': No such file or directory
+12-12 17:00:11.899   524   541 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +160ms
+12-12 17:00:11.913   838   882 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@3c4d626
+12-12 17:00:11.914   524   901 W InputManager-JNI: Input channel object 'e3e2854 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 17:00:11.921  1111  1159 I ImeTracker: com.google.android.apps.nexuslauncher:9eb60482: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 17:00:11.922  1111  2181 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 17:00:11.922  1111  1132 I IPCThreadState: oneway function results for code 2 on binder at 0x747c05b78d40 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 17:00:11.923  1749  3030 I PBSessionCacheImpl: Deleted sessionId[7693980442587408] from persistence.
+12-12 17:00:11.923   524  2277 I ImeTracker: com.google.android.apps.nexuslauncher:9eb60482: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:11.927  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:11.927  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-12 17:00:11.927  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:11.931  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:11.931  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:11.931  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:11.931  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:11.931  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:11.934   524  2277 I ImeTracker: io.github.avsessisozx.instagramindirici:76cd9d0e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 17:00:11.934   524  2277 I ImeTracker: io.github.avsessisozx.instagramindirici:76cd9d0e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:00:11.935  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 17:00:11.938  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 17:00:11.938  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 17:00:11.938  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 17:00:11.938  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 17:00:12.086   335  6194 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 17:00:12.089   335  6196 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:00:12.089   335  6196 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa2e6271030
+12-12 17:00:12.089   335  6196 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:00:12.090   335  6195 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:00:12.090   335  6195 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa2e626d490
+12-12 17:00:12.090   335  6195 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:00:12.335  1749  2335 W NamedFutures: Timeout future task has been cancelled: 60000 milliseconds
+12-12 17:00:12.335  1749  1749 E A       : Task 255 failed or timed out. Client 7693980442587313 disconnecting from SearchService!
+12-12 17:00:12.335  1749  1749 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+12-12 17:00:12.335  1749  1749 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+12-12 17:00:12.335  1749  1749 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+12-12 17:00:12.335  1749  1749 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-12 17:00:12.335  1749  1749 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-12 17:00:12.335  1749  1749 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-12 17:00:12.335  1749  1749 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+12-12 17:00:12.335  1749  1749 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+12-12 17:00:12.335  1749  1749 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-12 17:00:12.335  1749  1749 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+12-12 17:00:12.335  1749  1749 E A       : 	at android.os.Looper.loop(Looper.java:294)
+12-12 17:00:12.335  1749  1749 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-12 17:00:12.335  1749  1749 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+12-12 17:00:12.335  1749  1749 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-12 17:00:12.335  1749  1749 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-12 17:00:12.336  1749  5405 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
+12-12 17:00:12.336  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: PERIODIC background task MDD_CELLULAR_CHARGING_TASK was cancelled.
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 17:00:12.344  1749  5398 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 17:00:12.346  1749  2313 I A       : Starting batch sync for corpora: [1014]
+12-12 17:00:12.346  1749  2322 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
+12-12 17:00:12.352  1749  2322 I A       : Starting batch sync for corpora: [1004]
+12-12 17:00:12.354  1749  2332 I A       : Starting batch sync for corpora: [1015]
+12-12 17:00:12.364  1749  2313 I A       : Setting isLegacySQLite mode to false.
+12-12 17:00:12.407  1749  5410 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-12 17:00:12.409  1749  5398 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-12 17:00:12.412  1749  5405 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-12 17:00:12.423  1749  5398 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
+12-12 17:00:12.424  1749  2334 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
+12-12 17:00:12.424  1749  2334 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
+12-12 17:00:12.425  1749  5407 I A       : No previous syncToken for corpus GDD_APA_HEAD_SUGGEST found.
+12-12 17:00:12.429  1749  5405 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
+12-12 17:00:12.436  1749  2334 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
+12-12 17:00:12.436  1749  2334 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
+12-12 17:00:12.437  1749  5410 I A       : No previous syncToken for corpus GDD_APA_BISTO found.
+12-12 17:00:12.442   335  6199 I resolv  : GetAddrInfoHandler::run: {100 262244 100 983140 10132 0}
+12-12 17:00:12.442  1749  5405 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
+12-12 17:00:12.442  1749  2334 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-12 17:00:12.442  1749  2334 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-12 17:00:12.443   335  6200 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:00:12.446   335  6201 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:00:12.447  1749  5410 I A       : No previous syncToken for corpus GDD_APA_SMART_ACTION_MODELS found.
+12-12 17:00:12.449   335  6204 I resolv  : GetAddrInfoHandler::run: {100 262244 100 983140 10132 0}
+12-12 17:00:12.450   335  6206 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:00:12.450   335  6206 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-12 17:00:12.450   335  6205 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:00:12.451   335  6205 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-12 17:00:12.452   335  6207 I resolv  : GetAddrInfoHandler::run: {100 262244 100 983140 10132 0}
+12-12 17:00:12.453   335  6208 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:00:12.454   335  6208 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-12 17:00:12.454   335  6209 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:00:12.454   335  6209 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-12 17:00:12.472   335  6201 I resolv  : res_nsend: used send_dg 170 terrno: 0
+12-12 17:00:12.472   335  6201 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-12 17:00:12.472   335  6206 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa1f626fa30
+12-12 17:00:12.472   335  6206 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-12 17:00:12.473   335  6200 I resolv  : res_nsend: used send_dg 266 terrno: 0
+12-12 17:00:12.473   335  6200 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-12 17:00:12.473   335  6205 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa256268410
+12-12 17:00:12.473   335  6205 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-12 17:00:12.477  1749  5410 D TrafficStats: tagSocket(197) with statsTag=0x0, statsUid=-1
+12-12 17:00:12.477  1749  5405 D TrafficStats: tagSocket(202) with statsTag=0x0, statsUid=-1
+12-12 17:00:12.477   335  6208 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa256268410
+12-12 17:00:12.477   335  6208 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-12 17:00:12.478   335  6209 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7fa1f626fa30
+12-12 17:00:12.478   335  6209 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-12 17:00:12.479  1749  5398 D TrafficStats: tagSocket(200) with statsTag=0x0, statsUid=-1
+12-12 17:00:12.563  1749  5399 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
+12-12 17:00:12.564  1749  5399 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
+12-12 17:00:12.566  1638  3172 E A       : Calling getConfiguration() before NgaConfigurationManager is initialized.
+12-12 17:00:12.566  1638  3172 E A       : com.google.common.f.s: MEDIUM
+12-12 17:00:12.566  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.h.a.aq.b(PG:2)
+12-12 17:00:12.566  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.viss.h.v(PG:1)
+12-12 17:00:12.566  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.api.ab.dispatchTransaction(PG:154)
+12-12 17:00:12.566  1638  3172 E A       : 	at com.google.android.a.b.onTransact(PG:2)
+12-12 17:00:12.566  1638  3172 E A       : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 17:00:12.566  1638  3172 E A       : 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 17:00:12.570  1749  5399 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-12 17:00:12.570  1749  5399 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-12 17:00:12.573  1638  3172 E A       : Calling getConfiguration() before NgaConfigurationManager is initialized.
+12-12 17:00:12.573  1638  3172 E A       : com.google.common.f.s: MEDIUM
+12-12 17:00:12.573  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.h.a.aq.b(PG:2)
+12-12 17:00:12.573  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.viss.h.v(PG:1)
+12-12 17:00:12.573  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.api.ab.dispatchTransaction(PG:154)
+12-12 17:00:12.573  1638  3172 E A       : 	at com.google.android.a.b.onTransact(PG:2)
+12-12 17:00:12.573  1638  3172 E A       : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 17:00:12.573  1638  3172 E A       : 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 17:00:12.577  1749  5405 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
+12-12 17:00:12.577  1749  5405 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
+12-12 17:00:12.579  1638  3172 E A       : Calling getConfiguration() before NgaConfigurationManager is initialized.
+12-12 17:00:12.579  1638  3172 E A       : com.google.common.f.s: MEDIUM
+12-12 17:00:12.579  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.h.a.aq.b(PG:2)
+12-12 17:00:12.579  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.viss.h.v(PG:1)
+12-12 17:00:12.579  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.api.ab.dispatchTransaction(PG:154)
+12-12 17:00:12.579  1638  3172 E A       : 	at com.google.android.a.b.onTransact(PG:2)
+12-12 17:00:12.579  1638  3172 E A       : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 17:00:12.579  1638  3172 E A       : 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 17:00:12.579  1749  2335 W A       : onTaskDone() callback not found; batchId=1
+12-12 17:00:12.579  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:12.581  1749  5407 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
+12-12 17:00:12.583  1749  2313 I A       : Scheduling a pending sync for corpus: GDD_APA_BISTO
+12-12 17:00:12.584  1749  2332 I A       : Scheduling a pending sync for corpus: GDD_APA_HEAD_SUGGEST
+12-12 17:00:12.584  1749  2335 I A       : Starting batch sync for corpora: [1004]
+12-12 17:00:12.585  1749  2329 I A       : Scheduling a pending sync for corpus: GDD_APA_SMART_ACTION_MODELS
+12-12 17:00:12.586  1749  2334 I A       : Starting batch sync for corpora: [1014]
+12-12 17:00:12.586  1749  2334 I A       : Starting batch sync for corpora: [1015]
+12-12 17:00:12.591  1749  2329 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
+12-12 17:00:12.605  1749  5398 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-12 17:00:12.611  1749  5398 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
+12-12 17:00:12.612  1749  2334 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
+12-12 17:00:12.612  1749  5410 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-12 17:00:12.612  1749  2334 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
+12-12 17:00:12.613  1749  5399 I A       : The syncToken for corpus GDD_APA_BISTO is Ei4Iy4XC76vOmAPiPiIKIGJjZjkwNDk4ZTNlMjI3Mjc2NTdhYWE3ODQ1YzQ4MmIw.
+12-12 17:00:12.615  1749  5410 D TrafficStats: tagSocket(197) with statsTag=0x0, statsUid=-1
+12-12 17:00:12.616  1749  5398 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
+12-12 17:00:12.617  1749  2335 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-12 17:00:12.617  1749  2335 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-12 17:00:12.618  1749  5399 I A       : The syncToken for corpus GDD_APA_SMART_ACTION_MODELS is EgkI4qPC76vOmAM=.
+12-12 17:00:12.619  1749  5399 D TrafficStats: tagSocket(200) with statsTag=0x0, statsUid=-1
+12-12 17:00:12.620  1749  5407 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-12 17:00:12.626  1749  5407 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
+12-12 17:00:12.627  1749  2334 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
+12-12 17:00:12.627  1749  2334 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
+12-12 17:00:12.627  1749  5398 I A       : The syncToken for corpus GDD_APA_HEAD_SUGGEST is EgkIk8HC76vOmAM=.
+12-12 17:00:12.629  1749  5398 D TrafficStats: tagSocket(203) with statsTag=0x0, statsUid=-1
+12-12 17:00:12.652  1749  2335 W NamedFutures: Timeout future task has been cancelled: 60000 milliseconds
+12-12 17:00:12.652  1749  1749 E A       : Task 255 failed or timed out. Client 7693980442587343 disconnecting from SearchService!
+12-12 17:00:12.652  1749  1749 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+12-12 17:00:12.652  1749  1749 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+12-12 17:00:12.652  1749  1749 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+12-12 17:00:12.652  1749  1749 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-12 17:00:12.652  1749  1749 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-12 17:00:12.652  1749  1749 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-12 17:00:12.652  1749  1749 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+12-12 17:00:12.652  1749  1749 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+12-12 17:00:12.652  1749  1749 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-12 17:00:12.652  1749  1749 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+12-12 17:00:12.652  1749  1749 E A       : 	at android.os.Looper.loop(Looper.java:294)
+12-12 17:00:12.652  1749  1749 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-12 17:00:12.652  1749  1749 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+12-12 17:00:12.652  1749  1749 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-12 17:00:12.652  1749  1749 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-12 17:00:12.653  1749  2418 W SearchServiceCore: Abort, client detached.
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: PERIODIC background task MDD_WIFI_CHARGING_TASK was cancelled.
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 17:00:12.659  1749  5399 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 17:00:12.668  1749  5399 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-12 17:00:12.668  1749  5399 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-12 17:00:12.669  1638  3172 E A       : Calling getConfiguration() before NgaConfigurationManager is initialized.
+12-12 17:00:12.669  1638  3172 E A       : com.google.common.f.s: MEDIUM
+12-12 17:00:12.669  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.h.a.aq.b(PG:2)
+12-12 17:00:12.669  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.viss.h.v(PG:1)
+12-12 17:00:12.669  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.api.ab.dispatchTransaction(PG:154)
+12-12 17:00:12.669  1638  3172 E A       : 	at com.google.android.a.b.onTransact(PG:2)
+12-12 17:00:12.669  1638  3172 E A       : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 17:00:12.669  1638  3172 E A       : 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 17:00:12.687  1749  5407 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
+12-12 17:00:12.687  1749  5407 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
+12-12 17:00:12.688  1638  3172 E A       : Calling getConfiguration() before NgaConfigurationManager is initialized.
+12-12 17:00:12.688  1638  3172 E A       : com.google.common.f.s: MEDIUM
+12-12 17:00:12.688  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.h.a.aq.b(PG:2)
+12-12 17:00:12.688  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.viss.h.v(PG:1)
+12-12 17:00:12.688  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.api.ab.dispatchTransaction(PG:154)
+12-12 17:00:12.688  1638  3172 E A       : 	at com.google.android.a.b.onTransact(PG:2)
+12-12 17:00:12.688  1638  3172 E A       : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 17:00:12.688  1638  3172 E A       : 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 17:00:12.694  1749  5407 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
+12-12 17:00:12.694  1749  5407 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
+12-12 17:00:12.696  1638  3172 E A       : Calling getConfiguration() before NgaConfigurationManager is initialized.
+12-12 17:00:12.696  1638  3172 E A       : com.google.common.f.s: MEDIUM
+12-12 17:00:12.696  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.h.a.aq.b(PG:2)
+12-12 17:00:12.696  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.engine.viss.h.v(PG:1)
+12-12 17:00:12.696  1638  3172 E A       : 	at com.google.android.apps.gsa.nga.api.ab.dispatchTransaction(PG:154)
+12-12 17:00:12.696  1638  3172 E A       : 	at com.google.android.a.b.onTransact(PG:2)
+12-12 17:00:12.696  1638  3172 E A       : 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 17:00:12.696  1638  3172 E A       : 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 17:00:12.698  1749  2334 I A       : Batch succeeded; batchId=2 taskId=-1000008
+12-12 17:00:12.723  1749  5405 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87
+12-12 17:00:12.723  1749  5405 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87)
+12-12 17:00:12.724  1749  5410 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60
+12-12 17:00:12.724  1749  5410 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60)
+12-12 17:00:12.750  1749  5410 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797094721131
+12-12 17:00:12.754  1749  5407 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/b24c07024f98d0bc68d73339c03c106ee1d4f6f1
+12-12 17:00:12.754  1749  5407 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/b24c07024f98d0bc68d73339c03c106ee1d4f6f1)
+12-12 17:00:12.761  1749  5405 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797094721130
+12-12 17:00:12.764  1749  5410 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/093578cccafa7554c592b1756ecd6d0176942a9f
+12-12 17:00:12.764  1749  5410 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/093578cccafa7554c592b1756ecd6d0176942a9f)
+12-12 17:00:12.782  1749  5407 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797094721132
+12-12 17:00:12.803  1749  5410 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797094721126
+12-12 17:00:12.961  1749  5405 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/7c880c786013ae8631e40f5d800ff15a868d2929
+12-12 17:00:12.961  1749  5405 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/7c880c786013ae8631e40f5d800ff15a868d2929)
+12-12 17:00:13.008  1749  5405 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797094721127
+12-12 17:00:13.026  1749  2335 I A       : NGA Sync: MDD Task: MDD.CELLULAR.CHARGING.PERIODIC.TASK done.
+12-12 17:00:13.027  1749  2335 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
+12-12 17:00:13.028  1749  2329 I A       : Refresh account policy.
+12-12 17:00:13.267  5607  5607 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-12 17:00:13.273  5523  5523 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-12 17:00:13.473  4519  4584 D EGL_emulation: app_time_stats: avg=262.98ms min=13.84ms max=1345.38ms count=6
+12-12 17:00:13.548   838   838 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 17:00:13.567  1749  5407 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/265b5ad4cc2df325212297efbc5c8dd52681b24a
+12-12 17:00:13.567  1749  5407 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/265b5ad4cc2df325212297efbc5c8dd52681b24a)
+12-12 17:00:13.626  1637  5838 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:00:13.637  1637  1698 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/23_gecmis_arama.png. Uid: 10192
+12-12 17:00:13.648  1749  5407 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797094721128
+12-12 17:00:13.694  5523  5895 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+12-12 17:00:13.706  5523  5585 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 27 uptime_millis: 27 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+12-12 17:00:13.716  1749  5410 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/262d6f61914ff6e28557d9adfcb3632975ddf9d2
+12-12 17:00:13.716  1749  5410 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/262d6f61914ff6e28557d9adfcb3632975ddf9d2)
+12-12 17:00:13.747  1749  5410 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797094721129
+12-12 17:00:13.806  5523  5671 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+12-12 17:00:13.812  5523  5674 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 188 [CONTEXT service_id=218 ]
+12-12 17:00:13.872   524  2689 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 17:00:13.944   335   375 I netd    : tetherGetStats() -> {[]} <0.43ms>
+12-12 17:00:13.953   335   375 I netd    : bandwidthSetGlobalAlert(2097152) <0.16ms>
+12-12 17:00:14.069  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:14.070  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:14.080   838   907 D EGL_emulation: app_time_stats: avg=1125.43ms min=10.76ms max=2240.10ms count=2
+12-12 17:00:14.105  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:14.105  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:14.115   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:14.118   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:14.237  1749  2335 I A       : NGA Sync: MDD Task: MDD.WIFI.CHARGING.PERIODIC.TASK done.
+12-12 17:00:14.237  1749  2335 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
+12-12 17:00:14.237  1749  2329 I A       : Refresh account policy.
+12-12 17:00:14.336   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:14.338   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:14.543  4519  4584 D EGL_emulation: app_time_stats: avg=74.85ms min=11.91ms max=493.38ms count=14
+12-12 17:00:15.127  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:15.127  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:15.140   838   907 D EGL_emulation: app_time_stats: avg=176.65ms min=8.95ms max=765.65ms count=6
+12-12 17:00:15.353   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:15.356   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:15.760  4519  4584 D EGL_emulation: app_time_stats: avg=63.98ms min=13.74ms max=598.61ms count=19
+12-12 17:00:15.863  4519  4855 D TrafficStats: tagSocket(203) with statsTag=0xffffffff, statsUid=-1
+12-12 17:00:15.867  4519  4854 D TrafficStats: tagSocket(224) with statsTag=0xffffffff, statsUid=-1
+12-12 17:00:15.871  4519  4853 D TrafficStats: tagSocket(248) with statsTag=0xffffffff, statsUid=-1
+12-12 17:00:16.130  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:16.130  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:16.142   838   907 D EGL_emulation: app_time_stats: avg=333.97ms min=49.27ms max=751.19ms count=3
+12-12 17:00:16.358   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:16.361   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:16.976  4519  4584 D EGL_emulation: app_time_stats: avg=405.12ms min=286.45ms max=605.03ms count=3
+12-12 17:00:17.133  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:17.133  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:17.342   838   907 D EGL_emulation: app_time_stats: avg=299.82ms min=51.55ms max=745.45ms count=4
+12-12 17:00:17.354   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:17.357   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:18.135  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:18.136  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:18.181  4519  4584 D EGL_emulation: app_time_stats: avg=602.60ms min=599.80ms max=605.39ms count=2
+12-12 17:00:18.360   838   907 D EGL_emulation: app_time_stats: avg=339.40ms min=49.30ms max=768.81ms count=3
+12-12 17:00:18.370   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:18.372   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:18.666  1637  1973 D PickerSyncController: syncAllMedia
+12-12 17:00:18.666  1637  1973 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-12 17:00:18.666  1637  1973 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-12 17:00:18.668  1637  1973 D PickerSyncController:    Latest ID/Gen=1407:97fab871-3bfc-4501-ac70-1a84e69cf1e8:external_primary/100
+12-12 17:00:18.668  1637  1973 D PickerSyncController:    Cached ID/Gen=1407:97fab871-3bfc-4501-ac70-1a84e69cf1e8:external_primary/77
+12-12 17:00:18.668  1637  1973 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=77, latest=Bundle[{last_media_sync_generation=100, media_collection_id=1407:97fab871-3bfc-4501-ac70-1a84e69cf1e8:external_primary}]}
+12-12 17:00:18.668  1637  1973 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-12 17:00:18.670  1637  1973 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=77}]. Result count: 5. Cursor count: 5
+12-12 17:00:18.671  1637  1973 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-12 17:00:18.672  1637  1973 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=77}]. Result count: 0. Cursor count: 0
+12-12 17:00:18.672  1637  1973 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-12 17:00:18.672  1637  1973 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-12 17:00:18.672  1637  1973 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-12 17:00:18.672  1637  1973 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-12 17:00:18.672  1637  1973 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-12 17:00:18.672  1637  1973 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-12 17:00:18.672  1637  1973 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-12 17:00:18.672  1637  1973 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-12 17:00:18.672  1637  1973 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-12 17:00:18.672  1637  1973 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-12 17:00:19.141  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:19.141  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:19.184  4519  4584 D EGL_emulation: app_time_stats: avg=143.10ms min=17.46ms max=351.78ms count=7
+12-12 17:00:19.364   838   907 D EGL_emulation: app_time_stats: avg=334.57ms min=62.96ms max=735.18ms count=3
+12-12 17:00:19.373   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:19.375   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:19.469  2893  3962 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.470  2893  2893 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCompleted:118 discarding deferred status [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.471  2893  2893 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.prepareStop:371 no more tasks, stopping service if no task are added in 5000 millis [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.472  2893  2893 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_AUTO_RETRY_ACTIVATION
+12-12 17:00:19.472  2893  2893 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:68 task received [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.472  2893  2893 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:73 TaskExecutor already running [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.473  2893  2893 I DialerTasks: com.android.voicemail.impl.scheduling.Tasks.createTask:59 Task.createTask create task:com.android.voicemail.impl.ActivationTask [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.473  2893  2893 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCreate:81 retry #2 for com.android.voicemail.impl.ActivationTask@2597b0a queued, executing in 5000 [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.475  2893  2893 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.addTask:299 com.android.voicemail.impl.ActivationTask@2597b0a added [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.476  2893  2893 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.runNextTask:345 minimal wait time:4998 [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.476  2893  2893 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.sleep:355 sleep for 4998 millis [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:19.627  5523  5523 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-12 17:00:20.142  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:20.142  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:20.370   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:20.371   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:20.409   838   907 D EGL_emulation: app_time_stats: avg=261.22ms min=43.56ms max=749.98ms count=4
+12-12 17:00:20.594  4519  4584 D EGL_emulation: app_time_stats: avg=88.08ms min=12.88ms max=600.08ms count=16
+12-12 17:00:21.145  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:21.145  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:21.356   524   821 D WifiNl80211Manager: Scan result ready event
+12-12 17:00:21.356   524   821 D WifiNative: Scan result ready event
+12-12 17:00:21.370   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:21.371   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:21.409   838   907 D EGL_emulation: app_time_stats: avg=333.29ms min=48.28ms max=748.52ms count=3
+12-12 17:00:21.809  4519  4584 D EGL_emulation: app_time_stats: avg=57.84ms min=13.79ms max=347.57ms count=21
+12-12 17:00:22.150  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:22.150  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:22.374   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:22.374   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:23.011  4519  4584 D EGL_emulation: app_time_stats: avg=63.25ms min=13.58ms max=598.03ms count=19
+12-12 17:00:23.150  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:23.151  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:23.158   838   907 D EGL_emulation: app_time_stats: avg=437.15ms min=49.16ms max=751.13ms count=4
+12-12 17:00:23.370   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:23.374   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:23.546   838   838 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 17:00:23.956   524  2277 I WifiService: releaseWifiLock uid=10192
+12-12 17:00:24.144  4519  4584 D EGL_emulation: app_time_stats: avg=377.64ms min=232.31ms max=516.17ms count=3
+12-12 17:00:24.157  1647  1981 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:00:24.157  1647  1981 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:00:24.177   838   907 D EGL_emulation: app_time_stats: avg=203.78ms min=12.54ms max=553.20ms count=5
+12-12 17:00:24.389   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:24.391   838   904 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:00:24.475  2893  3962 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$WorkerThreadHandler.handleMessage:221 executing task com.android.voicemail.impl.ActivationTask@2597b0a [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:24.476  2893  2893 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_ACTIVATION_STARTED
+12-12 17:00:24.478  2893  3962 I DialerPreOMigrationHandler: com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:24.481  2893  3962 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.isCarrierAppInstalled:637 carrier app not installed in this device [CONTEXT ratelimit_period="1 MINUTES [skipped: 4]" ]
+12-12 17:00:24.481  2893  3962 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-12 17:00:24.482  2893  3962 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-12 17:00:24.486  2893  3035 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 23]" ]
+12-12 17:00:24.486  2893  3035 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 11]" ]
+12-12 17:00:24.493  2893  3035 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:00:24.494  2893  3035 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-12 17:00:24.494  2893  3962 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:24.494  2893  3962 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.updateVoicemailsWithIccId:477 conversion disabled [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:24.495  2893  3962 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:24.496  2893  3962 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-12 17:00:24.497  2893  3962 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-12 17:00:24.507  2893  3035 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:00:24.507  2893  3035 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-12 17:00:24.509  2893  3962 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:339 sending an activation request [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:24.511  1059  1590 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-12 17:00:24.512  1059  1590 D SmsNumberUtils: destAddr is not formatted.
+12-12 17:00:24.512  1059  1590 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-12 17:00:24.517  2893  3962 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: CVVM_SEND_VVM_SMS
+12-12 17:00:25.020  2893  2893 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-12 17:00:26.262  1637  5838 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:00:26.270  1637  5838 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/24_yenileri_indirildi.png. Uid: 10192
+12-12 17:00:26.289  5523  5585 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+12-12 17:00:26.292  5523  5585 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+12-12 17:00:26.300   838   883 D SplashScreenView: Build android.window.SplashScreenView{c448655 V.E...... ......ID 0,0-0,0}
+12-12 17:00:26.300   838   883 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:00:26.300   838   883 D SplashScreenView: Branding: view: android.view.View{4d9486a G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:00:26.308  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0 in: PAUSED
+12-12 17:00:26.308  4519  4519 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0
+12-12 17:00:26.319   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:00:26.361  5523  5674 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+12-12 17:00:26.375  5607  5710 I ChimeraConfigurator: Starting update, reason: 1 urgentFeatures:
+12-12 17:00:26.389  4519  4584 D EGL_emulation: app_time_stats: avg=132.03ms min=12.92ms max=1263.04ms count=17
+12-12 17:00:26.390  5523  5585 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService started execution. cause:5 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+12-12 17:00:26.418  5001  5018 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 17:00:26.477  5523  6220 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 131 uptime_millis: 131 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+12-12 17:00:26.490  5607  5710 I GmsDebugLogger: [73] 1801
+12-12 17:00:26.493  5607  5710 W ZappDownloader: No successful module downloads for requested features [].
+12-12 17:00:26.493  5607  5710 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-12 17:00:26.503  5607  5710 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1797094826502) [CONTEXT service_id=264 ]
+12-12 17:00:26.507  5607  5710 I ChimeraConfigService: Scheduling checkin every 43201 seconds, with flex of 21600 seconds [CONTEXT service_id=264 ]
+12-12 17:00:26.549   524   541 W ziparchive: Unable to open '/data/app/~~nsc-y3i-eh_olnc34r7kTA==/io.github.avsessisozx.instagramindirici.test-BzJWhR0YgWOe85Yl_76APw==/base.dm': No such file or directory
+12-12 17:00:26.550   524   541 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +254ms
+12-12 17:00:26.562  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0 in: STOPPED
+12-12 17:00:26.562  4519  4519 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0
+12-12 17:00:26.565  4519  4519 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 17:00:26.568  4519  4519 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@9bac4f0 in: DESTROYED
+12-12 17:00:26.568  4519  4519 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 17:00:26.568  4519  4519 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d36468
+12-12 17:00:26.570  5523  6220 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService finished executing. cause:5 result: 2 elapsed_millis: 180 uptime_millis: 180 exec_start_elapsed_seconds: 200 [CONTEXT service_id=218 ]
+12-12 17:00:26.580   524  2208 W InputManager-JNI: Input channel object '5664e84 io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 17:00:26.581   838   882 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@a2a91a4
+12-12 17:00:26.583   524   821 W InputManager-JNI: Input channel object '905b887 Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 17:00:26.586   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:00:26.609  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:26.610  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-12 17:00:26.610  1035  1297 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:00:26.641  1749  2335 I A       : group apa_head_suggest present without account in *
+12-12 17:00:26.641  1647  1871 I AiAiEcho: Predicting[0]:
+12-12 17:00:26.641  1647  1871 I AiAiEcho: EchoTargets:
+12-12 17:00:26.641  1647  1871 I AiAiEcho: Filtered by AiAi flag check:
+12-12 17:00:26.642  1647  1871 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 17:00:26.642  1749  2335 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.005S, appVersion = 13.17.16.23, status = OK, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M44.198S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M32.576S (ONE_TO_FIVE_MINUTES))
+12-12 17:00:26.643   524  1650 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 17:00:26.644  1111  2181 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=49, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@b2075eb
+12-12 17:00:26.647  1749  2418 I A       : Using proto config with mendel
+12-12 17:00:26.647  1749  2418 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-12 17:00:26.650  1647  1871 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 17:00:26.658  1749  1749 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 17:00:26.658  5523  6220 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 201 [CONTEXT service_id=218 ]
+12-12 17:00:26.661  4519  4541 I TestRunner: finished: e1_historySearchAndUpdateSelected(io.github.avsessisozx.instagramindirici.EndToEndTest)
