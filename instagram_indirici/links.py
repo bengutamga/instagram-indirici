@@ -6,7 +6,7 @@ import base64
 import binascii
 import re
 from dataclasses import dataclass
-from typing import Optional
+from typing import List, Optional
 from urllib.parse import unquote, urlsplit
 
 from .i18n import Msg, msg
@@ -176,6 +176,54 @@ def parse_link(raw: str) -> ParsedLink:
     if host:
         return _fail("link.no_target")
     return _fail("link.not_found")
+
+
+def split_links(text: str) -> List[str]:
+    """Metindeki bütün Instagram linklerini ve satırda tek başına duran kullanıcı adlarını (@ad ya da ad) sırayla
+    döndürür. Birden çok link / kullanıcı adı alt alta yapıştırıldığında sırayla indirmek için kullanılır.
+    Aynısı iki kez yazılmışsa bir kez döner (kullanıcı adlarında büyük/küçük harf fark etmez)."""
+    found: List[str] = []
+    seen = set()
+    for line in (text or "").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        name = line[1:] if line.startswith("@") else line
+        if _USERNAME.match(name) and not re.search(r"\.(com|net|org|am|tr|io|me|ly|co|app|tv)$", name, re.I):
+            items = [line]
+            keys = ["@" + name.lower()]
+        else:
+            items, keys = [], []
+            for m in _URL.finditer(line):
+                item = m.group(0).rstrip(".,;:!?)»”’")
+                rest = item.split("://", 1)[-1].rstrip("/")
+                host, sep, tail = rest.partition("/")
+                items.append(item)
+                keys.append(host.lower().removeprefix("www.") + sep + tail)
+        for item, key in zip(items, keys):
+            if key not in seen:
+                seen.add(key)
+                found.append(item)
+    return found
+
+
+def parse_for_ui(text: str) -> dict:
+    """Arayüzün link kutusu için: tek link mi, birden çok link mi; türü ve gösterilecek mesaj."""
+    many = split_links(text)
+    if len(many) > 1:
+        parsed = [parse_link(x) for x in many]
+        good = [p for p in parsed if p.ok]
+        profiles = sum(1 for p in good if p.kind == PROFILE)
+        if not good:
+            return {"ok": False, "kind": None, "message": msg("link.multi_none", n=len(many)).to_json(),
+                    "username": "", "count": len(many)}
+        bad = len(many) - len(good)
+        return {"ok": True, "kind": "multi", "count": len(many), "bad": bad, "username": "",
+                "message": msg("link.multi_detected_bad" if bad else "link.multi_detected", n=len(many),
+                               profiles=profiles, posts=len(good) - profiles, bad=bad).to_json()}
+    parsed = parse_link(text)
+    return {"ok": parsed.ok, "kind": parsed.kind, "message": parsed.describe().to_json(),
+            "username": parsed.username, "count": 1 if parsed.ok else 0}
 
 
 def _profile(name: str, url: str = "") -> ParsedLink:

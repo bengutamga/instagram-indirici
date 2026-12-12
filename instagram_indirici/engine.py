@@ -34,6 +34,7 @@ MODE_COLLECTIONS = "collections"          # kaydedilenler koleksiyonlarının li
 MODE_COLL_SCAN = "collection_scan"        # bir koleksiyonu tara, içindeki hesapları listele
 MODE_COLL_POSTS = "collection_posts"      # koleksiyondaki gönderileri indir
 MODE_COLL_ACCOUNTS = "collection_accounts"  # koleksiyondan seçilen hesapların profillerini indir
+MODE_LINKS = "links"                       # birden çok link (ya da geçmişteki profiller): sırayla indir
 COLL_SCAN_MODES = (MODE_COLLECTIONS, MODE_COLL_SCAN)
 COLL_DOWNLOAD_MODES = (MODE_COLL_POSTS, MODE_COLL_ACCOUNTS)
 WORKERS = 3
@@ -50,7 +51,18 @@ class Job:
     link: str
     mode: str
     settings: Dict[str, Any]
-    extra: Dict[str, Any] = field(default_factory=dict)   # koleksiyon kipleri: id, name, accounts
+    extra: Dict[str, Any] = field(default_factory=dict)   # koleksiyon kipleri: id, name, accounts; MODE_LINKS: links, base_mode, update
+
+
+def set_post_time(path: Path, posted_at: int) -> None:
+    """Dosyanın tarihini gönderinin paylaşıldığı ana çeker; galeri ve klasör sıralaması doğru olur."""
+    if not posted_at or posted_at < 946684800:      # 2000'den önceyse tarih bilgisi yok sayılır
+        return
+    try:
+        if int(path.stat().st_mtime) != int(posted_at):
+            os.utime(path, (posted_at, posted_at))
+    except OSError:
+        pass
 
 
 def session_file() -> Path:
@@ -163,6 +175,9 @@ class Engine:
 
     # ------------------------------------------------------------ durum
     def _reset(self) -> None:
+        self.queue_total = 0            # sıradaki link sayısı (MODE_LINKS dışında 0)
+        self.queue_index = 0
+        self.queue_failed = 0           # açılamayan / hata veren link sayısı
         self.running = False
         self.phase = "idle"            # idle | starting | collecting | downloading | done | error | stopped
         self.mode = ""
@@ -264,6 +279,9 @@ class Engine:
                 "notes": [n.to_json() for n in self.notes],
                 "collections": [dict(c) for c in self.collections],
                 "coll_accounts": [dict(a) for a in self.coll_accounts],
+                "queue_total": self.queue_total,
+                "queue_index": self.queue_index,
+                "queue_failed": self.queue_failed,
                 "coll_id": self.coll_id,
                 "coll_name": self.coll_name,
                 "logs": self.logs[start:],
@@ -278,6 +296,10 @@ class Engine:
         if job.mode == MODE_COOKIE:
             if not parse_session_input(job.link):
                 return msg("engine.cookie_invalid")
+        elif job.mode == MODE_LINKS:
+            job.extra["links"] = [str(x).strip() for x in (job.extra.get("links") or []) if str(x).strip()]
+            if not job.extra["links"]:
+                return msg("ui.form_need_link")
         elif job.mode in COLL_SCAN_MODES + COLL_DOWNLOAD_MODES:
             if job.mode != MODE_COLLECTIONS and not str(job.extra.get("id") or ""):
                 return msg("engine.coll_pick_one")
@@ -347,6 +369,10 @@ class Engine:
     # ------------------------------------------------------------ iş akışı
     async def _run(self, job: Job) -> None:
         settings = clean_settings(job.settings)
+        if job.mode == MODE_LINKS and job.extra.get("update"):
+            settings["history"] = True       # "yenileri indir" geçmiş olmadan çalışamaz
+            settings["limit"] = 0
+            settings["only_new"] = True      # bilinen gönderiye gelince dur: hızlı ve Instagram'ı yormaz
         self._use_history = bool(settings.get("history", True))
         self.history_auto = bool(settings.get("auto_continue", True))
         try:
@@ -419,7 +445,8 @@ class Engine:
 
     async def _download_job(self, browser: InstagramBrowser, job: Job, settings: Dict[str, Any]) -> None:
         coll_mode = job.mode in COLL_DOWNLOAD_MODES
-        parsed = links.parse_link(job.link) if not coll_mode else None
+        links_mode = job.mode == MODE_LINKS
+        parsed = links.parse_link(job.link) if not (coll_mode or links_mode) else None
         out_root = Path(settings["out_dir"]).expanduser()
         try:
             out_root.mkdir(parents=True, exist_ok=True)
@@ -453,6 +480,8 @@ class Engine:
                     if not logged_in:
                         raise LoginRequired(msg("engine.coll_need_login"))
                     await self._collection_download(browser, job, settings, queue, logged_in, out_root)
+                elif links_mode:
+                    await self._links_download(browser, job, settings, queue, logged_in, out_root)
                 elif job.mode == MODE_SINGLE:
                     await self._single(browser, parsed, settings, queue, logged_in)
                 else:
@@ -497,8 +526,9 @@ class Engine:
         self.phase = "done"
         self.summary = msg("summary", done=self.files_done, skipped=self.files_skipped,
                            failed=self.files_failed, unmatched=self.posts_skipped,
-                           unavailable=self.posts_unavailable, known=self.posts_known)
-        if self.files_done == 0 and self.files_skipped == 0 and self.posts_known == 0:
+                           unavailable=self.posts_unavailable, known=self.posts_known,
+                           links_failed=self.queue_failed)
+        if self.files_done == 0 and self.files_skipped == 0 and self.posts_known == 0 and not self.queue_total:
             self.phase = "error" if self.files_failed or self.found_posts == 0 else "done"
             if self.found_posts == 0 and self.notes:
                 self.summary = self.notes[0]
@@ -668,6 +698,68 @@ class Engine:
                 self._pending_complete = None
             if index < len(names) and wait > 0:
                 await browser._sleep(random.uniform(wait, wait * 2))
+
+    async def _links_download(self, browser: InstagramBrowser, job: Job, settings: Dict[str, Any],
+                              queue: asyncio.Queue, logged_in: bool, out_root: Path) -> None:
+        """Birden çok linki sırayla indirir. Profil linkleri (ya da "Profilin tamamı" seçiliyse her linkin sahibi)
+        normal profil indirmesi gibi iner; gönderi/hikaye linkleri tek gönderi olarak. Instagram'ı kızdırmamak için
+        profiller arasında koleksiyon hesaplarındaki gibi bekler."""
+        items: List[str] = list(job.extra.get("links") or [])
+        base_mode = MODE_PROFILE if job.extra.get("base_mode") == MODE_PROFILE else MODE_SINGLE
+        wait = float(os.environ.get("INSTAGRAM_INDIRICI_ACCOUNT_WAIT", "20"))
+        self.queue_total = len(items)
+        self.log("info", msg("engine.queue_start", n=len(items)))
+        last_was_profile = False
+        done_users: set = set()
+        for index, link in enumerate(items, 1):
+            if self._cancel.is_set():
+                return
+            await self.pause_gate()
+            self.queue_index = index
+            self.author = ""
+            self._known = set()
+            self._jumped = False
+            self._progress_ctx = None
+            self.log("info", msg("engine.queue_item", i=index, n=len(items), link=link[:80]))
+            try:
+                parsed = links.parse_link(link)
+                if not parsed.ok:
+                    raise BrowserError(parsed.error or msg("link.not_found"))
+                if parsed.kind == links.SHARE:
+                    parsed = await browser.resolve_share(parsed.url)
+                as_profile = parsed.kind == links.PROFILE or base_mode == MODE_PROFILE
+                if as_profile:
+                    username = await self._owner_of(browser, parsed, logged_in)
+                    if username in done_users:
+                        continue
+                    done_users.add(username)
+                    if last_was_profile and wait > 0:
+                        await browser._sleep(random.uniform(wait, wait * 2))
+                    await self._profile(browser, username, settings, queue, logged_in, out_root)
+                    last_was_profile = True
+                else:
+                    await self._single(browser, parsed, settings, queue, logged_in)
+            except RateLimited as exc:
+                # Instagram yavaşlamamızı istedi: kalan linkleri zorlamadan bırak (bulunanlar iner).
+                self.rate_limited = True
+                self.queue_failed += len(items) - index + 1
+                note = msg("engine.queue_rate", i=index, n=len(items))
+                self.notes.append(note)
+                self.log("error", exc.message)
+                self.log("warn", note)
+                return
+            except (asyncio.CancelledError, Cancelled):
+                raise
+            except BrowserError as exc:
+                if self._cancel.is_set():
+                    raise
+                self.queue_failed += 1
+                self.log("warn", msg("engine.queue_item_failed", i=index, error=exc.message))
+            if self._pending_complete:
+                self._pending_extra.append(self._pending_complete)
+                self._pending_complete = None
+        self.author = ""
+        self.folder = str(out_root)
 
     # ------------------------------------------------------------ yeniden deneme ve bilgi dosyası
     async def _retry_failed(self, downloads: "DownloadPool") -> None:
@@ -1335,7 +1427,16 @@ class DownloadPool:
             self.engine.log("warn", msg("engine.caption_failed", name=path.name, error=str(exc)))
 
     async def _download_file(self, folder: Path, media_file: MediaFile, post: Optional[Post] = None) -> str:
-        """Sonuç: "downloaded", "skipped" (zaten vardı) ya da "failed"."""
+        """Sonuç: "downloaded", "skipped" (zaten vardı) ya da "failed". İnen ya da zaten olan dosyanın tarihi
+        gönderinin paylaşıldığı ana çekilir (galeri ve klasör sıralaması doğru olsun)."""
+        result = await self._download_file_inner(folder, media_file, post)
+        if result != "failed" and post is not None and post.taken_at:
+            got = existing_file(folder / Path(media_file.rel_stem), media_file.ext)
+            if got is not None:
+                set_post_time(got, post.taken_at)
+        return result
+
+    async def _download_file_inner(self, folder: Path, media_file: MediaFile, post: Optional[Post] = None) -> str:
         eng = self.engine
         stem_path = folder / Path(media_file.rel_stem)
         if existing_file(stem_path, media_file.ext):

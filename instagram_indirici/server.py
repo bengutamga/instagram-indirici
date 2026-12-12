@@ -20,7 +20,7 @@ from typing import Any, Dict, Optional
 
 from . import APP_NAME, __version__, i18n, links, report
 from .i18n import msg
-from .engine import (COLL_DOWNLOAD_MODES, COLL_SCAN_MODES, MODE_COOKIE, MODE_PROFILE, MODE_SINGLE, Engine, Job,
+from .engine import (COLL_DOWNLOAD_MODES, COLL_SCAN_MODES, MODE_COOKIE, MODE_LINKS, MODE_PROFILE, MODE_SINGLE, Engine, Job,
                      load_session_state)
 from .media import author_folder
 from .paths import app_data_dir, clean_settings, load_settings, save_settings
@@ -354,9 +354,7 @@ def make_handler(state: AppState):
             path = self.path.split("?", 1)[0]
 
             if path == "/api/parse":
-                parsed = links.parse_link(str(data.get("link") or ""))
-                return self._json({"ok": parsed.ok, "kind": parsed.kind, "message": parsed.describe().to_json(),
-                                   "username": parsed.username})
+                return self._json(links.parse_for_ui(str(data.get("link") or "")))
 
             if path == "/api/settings":
                 state.settings = clean_settings({**state.settings, **data})
@@ -375,7 +373,17 @@ def make_handler(state: AppState):
                          "type": str(extra.get("type") or "")[:60],
                          "accounts": [str(a)[:60] for a in (extra.get("accounts") or [])[:2000]
                                       if isinstance(a, str)]}
-                error = state.engine.start(Job(str(data.get("link") or ""), mode, state.settings, extra))
+                link_text = str(data.get("link") or "")
+                many = data.get("links")
+                if not isinstance(many, list):
+                    many = links.split_links(link_text) if mode in (MODE_SINGLE, MODE_PROFILE) else []
+                many = [str(x)[:500] for x in many if isinstance(x, str)][:2000]
+                if len(many) > 1 or (data.get("update") and many):
+                    job = Job(link_text, MODE_LINKS, state.settings,
+                              {"links": many, "base_mode": mode, "update": bool(data.get("update"))})
+                else:
+                    job = Job(link_text, mode, state.settings, extra)
+                error = state.engine.start(job)
                 if error:
                     return self._json({"error": error.to_json()}, 400)
                 return self._json({"ok": True})

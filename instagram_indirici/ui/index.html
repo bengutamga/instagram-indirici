@@ -77,6 +77,21 @@ h2 { font-size: 17px; font-weight: 650; margin: 0 0 12px; }
   background: var(--surface2); border: 2px solid transparent; border-radius: 16px;
 }
 .link-row input:focus { border-color: var(--accent); outline: none; }
+.link-row textarea {
+  flex: 1; min-width: 0; min-height: 54px; max-height: 170px; padding: 14px 16px; font-size: 16px; line-height: 1.5;
+  background: var(--surface2); border: 2px solid transparent; border-radius: 16px; resize: none; overflow-y: auto;
+  font-family: inherit; color: inherit; white-space: pre; overflow-x: hidden;
+}
+.link-row textarea:focus { border-color: var(--accent); outline: none; }
+/* geçmiş: arama, sıralama, toplu "yenileri indir" */
+.hist-tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 14px 0 4px; }
+.hist-tools input[type=search] { flex: 1 1 200px; min-width: 0; height: 44px; padding: 0 14px; border-radius: 12px; border: 0; background: var(--surface2); font-size: 15px; }
+.hist-tools .btn { min-height: 44px; padding: 0 14px; font-size: 14.5px; }
+.hist-go { position: sticky; bottom: 8px; margin: 10px 0; }
+.hist-go .btn { width: 100%; min-height: 50px; }
+.person .pick { display: flex; align-items: center; gap: 10px; }
+.person .pick input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); flex: none; }
+.hist-msg { color: var(--muted); font-size: 14px; margin: 6px; min-height: 1.2em; }
 .detect { min-height: 22px; margin-top: 10px; font-size: 14.5px; color: var(--muted); }
 .detect.ok { color: var(--ok); }
 .detect.err { color: var(--err); }
@@ -351,8 +366,8 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     <section class="card step" id="step1">
       <h2 data-i18n="ui.step1_title"></h2>
       <div class="link-row">
-        <input id="link" type="text" autocomplete="off" spellcheck="false" inputmode="url"
-               data-i18n-placeholder="ui.link_placeholder" aria-describedby="detect">
+        <textarea id="link" rows="1" autocomplete="off" spellcheck="false" inputmode="url" wrap="off"
+               data-i18n-placeholder="ui.link_placeholder" aria-describedby="detect"></textarea>
         <button class="btn" id="paste" type="button" data-i18n="ui.paste"></button>
       </div>
       <div class="detect" id="detect" aria-live="polite"></div>
@@ -475,6 +490,18 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
       <div class="tile"><small data-i18n="ui.hist_profiles"></small><b id="hist-profiles">0</b></div>
       <div class="tile"><small data-i18n="ui.hist_posts"></small><b id="hist-posts">0</b></div>
     </div>
+    <div class="hist-tools">
+      <input type="search" id="hist-search" data-i18n-placeholder="ui.hist_search" autocomplete="off" spellcheck="false">
+      <select id="hist-sort" aria-label="sort">
+        <option value="recent" data-i18n="ui.hist_sort_recent"></option>
+        <option value="name" data-i18n="ui.hist_sort_name"></option>
+        <option value="count" data-i18n="ui.hist_sort_count"></option>
+      </select>
+      <button class="btn" id="hist-all" type="button" data-i18n="ui.hist_select_all"></button>
+      <button class="btn" id="hist-none" type="button" data-i18n="ui.hist_select_none"></button>
+    </div>
+    <div class="hist-go"><button class="btn primary" id="hist-update" type="button"></button></div>
+    <p class="hist-msg" id="hist-msg" aria-live="polite"></p>
     <div id="hist-list"></div>
     <div class="empty" id="hist-empty" hidden>
       <b data-i18n="ui.hist_empty_title"></b>
@@ -791,7 +818,17 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     detect.className = 'detect ' + detectClass;
     detect.textContent = detectMsg ? renderMsg(detectMsg) : t('ui.detect_hint');
   }
+  let linkInfo = null;
+  function fitLink() {
+    const ta = $('link');
+    ta.style.height = 'auto';
+    ta.style.height = Math.min(ta.scrollHeight + 4, 170) + 'px';
+  }
   function setModeAvailability() {
+    if (linkKind === 'multi' && !$('mode-single').checked && !$('mode-profile').checked) {
+      const p = (linkInfo && linkInfo.message && linkInfo.message.params) || {};
+      if (p.posts === 0) $('mode-profile').checked = true; else $('mode-single').checked = true;
+    }
     const single = $('mode-single'), profile = $('mode-profile');
     single.disabled = linkKind === 'profile';
     if (linkKind === 'profile') profile.checked = true;
@@ -805,8 +842,8 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     const single = $('mode-single').checked;
     $('step3').hidden = !isProfile;
     const owner = linkKind && linkKind !== 'profile';
-    $('profile-hint').textContent = t(owner ? 'ui.mode_profile_desc_owner' : 'ui.mode_profile_desc');
-    const singleKey = { story: 'ui.mode_single_desc_story', highlight: 'ui.mode_single_desc_highlight' }[linkKind] || 'ui.mode_single_desc';
+    $('profile-hint').textContent = t(linkKind === 'multi' ? 'ui.mode_profile_desc_multi' : owner ? 'ui.mode_profile_desc_owner' : 'ui.mode_profile_desc');
+    const singleKey = { story: 'ui.mode_single_desc_story', highlight: 'ui.mode_single_desc_highlight', multi: 'ui.mode_single_desc_multi' }[linkKind] || 'ui.mode_single_desc';
     $('single-hint').textContent = t(singleKey);
     $('step2').classList.toggle('done', single || isProfile);
   }
@@ -824,6 +861,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
       const r = await api('/api/parse', { link: value });
       if (seq !== parseSeq) return;
       linkKind = r.ok ? r.kind : null;
+      linkInfo = r;
       detectMsg = r.message; detectClass = r.ok ? 'ok' : 'err';
       renderDetect();
       $('step1').classList.toggle('done', !!r.ok);
@@ -833,16 +871,16 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
       renderDetect();
     }
   }
-  window.igSetLink = (text) => { showView('download'); $('link').value = text; parseLink(); };
-  $('link').addEventListener('input', () => { clearTimeout(parseTimer); parseTimer = setTimeout(parseLink, 200); });
-  $('link').addEventListener('keydown', (e) => { if (e.key === 'Enter') startOrStop(); });
+  window.igSetLink = (text) => { showView('download'); $('link').value = text; fitLink(); parseLink(); };
+  $('link').addEventListener('input', () => { fitLink(); clearTimeout(parseTimer); parseTimer = setTimeout(parseLink, 200); });
+  $('link').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); startOrStop(); } });
   $('paste').addEventListener('click', async () => {
     let text = '';
     try {
       if (bridge) text = (await api('/api/clipboard')).text || '';
       else text = await navigator.clipboard.readText();
     } catch (e) { /* izin yoksa elle yapıştırma */ }
-    if (text) { $('link').value = text.trim(); parseLink(); return; }
+    if (text) { $('link').value = text.trim(); fitLink(); parseLink(); return; }
     $('link').focus();
     detectMsg = { key: platform === 'mobile' ? 'ui.paste_hint_mobile' : 'ui.paste_hint_desktop' }; detectClass = '';
     renderDetect();
@@ -980,16 +1018,39 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     try { return new Date(ts * 1000).toLocaleDateString(langCode, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }); }
     catch (e) { return new Date(ts * 1000).toDateString(); }
   }
+  const histChecked = new Set();
+  const histKey = (p) => p.user_id || p.username || '';
+  const norm = (x) => String(x || '').toLocaleLowerCase(langCode).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i');
+  function histVisible() {
+    const q = norm($('hist-search').value.trim().replace(/^@/, ''));
+    let list = (histData.profiles || []).filter(p => !q || norm(p.username).includes(q));
+    const sort = $('hist-sort').value;
+    if (sort === 'name') list = list.slice().sort((a, b) => String(a.username || '').localeCompare(String(b.username || ''), langCode, { sensitivity: 'base' }));
+    else if (sort === 'count') list = list.slice().sort((a, b) => b.count - a.count || b.last - a.last);
+    return list;
+  }
   function renderHistory() {
     const list = $('hist-list');
     list.textContent = '';
     const profiles = histData.profiles || [];
+    const known = new Set(profiles.map(histKey));
+    for (const k of [...histChecked]) if (!known.has(k)) histChecked.delete(k);
     $('hist-profiles').textContent = String(profiles.length);
     $('hist-posts').textContent = String(histData.total || 0);
-    $('hist-empty').hidden = profiles.length > 0;
-    let lastDay = 0;
+    const shown = histVisible();
+    $('hist-empty').hidden = shown.length > 0;
+    $('hist-empty').firstElementChild.textContent = profiles.length ? t('ui.hist_nomatch') : t('ui.hist_empty_title');
+    $('hist-empty').lastElementChild.hidden = profiles.length > 0;
+    const picked = shown.filter(p => histChecked.has(histKey(p)) && p.username).length;
+    $('hist-update').textContent = picked ? t('ui.hist_update_selected', { n: picked }) : t('ui.hist_update_all', { n: shown.filter(p => p.username).length });
+    $('hist-update').disabled = running || !shown.some(p => p.username);
+    $('hist-all').disabled = $('hist-none').disabled = !shown.length;
+    if ($('hist-sort').value !== 'recent') {
+      for (const p of shown) list.appendChild(personCard(p));
+      return;
+    }
     const byDay = new Map();
-    for (const p of profiles) { const k = dayKey(p.last); if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(p); }
+    for (const p of shown) { const k = dayKey(p.last); if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(p); }
     for (const [k, items] of byDay) {
       const head = el('div'); head.className = 'day';
       head.appendChild(el('div', dayLabel(items[0].last)));
@@ -1002,9 +1063,13 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     const card = el('div'); card.className = 'person';
     const av = el('div', (p.username || '?').charAt(0)); av.className = 'av'; av.setAttribute('aria-hidden', 'true');
     const info = el('div');
-    const nm = el('div', '@' + (p.username || '?')); nm.className = 'nm';
+    const pick = el('label'); pick.className = 'pick';
+    const cb = el('input'); cb.type = 'checkbox'; cb.checked = histChecked.has(histKey(p)); cb.disabled = !p.username;
+    cb.onchange = () => { if (cb.checked) histChecked.add(histKey(p)); else histChecked.delete(histKey(p)); renderHistory(); };
+    const nm = el('span', '@' + (p.username || '?')); nm.className = 'nm';
+    pick.appendChild(cb); pick.appendChild(nm);
     const meta = el('div', t('ui.hist_posts_n', { n: p.count })); meta.className = 'meta';
-    info.appendChild(nm); info.appendChild(meta);
+    info.appendChild(pick); info.appendChild(meta);
     card.appendChild(av); card.appendChild(info);
     const acts = el('div'); acts.className = 'acts';
     if (p.username) {
@@ -1027,6 +1092,29 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     card.appendChild(acts);
     return card;
   }
+
+  async function startUpdate(profiles) {
+    $('hist-msg').textContent = '';
+    if (running || !profiles.length) return;
+    try {
+      await api('/api/start', { link: '', links: profiles.map(p => 'https://www.instagram.com/' + p.username + '/'),
+                                mode: 'profile', update: true, settings: readSettings() });
+      showView('download');
+      clearLog();
+      $('progress').hidden = false;
+      $('progress').scrollIntoView({ block: 'start' });
+      poll(true);
+    } catch (e) { $('hist-msg').textContent = errText(e); }
+  }
+  $('hist-update').addEventListener('click', () => {
+    const shown = histVisible().filter(p => p.username);
+    const picked = shown.filter(p => histChecked.has(histKey(p)));
+    startUpdate(picked.length ? picked : shown);
+  });
+  $('hist-all').addEventListener('click', () => { for (const p of histVisible()) if (p.username) histChecked.add(histKey(p)); renderHistory(); });
+  $('hist-none').addEventListener('click', () => { histChecked.clear(); renderHistory(); });
+  $('hist-search').addEventListener('input', renderHistory);
+  $('hist-sort').addEventListener('change', renderHistory);
 
   // ---------------- başlat / durdur
   async function startOrStop() {
@@ -1231,6 +1319,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
       e.disabled = running || (e.id === 'mode-single' && linkKind === 'profile');
     });
     document.querySelectorAll('#hist-list .btn.danger').forEach(b => { b.disabled = running; });
+    $('hist-update').disabled = running || !histVisible().length;
     if (s.version) $('version').textContent = t('ui.version', { v: s.version });
     const acc = s.logged_in === true;
     $('account').classList.toggle('on', acc);
@@ -1250,7 +1339,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
 
     const total = s.files_total, finished = s.files_done + s.files_skipped + s.files_failed;
     let status = '', sub = '', pct = null;
-    const who = s.author ? `${s.author}: ` : '';
+    const who = (s.queue_total ? t('ui.queue_prefix', { i: s.queue_index || 1, n: s.queue_total }) : '') + (s.author ? `${s.author}: ` : '');
     if (s.mode === 'cookie' && running) {
       status = t('ui.cookie_title');
       sub = '';

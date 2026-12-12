@@ -111,6 +111,53 @@ object Links {
         return ""
     }
 
+    /**
+     * Metindeki bütün Instagram linklerini ve satırda tek başına duran kullanıcı adlarını sırayla döndürür
+     * (Python links.split_links ile aynı; ortak test vakaları links.json "split").
+     */
+    fun split(text: String?): List<String> {
+        val found = ArrayList<String>()
+        val seen = HashSet<String>()
+        for (raw in (text ?: "").lines()) {
+            val line = raw.trim()
+            if (line.isEmpty()) continue
+            val name = if (line.startsWith("@")) line.substring(1) else line
+            val items = ArrayList<String>()
+            val keys = ArrayList<String>()
+            if (USERNAME.matches(name) && !DOMAIN_END.containsMatchIn(name)) {
+                items += line; keys += "@" + name.lowercase()
+            } else {
+                for (m in URL_RX.findAll(line)) {
+                    val item = m.value.trimEnd { it in TRAIL }
+                    val rest = item.substringAfter("://").trimEnd('/')
+                    val slash = rest.indexOf('/')
+                    val host = (if (slash < 0) rest else rest.substring(0, slash)).lowercase().removePrefix("www.")
+                    items += item; keys += host + (if (slash < 0) "" else rest.substring(slash))
+                }
+            }
+            for (i in items.indices) if (seen.add(keys[i])) found += items[i]
+        }
+        return found
+    }
+
+    /** Arayüzün link kutusu için: tek link mi, birden çok link mi; türü ve mesaj (Python parse_for_ui). */
+    fun parseForUi(text: String?): org.json.JSONObject {
+        val many = split(text)
+        if (many.size > 1) {
+            val good = many.map { parse(it) }.filter { it.ok }
+            val profiles = good.count { it.kind == PROFILE }
+            if (good.isEmpty()) return org.json.JSONObject().put("ok", false).put("kind", org.json.JSONObject.NULL)
+                .put("message", msg("link.multi_none", "n" to many.size).toJson()).put("username", "").put("count", many.size)
+            val bad = many.size - good.size
+            return org.json.JSONObject().put("ok", true).put("kind", "multi").put("count", many.size).put("bad", bad).put("username", "")
+                .put("message", msg(if (bad > 0) "link.multi_detected_bad" else "link.multi_detected", "n" to many.size,
+                    "profiles" to profiles, "posts" to good.size - profiles, "bad" to bad).toJson())
+        }
+        val p = parse(text)
+        return org.json.JSONObject().put("ok", p.ok).put("kind", p.kind ?: org.json.JSONObject.NULL)
+            .put("message", p.describe().toJson()).put("username", p.username).put("count", if (p.ok) 1 else 0)
+    }
+
     fun parse(raw: String?): Parsed {
         val text = (raw ?: "").trim()
         if (text.isEmpty()) return fail("link.empty")

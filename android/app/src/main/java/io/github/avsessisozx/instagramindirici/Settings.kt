@@ -124,6 +124,8 @@ data class SettingsValues(
 
 /** Testlerin uygulamayı sahte Instagram sunucusuna yönlendirmesi ve beklemeleri kısaltması için. */
 object TestHooks {
+    /** Sırayla indirilen profiller arası bekleme (ms); null = 20 sn. */
+    @Volatile var accountWaitMs: Long? = null
     @Volatile var baseUrl: String? = null
     @Volatile var sinkFactory: (() -> MediaSink)? = null
     @Volatile var historyFile: java.io.File? = null
