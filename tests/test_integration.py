@@ -600,7 +600,13 @@ class IntegrationTests(unittest.TestCase):
     def test_d3_rate_limited_waits_and_continues(self):
         self.ensure_login()
         self.fake.rate_after = 2
-        self.fake.rate_window = 12
+        # Kısıtlama süreyle değil "istemci 20 sn gönderi listesi istemeyince" kalkar: tarayıcının kısa
+        # beklemeleri (1-2 sn) aşamaz, yalnız uygulamanın kendi uzun beklemesi (engine.auto_wait) aşar.
+        # Eskiden 12 sn'lik süre penceresiydi; yavaş CI'da kısa bekleme bile pencereyi aşıp test düşüyordu.
+        self.fake.rate_quiet = 20
+        eski = os.environ.get("INSTAGRAM_INDIRICI_RESUME_WAIT")
+        os.environ["INSTAGRAM_INDIRICI_RESUME_WAIT"] = "30"
+        self.addCleanup(os.environ.__setitem__, "INSTAGRAM_INDIRICI_RESUME_WAIT", eski or "8")
         snap, out = self.run_job(fi.PROFILE_OK, "profile", stories=False, highlights=False, avatar=False,
                                  history=True, auto_continue=True, timeout=240)
         self.assertEqual(snap["phase"], "done", snap["summary"])

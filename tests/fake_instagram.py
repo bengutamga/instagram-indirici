@@ -342,6 +342,9 @@ class FakeInstagram:
         self.session_kill_after = 0    # bu kadar liste sayfasından sonra oturumu kapatır (Instagram'ın yaptığı gibi)
         self.rate_after = 0            # bu kadar liste sayfasından sonra her liste isteği 429 …
         self.rate_window = 0.0         # … bu kadar saniye boyunca
+        self.rate_quiet = 0.0          # (rate_window yerine) liste istekleri, istemci bu kadar saniye REST gönderi listesi
+                                       # istemeyene kadar reddedilir: CI'nin hızından bağımsız "uzun bekleyince açılır"
+        self.rate_last = 0.0
         self.feed_pages = 0
         self.rate_started = 0.0
         self.highlights_batch_truncate = False  # çoklu istekte sadece ilk öne çıkanın öğeleri gelir
@@ -678,10 +681,18 @@ def make_handler(fake: FakeInstagram):
             return self.send(200, JPEG + base.encode(), "image/jpeg")
 
         # ---- API
-        def list_blocked(self) -> Optional[str]:
+        def list_blocked(self, feed: bool = False) -> Optional[str]:
             """Liste isteği (REST, GraphQL, kaydırma) için oturum kapatma / kısıtlama durumu."""
             if fake.session_kill_after and fake.feed_pages >= fake.session_kill_after and self.logged_in():
                 return "kill"
+            if fake.rate_after and fake.feed_pages >= fake.rate_after and fake.rate_quiet:
+                now = time.monotonic()
+                if fake.rate_last and now - fake.rate_last >= fake.rate_quiet:
+                    fake.rate_quiet = 0.0  # istemci yeterince bekledi: kısıtlama kalktı
+                    return None
+                if feed:  # sessizlik REST gönderi listesine göre ölçülür (sayfanın kendi istekleri saymaz)
+                    fake.rate_last = now
+                return "rate"
             if fake.rate_after and fake.feed_pages >= fake.rate_after:
                 if not fake.rate_started:
                     fake.rate_started = time.monotonic()
@@ -745,7 +756,7 @@ def make_handler(fake: FakeInstagram):
             if m:
                 if fake.break_rest:
                     return self.html("<html><body>Bir hata oluştu</body></html>", 500)
-                blocked = self.list_blocked()
+                blocked = self.list_blocked(feed=True)
                 if blocked:
                     return self.blocked_response(blocked)
                 if not self.logged_in():
