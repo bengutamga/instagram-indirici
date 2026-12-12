@@ -463,4 +463,55 @@ class EndToEndTest {
         assertEquals("true", js("document.getElementById('wizard').hidden === true"))
         Core.history().clear()
     }
+    @Test
+    fun e1_historySearchAndUpdateSelected() {
+        Core.history().clear()
+        TestHooks.accountWaitMs = 0L
+        try {
+            Core.history().mark("1001", "eski1", "all", "post", profile)
+            Core.history().mark("1003", "eski2", "all", "post", "bos.hesap")
+            launch()
+            clickId("tab-history")
+            assertTrue("geçmiş listelenmedi", waitUntil(5_000) { js("document.querySelectorAll('#hist-list .person').length") == "2" })
+            js("(function(){var s=document.getElementById('hist-search'); s.value='zzz'; s.dispatchEvent(new Event('input')); return true;})()")
+            assertEquals("0", js("document.querySelectorAll('#hist-list .person').length"))
+            js("(function(){var s=document.getElementById('hist-search'); s.value='SAHTE'; s.dispatchEvent(new Event('input')); return true;})()")
+            assertEquals("1", js("document.querySelectorAll('#hist-list .person').length"))
+            assertTrue(jsText("document.getElementById('hist-update').textContent").contains("Listedeki 1"))
+            screenshot("23_gecmis_arama")
+            clickId("hist-update")
+            assertTrue("yenileri indir başlamadı: " + jsText("document.getElementById('hist-msg').textContent"),
+                waitUntil(10_000) { Core.engine.running || Core.engine.snapshot(0).optInt("queue_total") > 0 })
+            assertTrue(waitUntil(180_000) { !Core.engine.running })
+            val snap = Core.engine.snapshot(0)
+            assertEquals(logs(snap), "done", snap.getString("phase"))
+            assertEquals(1, snap.getInt("queue_total"))
+            assertTrue(files().toString(), files().any { it.startsWith("$profile/") })
+            assertFalse(files().toString(), files().any { it.startsWith("bos.hesap/") })
+            Thread.sleep(1500)
+            screenshot("24_yenileri_indirildi")
+        } finally {
+            TestHooks.accountWaitMs = null
+            Core.history().clear()
+        }
+    }
+
+    @Test
+    fun e2_severalLinksInOrder() {
+        TestHooks.accountWaitMs = 0L
+        try {
+            launch()
+            val post = Links.shortcodeFromId((3400000000000000000L + 1001L * 1000L + 2).toString())
+            setLink("https://www.instagram.com/p/$post/\nhttps://www.instagram.com/explore/\n@$profile")
+            assertTrue(jsText("document.getElementById('detect').textContent").contains("3 satırdan 1 tanesi"))
+            assertEquals("true", js("document.getElementById('mode-single').checked"))
+            screenshot("25_coklu_link")
+            val snap = startAndWait()
+            assertEquals(logs(snap), "done", snap.getString("phase"))
+            assertEquals(3, snap.getInt("queue_total"))
+            assertEquals(1, snap.getInt("queue_failed"))
+            assertTrue(files().toString(), files().any { it.startsWith("$profile/") })
+            screenshot("26_coklu_link_bitti")
+        } finally { TestHooks.accountWaitMs = null }
+    }
 }
