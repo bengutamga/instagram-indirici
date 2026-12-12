@@ -1,0 +1,365 @@
+12-12 16:53:48.089  4646  4678 I TestRunner: started: c5_screenRebuiltDuringCollection(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:53:48.090   521  1680 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 16:53:48.093  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:48.093  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:48.093  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode 1
+12-12 16:53:48.094  1111  2247 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=33, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@bedcbf3
+12-12 16:53:48.095   521  2448 W InputManager-JNI: Input channel object '1f0ee io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:53:48.104   521   912 W InputManager-JNI: Input channel object '9ce89a8 Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 16:53:48.135  4646  4678 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:53:48.141  1735  1735 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 16:53:48.145  1656  1986 I AiAiEcho: Predicting[0]:
+12-12 16:53:48.145  1656  1986 I AiAiEcho: EchoTargets:
+12-12 16:53:48.145  1656  1986 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:53:48.145  1656  1986 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:53:48.146  1656  1986 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 16:53:48.159  1735  2365 I A       : group apa_head_suggest not present without account in *
+12-12 16:53:48.160  1735  2365 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.003S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M14.623S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M44.183S (ONE_TO_FIVE_MINUTES))
+12-12 16:53:48.161  1735  2365 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 16:53:48.165  1735  2547 I A       : Using proto config with mendel
+12-12 16:53:48.166  1735  2547 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-12 16:53:48.176   838   886 D SplashScreenView: Build android.window.SplashScreenView{d089baa V.E...... ......ID 0,0-0,0}
+12-12 16:53:48.176   838   886 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:53:48.176   838   886 D SplashScreenView: Branding: view: android.view.View{b94439b G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:53:48.179  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@6850776 in: PRE_ON_CREATE
+12-12 16:53:48.181  4646  4646 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:53:48.195  1735  2547 I A       : Using proto config with mendel
+12-12 16:53:48.207  4646  4646 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:53:48.218  1111  1111 D SearchTargetUtil:  query= size=15
+12-12 16:53:48.218  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=12 12 portal manifestation,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=12 12 portal manifestation searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 04f08018-e639-4958-9ea6-12f6adfcacd6
+12-12 16:53:48.218  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=free doughnuts krispy kreme,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=free doughnuts krispy kreme searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 9f63b05a-863a-448d-ac0f-24862df2fc7f
+12-12 16:53:48.218  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=iowa hawkeyes wrestling,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=iowa hawkeyes wrestling searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 655a7fcb-c21c-4ecb-8995-bd522c38c280
+12-12 16:53:48.218  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=ace attorney game awards,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=ace attorney game awards searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e30c5542-83f0-4039-b4ef-a46f7aa4a260
+12-12 16:53:48.218  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=elephant newborn visit keepers,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=elephant newborn visit keepers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4cc2fcd9-afc3-4fc0-91f0-57de83cc87de
+12-12 16:53:48.218  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa voyager 1,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=nasa voyager 1 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b8470f50-5d30-420c-9459-af9d05be655e
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=kith nike air max 95,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=kith nike air max 95 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 7b89a513-a56e-4089-987c-a65066f6ad20
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=cdc measles deaths,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=cdc measles deaths searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e41747f3-d9ef-4a57-9824-f1a47a85451c
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=apple iphone settlement,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=apple iphone settlement searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c901fecc-f4aa-423e-88ea-44508cb9913b
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=4k blu ray,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=4k blu ray searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: d604c9af-c84c-466a-ab7b-12efaadba54c
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=geminids meteor showers,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=geminids meteor showers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 39580182-2d0d-4910-b67d-a2b0fb0aad0b
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAgCAMAAABjCgsuAAAAwFBMVEX///8AMI7HBDoAHYgAKYwAH4kALo0AAIIAK4wAJIoADYUAGYcABoQAJosAFYbFACrx8va2u9RFWJ7q6/L5+fvFADDGADTj5e42TJlmdKygp8iutNAbOpI/U5x3grTV1+aRo8nig43DABvIACTBxdqBi7iWnsNve7AwR5dMXqFgbqkWQZdhebF7j72lttRIZKbRwdHcwMvnvsXwur7uqq/nlJzaYXDTP1bUSV714OLwz9PlqbLflJ/dcH7WU2bPLEkbWxlAAAACD0lEQVQ4ja2U6XaqMBCAgwRCEoiACy4gKhER27pVrbTa93+rJlBbxa3n3Pv94Jj4MTDMZAD433QnLQu1O3+T691Uo9DQFUh9+7EepkiFulIA8aM7woBA5QSY3NXt1DzTBXiS9pyb4ZGlXAAhZu5131H0Sz8H1a7oHY2e+7oBLaxplFGdeRd6V1OFrgsJY02VaNPZ03P/xeFh6Jvlb+VNEaWqSnGSS5zPF8vV63qw2VY3oA4NVvZ7hZTl0lsliqqSRqPZHO7AGMPfpO1dtnz/GOwPn9XCklJF0myIVdQ8ZMCFOC7sfTQcRqdS5UeNqm+D1+WCvzy7wNdRkXM2rJyTm9F2v14t5k7/KZGZW8Rz2fcDts1TsxpVNuvVci6Cziyh4mM/MfydwSo6Bm0cisf3U5/KoMZ5PRgvboiiaPi5/1hlIe/3AvU0aI5hQLk2mFX42Xu2y3/4TJW1ooxRjZimSXDRQsFk1hbVbvF6qcRUwSSIZUF5pyb/5FMR2Bpz0aMOQ+Wm8AgkcS0cpcfi15BsKQPVZK6xG5Z9VQvsjobS44ZjirxVlngxDcSq3HKc0LE9pSj+2Wn1HIcLUmbGZRuAlKhjm1mE/27JN2shgX9lYoSmFYCU+qXTYZtxh187MSChiTiVk/L2rTlRT0gPeOj+VDh7IdQGwCU3J8IFIyRyHZXP0h3qqrzyR9oJfxib/8AXVhox9/TOzzgAAAAASUVORK5CYII=,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=buffalo bills football,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=Buffalo Bills searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 447017ec-013c-45fb-8928-6a7134948572
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=student discovers new snake species,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=student discovers new snake species searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: dab3b263-ec00-433e-bacc-d9912e20b6ea
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nyt connections hints,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=nyt connections hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6ca6e5a4-a135-4db1-8c2f-77dbb38f4bab
+12-12 16:53:48.219  1111  1111 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIADAAMAMBIgACEQEDEQH/xAAcAAABBAMBAAAAAAAAAAAAAAAEAwUGBwABAgj/xAA0EAACAQIEBQEGAwkAAAAAAAABAgMEEQAFEiEGEzFBUWEUInGBwdEykaEVFiRCkpPh8PH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAQME/8QAIxEAAQQBBAEFAAAAAAAAAAAAAQACESEDEjFR8HEEE0GRof/aAAwDAQACEQMRAD8AVzniimoapqWd7OtiQIzt8wPXAC8YUDEASMT4EbfbDZxZNPBnEvKkKK4Unfa9rX/zgaE1EioZuaqk7uWVRq23sV284RDgQOVs1uItklPv74Zf15rf22+2HHI8+o83leOll1sgufdI2+YxDKzJqaGkSZJjdn0j+YW3+HjB/BNOlNm0wjBAMCncAd/Q+LYWjIBJFIv9oUx0lWGq7Y6041Huowpa2Cs1B8+p+Zm4a5WyBiwF7WvvbAcdPC0+uD+HL2JdDcMO23Qfl5w68RQROzmeVo0ljMRZOq9wf98YaMi4bs5qknqZoYSVAVbEnsNxcDe/xGOf1BLj4Fd+fH0njAi0tmVC1MsUBZm3LGxUm3X7nGcOvFHV+0c4HmU4JUppZLMRYjztjqspo6HSk80iG5bVJENTDbboB+mG6CSN5J5FcuWRUc67mwZtrdu+3/AmZ5x7GhZiJ/AoccHdSOt4uSklSGCHmSOAVB7gmwOMouLpZZ1jngQaiANNwb4h9M8lQZPa6a2pvwvf3vUbC3ywQkPulvaYYyotaV7Ej0HyxqzBkdRNkSOx3ngOyNGw2Ur40oHicRPPEoMRYEjoR479rbA/ixGqHMZaaFgJ5ICdjGrEXA+FsXdmOQZTmrRvmVDDUNGCELjcX64EHBfDXUZRTj4Fh9cVr9KpEqnEkkznMhGxMvLXSjSS2Oxvt+uFocsq3zPMFpKe86rG7pzNZN9Vjcd9r4ts8E8M3v8AsmK/o7j64Iy/h3KMpllky2iSB5gBIwZmLWvbqT5OMzZJ5Vkqh6w11AzoYxQHWCWmDbj+nbGqV5q2TREkdRIWAURMTp9Dcdvpj0TYAW7YxQB0A/LFa97SCCmSwt0lq//Z,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=the simpsons hit and run,group_id=web108638,response_id=2f4f3187-7372-4b94-a8de-e8b843a943d6,support_query_builder=false,} searchAction=The Simpsons: Hit & Run searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 271ce895-8555-469b-82ec-7bd9de39beee
+12-12 16:53:48.241  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@6850776 in: CREATED
+12-12 16:53:48.242  4646  4646 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@6850776
+12-12 16:53:48.253  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@6850776 in: STARTED
+12-12 16:53:48.254  4646  4646 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@6850776
+12-12 16:53:48.254  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@6850776 in: RESUMED
+12-12 16:53:48.255  4646  4646 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@6850776
+12-12 16:53:48.328   521   540 W ziparchive: Unable to open '/data/app/~~CGMjJITDpVjm6vcOuSgRhA==/io.github.avsessisozx.instagramindirici-RMBOifh05MKIEWapgQweQg==/base.dm': No such file or directory
+12-12 16:53:48.329   521   540 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +174ms
+12-12 16:53:48.339   838   885 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@b2cc876
+12-12 16:53:48.340   521  2456 W InputManager-JNI: Input channel object 'c47e75a Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:53:48.346  5157  5157 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@dd188b6
+12-12 16:53:48.351   521   536 W InputManager-JNI: Input channel object '12b18f2 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:53:48.353  1111  1154 I ImeTracker: com.google.android.apps.nexuslauncher:3ea34046: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:53:48.353  1111  1154 I ImeTracker: com.google.android.apps.nexuslauncher:3ea34046: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-12 16:53:48.361  1735  2965 I PBSessionCacheImpl: Deleted sessionId[7632407791063025] from persistence.
+12-12 16:53:48.361  1111  2247 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 16:53:48.361  1111  1402 I IPCThreadState: oneway function results for code 2 on binder at 0x7245ee6328f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 16:53:48.364  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:48.367  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:48.367  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode 1
+12-12 16:53:48.371   521  2404 I ImeTracker: io.github.avsessisozx.instagramindirici:12dc18e8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:53:48.371   521  2404 I ImeTracker: io.github.avsessisozx.instagramindirici:12dc18e8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:53:48.374  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:48.374  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:48.374  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:48.377  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:48.377  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:48.378  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:53:48.379  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:53:48.380  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:53:48.380  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:53:48.383  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:53:48.419  4646  4678 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-12 16:53:48.478   336  6306 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:53:48.479   336  6307 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:53:48.479   336  6307 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133f030
+12-12 16:53:48.479   336  6307 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:53:48.481   336  6308 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:53:48.481   336  6308 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af13407d0
+12-12 16:53:48.482   336  6308 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:53:48.767   521  2456 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 16:53:48.968  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:48.968  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:48.975  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:48.975  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:48.986   838   909 D EGL_emulation: app_time_stats: avg=195.37ms min=12.65ms max=697.59ms count=6
+12-12 16:53:48.988   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:48.992   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:49.198   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:49.199   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:49.372  4646  4698 D EGL_emulation: app_time_stats: avg=55.03ms min=11.46ms max=367.27ms count=19
+12-12 16:53:49.983  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:49.983  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:50.002   838   909 D EGL_emulation: app_time_stats: avg=203.23ms min=10.79ms max=764.84ms count=5
+12-12 16:53:50.214   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:50.217   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:50.413   336   368 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.12ms>
+12-12 16:53:50.414   336   368 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.07ms>
+12-12 16:53:50.414   336   368 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.08ms>
+12-12 16:53:50.415   336   368 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.03ms>
+12-12 16:53:50.637  4646  4698 D EGL_emulation: app_time_stats: avg=52.71ms min=12.94ms max=482.56ms count=24
+12-12 16:53:50.767  4646  4895 D TrafficStats: tagSocket(199) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:50.768  4646  4896 D TrafficStats: tagSocket(212) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:50.982  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:50.982  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:50.988  4646  4646 I ActivityThread: Schedule relaunch activity: io.github.avsessisozx.instagramindirici.MainActivity
+12-12 16:53:50.989  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@6850776 in: PAUSED
+12-12 16:53:50.989  4646  4646 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@6850776
+12-12 16:53:50.989  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@6850776 in: STOPPED
+12-12 16:53:50.990  4646  4646 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@6850776
+12-12 16:53:50.993  4646  4646 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:53:50.994  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@6850776 in: DESTROYED
+12-12 16:53:50.994  4646  4646 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:53:50.999  4646  4646 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@a1c2129
+12-12 16:53:51.001  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@74d6809 in: PRE_ON_CREATE
+12-12 16:53:51.001  4646  4646 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-12 16:53:51.002   838   909 D EGL_emulation: app_time_stats: avg=333.23ms min=48.94ms max=750.43ms count=3
+12-12 16:53:51.007  4646  4646 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:53:51.024  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@74d6809 in: CREATED
+12-12 16:53:51.024  4646  4646 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@74d6809
+12-12 16:53:51.026  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@74d6809 in: STARTED
+12-12 16:53:51.030  4646  4646 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@74d6809
+12-12 16:53:51.032  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@74d6809 in: RESUMED
+12-12 16:53:51.032  4646  4646 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@74d6809
+12-12 16:53:51.055  4715  4765 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-12 16:53:51.055  4715  4765 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-12 16:53:51.186   336  6312 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:53:51.187   336  6313 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:53:51.187   336  6313 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133f030
+12-12 16:53:51.187   336  6313 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:53:51.188   336  6314 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:53:51.188   336  6314 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af13407d0
+12-12 16:53:51.188   336  6314 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:53:51.271   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:51.272   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:51.608  1735  1735 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+12-12 16:53:51.612  1735  2965 W LocationOracle: getBestLocation(): no location is available
+12-12 16:53:51.613  1735  2660 I NetworkRecognitionRnr: Using pair HTTP connection
+12-12 16:53:51.614  1735  2608 I A       : [Upload] Connected
+12-12 16:53:51.615  1735  2320 W LocationOracle: No location returned by GMS core getLastLocation()
+12-12 16:53:51.617  1735  2318 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-12 16:53:51.618  1735  2608 I NetworkRecognitionRnr: Using pair HTTP connection
+12-12 16:53:51.620  1735  1735 E A       : onError
+12-12 16:53:51.620  1735  1735 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-12 16:53:51.620  1735  1735 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-12 16:53:51.620  1735  1735 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:53:51.620  1735  1735 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:53:51.620  1735  1735 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:53:51.620  1735  1735 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-12 16:53:51.620  1735  1735 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-12 16:53:51.620  1735  1735 E A       : 	... 15 more
+12-12 16:53:51.620  1735  1735 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-12 16:53:51.620  1735  1735 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-12 16:53:51.620  1735  1735 E A       : 	... 12 more
+12-12 16:53:51.622  1735  6315 I A       : [Upload] Connected
+12-12 16:53:51.623  1735  2320 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-12 16:53:51.625  1735  1735 W A       : Failed to sync device settings.
+12-12 16:53:51.625  1735  1735 I A       : Retrying to sync device settings.
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: Exception in upload method
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.c(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.e(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:53:51.626  1735  2365 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-12 16:53:51.638  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:51.638  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:51.639  5732  6015 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService started execution. cause:4 exec_start_elapsed_seconds: 175 [CONTEXT service_id=218 ]
+12-12 16:53:51.643  5732  6015 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService finished executing. cause:4 result: 1 elapsed_millis: 26 uptime_millis: 26 exec_start_elapsed_seconds: 175 [CONTEXT service_id=218 ]
+12-12 16:53:51.737  4646  4698 D EGL_emulation: app_time_stats: avg=274.97ms min=105.58ms max=524.08ms count=4
+12-12 16:53:51.985  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:51.985  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:52.204   838   909 D EGL_emulation: app_time_stats: avg=300.51ms min=84.23ms max=713.21ms count=4
+12-12 16:53:52.216   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:52.217   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:52.740  4646  4698 D EGL_emulation: app_time_stats: avg=143.24ms min=14.83ms max=616.61ms count=7
+12-12 16:53:53.004  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:53.004  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:53.219   838   909 D EGL_emulation: app_time_stats: avg=338.29ms min=47.99ms max=764.60ms count=3
+12-12 16:53:53.231   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:53.232   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:53.626   521  2686 D ConnectivityService: requestNetwork for uid/pid:10131/1735 activeRequest: null callbackRequest: 154 [NetworkRequest [ REQUEST id=154, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-12 16:53:53.628   336   368 I netd    : networkSetPermissionForNetwork(101, 0) <1.41ms>
+12-12 16:53:53.634   521   769 D ConnectivityService: NetReassign [154 : null → 101] [c 0] [a 5] [i 2]
+12-12 16:53:53.634   521   769 D ConnectivityService: reportNetworkConnectivity(100, false) by 10131
+12-12 16:53:53.635  1011  2457 D NetworkMonitor/100: Forcing reevaluation for UID 10131. Dns signal count: 0
+12-12 16:53:53.636  1011  6319 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-12 16:53:53.637  1011  6318 D TrafficStats: tagSocket(105) with statsTag=0xffffff81, statsUid=-1
+12-12 16:53:53.637  1011  6319 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-12 16:53:53.638   336  6320 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-12 16:53:53.638  1011  6318 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-12 16:53:53.638   336  6320 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c81347e10
+12-12 16:53:53.640   336  6321 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-12 16:53:53.640   336  6321 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c6134af10
+12-12 16:53:53.641   336  6322 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-12 16:53:53.641   336  6322 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c81347ef0
+12-12 16:53:53.642  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.642   336  6323 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-12 16:53:53.642   336  6323 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133b010
+12-12 16:53:53.643  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.644  1011  6319 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 7ms OK 142.251.150.120,2001:4860:4826:7800::
+12-12 16:53:53.644  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.644  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.645  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.645  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.646  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.646  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.647  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.647   336  6324 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-12 16:53:53.648  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.648   336  6325 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:53:53.648   336  6325 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c81347e10
+12-12 16:53:53.648   336  6325 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+12-12 16:53:53.648   336  6326 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:53:53.648   336  6326 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c81347ef0
+12-12 16:53:53.648   336  6326 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-12 16:53:53.649  1011  6319 D TrafficStats: tagSocket(105) with statsTag=0xffffff81, statsUid=-1
+12-12 16:53:53.649  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.650  1011  1011 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.651  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.652  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.653  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.653  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.654  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.655  1011  1011 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:53:53.655  1011  6318 D NetworkMonitor/100: PROBE_DNS www.google.com 18ms OK 142.251.150.119,142.251.154.119,142.251.156.119,142.251.155.119,142.251.151.119,142.251.157.119,142.251.152.119,142.251.153.119,2001:4860:4828:7700::,2001:4860:482c:7700::,2001:4860:4829:7700::,2001:4860:4827:7700::,2001:4860:4826:7700::,2001:4860:482b:7700::,2001:4860:482a:7700::,2001:4860:482d:7700::
+12-12 16:53:53.656   336  6327 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-12 16:53:53.657   336  6328 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:53:53.657   336  6328 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c6134af10
+12-12 16:53:53.657   336  6328 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-12 16:53:53.657   336  6329 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:53:53.657   336  6329 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133b010
+12-12 16:53:53.657   336  6329 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+12-12 16:53:53.660  1011  6318 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-12 16:53:53.683  1011  6319 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=38ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sat, 12 Dec 2026 16:53:53 GMT], X-Android-Received-Millis=[1797094433683], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797094433666]}
+12-12 16:53:53.712  1011  6318 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=55ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sat, 12 Dec 2026 16:53:53 GMT], X-Android-Received-Millis=[1797094433711], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797094433695]}
+12-12 16:53:53.713  1011  6317 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=77ms
+12-12 16:53:53.713   521   769 D ConnectivityService: [100 WIFI] validation passed
+12-12 16:53:54.007  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:54.007  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:54.186  4646  4698 D EGL_emulation: app_time_stats: avg=103.31ms min=15.31ms max=613.67ms count=14
+12-12 16:53:54.205   838   838 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 16:53:54.231   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:54.233   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:54.269   838   909 D EGL_emulation: app_time_stats: avg=262.48ms min=49.59ms max=748.82ms count=4
+12-12 16:53:55.010  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:55.010  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:55.174  1735  2965 W A       : [Download] response code: 400
+12-12 16:53:55.231   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:55.232   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:55.403  4646  4698 D EGL_emulation: app_time_stats: avg=608.52ms min=601.20ms max=615.84ms count=2
+12-12 16:53:55.815   521   537 I WifiService: releaseWifiLock uid=10192
+12-12 16:53:55.821   838   909 D EGL_emulation: app_time_stats: avg=387.94ms min=49.01ms max=748.33ms count=4
+12-12 16:53:56.015  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:56.015  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:56.247   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:56.250   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:57.519  4646  4698 D EGL_emulation: app_time_stats: avg=1057.82ms min=599.55ms max=1516.08ms count=2
+12-12 16:53:58.434  5732  5732 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-12 16:53:58.531  1660  1720 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:53:58.535  1660  1720 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/13_ekran_yeniden_kuruldu.png. Uid: 10192
+12-12 16:53:58.556   838   886 D SplashScreenView: Build android.window.SplashScreenView{a4a888b V.E...... ......ID 0,0-0,0}
+12-12 16:53:58.556   838   886 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:53:58.556   838   886 D SplashScreenView: Branding: view: android.view.View{dd8ad68 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:53:58.557  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@74d6809 in: PAUSED
+12-12 16:53:58.558  4646  4646 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@74d6809
+12-12 16:53:58.596  4210  4347 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-12 16:53:58.597   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:53:58.621  5732  6316 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-12 16:53:58.635  4646  4698 D EGL_emulation: app_time_stats: avg=1115.84ms min=1115.84ms max=1115.84ms count=1
+12-12 16:53:58.640  5732  6015 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 90 uptime_millis: 90 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-12 16:53:58.655  5157  5179 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:53:58.699  5732  6333 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-12 16:53:58.707  5732  6015 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 11 uptime_millis: 11 exec_start_elapsed_seconds: 182 [CONTEXT service_id=218 ]
+12-12 16:53:58.812   521   540 W ziparchive: Unable to open '/data/app/~~uxCVVpYYUvvUDgk9XKMIeQ==/io.github.avsessisozx.instagramindirici.test-cCb69LM0eHrUaYC5_zlNlA==/base.dm': No such file or directory
+12-12 16:53:58.814   521   540 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +261ms
+12-12 16:53:58.830   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:53:58.830   521  1680 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 16:53:58.838   838   885 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@c572267
+12-12 16:53:58.840  1111  2247 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=37, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@5dee4a4
+12-12 16:53:58.844  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:58.844  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:58.844  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode 1
+12-12 16:53:58.857  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@74d6809 in: STOPPED
+12-12 16:53:58.857  4646  4646 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@74d6809
+12-12 16:53:58.871  4646  4646 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:53:58.873  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@74d6809 in: DESTROYED
+12-12 16:53:58.874  4646  4646 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:53:58.874  1735  1735 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 16:53:58.875  4646  4678 I TestRunner: finished: c5_screenRebuiltDuringCollection(io.github.avsessisozx.instagramindirici.EndToEndTest)

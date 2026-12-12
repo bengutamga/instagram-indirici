@@ -1,0 +1,4 @@
+12-12 16:52:23.220  4646  4678 I TestRunner: started: finders(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:52:23.258  1416  2228 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:5 result: 1 elapsed_millis: 143 uptime_millis: 143 exec_start_elapsed_seconds: 87 [CONTEXT service_id=218 ]
+12-12 16:52:23.261  1656  2186 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-12 16:52:23.299  4646  4678 I TestRunner: finished: finders(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

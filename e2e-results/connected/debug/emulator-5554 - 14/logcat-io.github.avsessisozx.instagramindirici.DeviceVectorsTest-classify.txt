@@ -1,0 +1,2 @@
+12-12 16:52:23.600  4646  4678 I TestRunner: started: classify(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:52:23.621  4646  4678 I TestRunner: finished: classify(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

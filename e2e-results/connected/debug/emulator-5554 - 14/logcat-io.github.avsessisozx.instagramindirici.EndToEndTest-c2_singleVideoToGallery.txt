@@ -1,0 +1,251 @@
+12-12 16:53:21.974  4646  4678 I TestRunner: started: c2_singleVideoToGallery(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:53:21.990  4646  4646 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@607cbc3
+12-12 16:53:22.005  1111  1111 D SearchTargetUtil:  query= size=15
+12-12 16:53:22.005  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=12 12 portal manifestation,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=12 12 portal manifestation searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: d1a02588-9e84-45ce-8ac1-571b628425f3
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=free doughnuts krispy kreme,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=free doughnuts krispy kreme searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 03b6248a-a54c-4add-a038-dfbbfc302172
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=iowa hawkeyes wrestling,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=iowa hawkeyes wrestling searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: fb7befec-d42f-4648-98e6-a9d558be3d65
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=ace attorney game awards,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=ace attorney game awards searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 503ac896-1c43-47da-9ca5-4b9703c7e42c
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=elephant newborn visit keepers,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=elephant newborn visit keepers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 8466b176-17eb-4874-a9b0-8c45a5a56fd7
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa voyager 1,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=nasa voyager 1 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 89c38f69-f0a0-4e95-8ff1-1f5d47637ec8
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=kith nike air max 95,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=kith nike air max 95 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 14b9002d-c854-444a-8d78-1d675cfaf376
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=cdc measles deaths,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=cdc measles deaths searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 472be08e-c21d-4903-b1f0-deb3ff66b80f
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=apple iphone settlement,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=apple iphone settlement searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 426b71f5-c419-421b-9afe-6f26e3328914
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=4k blu ray,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=4k blu ray searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: fa0017ea-baf0-4acb-a47e-fc20f9f4df18
+12-12 16:53:22.006  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=geminids meteor showers,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=geminids meteor showers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b6f18dd7-c9f8-4949-9ac1-1d044311a9ba
+12-12 16:53:22.007  1111  1111 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAgCAMAAABjCgsuAAAAwFBMVEX///8AMI7HBDoAHYgAKYwAH4kALo0AAIIAK4wAJIoADYUAGYcABoQAJosAFYbFACrx8va2u9RFWJ7q6/L5+fvFADDGADTj5e42TJlmdKygp8iutNAbOpI/U5x3grTV1+aRo8nig43DABvIACTBxdqBi7iWnsNve7AwR5dMXqFgbqkWQZdhebF7j72lttRIZKbRwdHcwMvnvsXwur7uqq/nlJzaYXDTP1bUSV714OLwz9PlqbLflJ/dcH7WU2bPLEkbWxlAAAACD0lEQVQ4ja2U6XaqMBCAgwRCEoiACy4gKhER27pVrbTa93+rJlBbxa3n3Pv94Jj4MTDMZAD433QnLQu1O3+T691Uo9DQFUh9+7EepkiFulIA8aM7woBA5QSY3NXt1DzTBXiS9pyb4ZGlXAAhZu5131H0Sz8H1a7oHY2e+7oBLaxplFGdeRd6V1OFrgsJY02VaNPZ03P/xeFh6Jvlb+VNEaWqSnGSS5zPF8vV63qw2VY3oA4NVvZ7hZTl0lsliqqSRqPZHO7AGMPfpO1dtnz/GOwPn9XCklJF0myIVdQ8ZMCFOC7sfTQcRqdS5UeNqm+D1+WCvzy7wNdRkXM2rJyTm9F2v14t5k7/KZGZW8Rz2fcDts1TsxpVNuvVci6Cziyh4mM/MfydwSo6Bm0cisf3U5/KoMZ5PRgvboiiaPi5/1hlIe/3AvU0aI5hQLk2mFX42Xu2y3/4TJW1ooxRjZimSXDRQsFk1hbVbvF6qcRUwSSIZUF5pyb/5FMR2Bpz0aMOQ+Wm8AgkcS0cpcfi15BsKQPVZK6xG5Z9VQvsjobS44ZjirxVlngxDcSq3HKc0LE9pSj+2Wn1HIcLUmbGZRuAlKhjm1mE/27JN2shgX9lYoSmFYCU+qXTYZtxh187MSChiTiVk/L2rTlRT0gPeOj+VDh7IdQGwCU3J8IFIyRyHZXP0h3qqrzyR9oJfxib/8AXVhox9/TOzzgAAAAASUVORK5CYII=,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=buffalo bills football,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=Buffalo Bills searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 3dd70f9c-2011-40bc-8e39-9800eeacd336
+12-12 16:53:22.007  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=student discovers new snake species,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=student discovers new snake species searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: dc5b987f-4dea-4783-bb28-a46c3e5024da
+12-12 16:53:22.007  1111  1111 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nyt connections hints,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=nyt connections hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6424f872-3a6f-4729-8d40-06ee021e5a1a
+12-12 16:53:22.008  1111  1111 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIADAAMAMBIgACEQEDEQH/xAAcAAABBAMBAAAAAAAAAAAAAAAEAwUGBwABAgj/xAA0EAACAQIEBQEGAwkAAAAAAAABAgMEEQAFEiEGEzFBUWEUInGBwdEykaEVFiRCkpPh8PH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAQME/8QAIxEAAQQBBAEFAAAAAAAAAAAAAQACESEDEjFR8HEEE0GRof/aAAwDAQACEQMRAD8AVzniimoapqWd7OtiQIzt8wPXAC8YUDEASMT4EbfbDZxZNPBnEvKkKK4Unfa9rX/zgaE1EioZuaqk7uWVRq23sV284RDgQOVs1uItklPv74Zf15rf22+2HHI8+o83leOll1sgufdI2+YxDKzJqaGkSZJjdn0j+YW3+HjB/BNOlNm0wjBAMCncAd/Q+LYWjIBJFIv9oUx0lWGq7Y6041Huowpa2Cs1B8+p+Zm4a5WyBiwF7WvvbAcdPC0+uD+HL2JdDcMO23Qfl5w68RQROzmeVo0ljMRZOq9wf98YaMi4bs5qknqZoYSVAVbEnsNxcDe/xGOf1BLj4Fd+fH0njAi0tmVC1MsUBZm3LGxUm3X7nGcOvFHV+0c4HmU4JUppZLMRYjztjqspo6HSk80iG5bVJENTDbboB+mG6CSN5J5FcuWRUc67mwZtrdu+3/AmZ5x7GhZiJ/AoccHdSOt4uSklSGCHmSOAVB7gmwOMouLpZZ1jngQaiANNwb4h9M8lQZPa6a2pvwvf3vUbC3ywQkPulvaYYyotaV7Ej0HyxqzBkdRNkSOx3ngOyNGw2Ur40oHicRPPEoMRYEjoR479rbA/ixGqHMZaaFgJ5ICdjGrEXA+FsXdmOQZTmrRvmVDDUNGCELjcX64EHBfDXUZRTj4Fh9cVr9KpEqnEkkznMhGxMvLXSjSS2Oxvt+uFocsq3zPMFpKe86rG7pzNZN9Vjcd9r4ts8E8M3v8AsmK/o7j64Iy/h3KMpllky2iSB5gBIwZmLWvbqT5OMzZJ5Vkqh6w11AzoYxQHWCWmDbj+nbGqV5q2TREkdRIWAURMTp9Dcdvpj0TYAW7YxQB0A/LFa97SCCmSwt0lq//Z,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=the simpsons hit and run,group_id=web108638,response_id=8282a0a3-a8b7-432e-871c-8baba35ca70d,support_query_builder=false,} searchAction=The Simpsons: Hit & Run searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e6e9af24-3920-4086-84fb-99aed7fe61c9
+12-12 16:53:22.011   521  2456 W InputManager-JNI: Input channel object '3002140 io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:53:22.079  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-12 16:53:22.096  5732  6131 W SystemServiceRegistry: No service published for: contexthub
+12-12 16:53:22.114  5781  5876 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:53:22.115  5781  5876 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 16:53:22.143  1660  1706 I MediaProvider: Deleted 0 0 0 0 0 0 0 items on external due to io.github.avsessisozx.instagramindirici
+12-12 16:53:22.158  4646  4678 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:53:22.195  5157  5157 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@5877b82
+12-12 16:53:22.204   521   537 W InputManager-JNI: Input channel object '93b63d4 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:53:22.222  5732  5774 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-12 16:53:22.224  5732  6131 W .gms.persistent: Long monitor contention with owner highpool[5] (5966) at java.io.InputStream android.content.res.AssetManager.openNonAsset(int, java.lang.String, int)(AssetManager.java:1027) waiters=0 in int android.content.res.AssetManager.getResourceIdentifier(java.lang.String, java.lang.String, java.lang.String) for 101ms
+12-12 16:53:22.225  5732  6131 W ChimeraUtils: Module com.google.android.gms.location__nonwearable missing resource location_module_display_name(0)
+12-12 16:53:22.246   838   886 D SplashScreenView: Build android.window.SplashScreenView{8033d33 V.E...... ......ID 0,0-0,0}
+12-12 16:53:22.246   838   886 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:53:22.246   838   886 D SplashScreenView: Branding: view: android.view.View{e78c8f0 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:53:22.256  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 143 uptime_millis: 143 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-12 16:53:22.264   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:53:22.280  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5a5644a in: PRE_ON_CREATE
+12-12 16:53:22.281  4646  4646 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:53:22.328  4646  4646 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:53:22.369  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5a5644a in: CREATED
+12-12 16:53:22.369  4646  4646 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5a5644a
+12-12 16:53:22.371  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5a5644a in: STARTED
+12-12 16:53:22.372  4646  4646 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5a5644a
+12-12 16:53:22.374  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5a5644a in: RESUMED
+12-12 16:53:22.374  4646  4646 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5a5644a
+12-12 16:53:22.386   336  6166 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10132 0}
+12-12 16:53:22.389  3171  3204 D TrafficStats: tagSocket(120) with statsTag=0x1809, statsUid=-1
+12-12 16:53:22.390  3171  3204 D TrafficStats: tagSocket(120) with statsTag=0x1809, statsUid=-1
+12-12 16:53:22.391  3171  3204 D TrafficStats: tagSocket(120) with statsTag=0x1809, statsUid=-1
+12-12 16:53:22.392  3171  3171 W binder:3171_2: type=1400 audit(0.0:197): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 16:53:22.400  3171  3204 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 16:53:22.407  3171  3204 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 16:53:22.400  3171  3171 W binder:3171_2: type=1400 audit(0.0:198): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 16:53:22.418  5732  5774 I GCoreUlr: WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-12 16:53:22.517  5732  5774 I GCoreUlr: Unbound from all signal providers.
+12-12 16:53:22.538  5732  5732 I GCoreUlr: Unbound from all signal providers.
+12-12 16:53:22.538  5732  5732 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-12 16:53:22.587  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.588  5781  5876 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
+12-12 16:53:22.604  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.620   521   540 W ziparchive: Unable to open '/data/app/~~CGMjJITDpVjm6vcOuSgRhA==/io.github.avsessisozx.instagramindirici-RMBOifh05MKIEWapgQweQg==/base.dm': No such file or directory
+12-12 16:53:22.621   521   540 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +380ms
+12-12 16:53:22.646   838   885 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@32a798f
+12-12 16:53:22.653   521   537 I ImeTracker: io.github.avsessisozx.instagramindirici:cdacb827: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:53:22.654   521   537 I ImeTracker: io.github.avsessisozx.instagramindirici:cdacb827: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:53:22.656   521  2447 W InputManager-JNI: Input channel object '5290760 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:53:22.658  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:53:22.659  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:53:22.661  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.661  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:53:22.661  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:53:22.667  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:53:22.678  5781  5877 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-12 16:53:22.680  1111  2247 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 16:53:22.682  1111  3101 I IPCThreadState: oneway function results for code 2 on binder at 0x7245ee628ba0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 16:53:22.683  1111  1154 I ImeTracker: com.google.android.apps.nexuslauncher:d4e579e3: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:53:22.684  1111  1154 I ImeTracker: com.google.android.apps.nexuslauncher:d4e579e3: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-12 16:53:22.688  1735  2965 I PBSessionCacheImpl: Deleted sessionId[7632407791063010] from persistence.
+12-12 16:53:22.691  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:22.691  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:22.691  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:22.691  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:22.692  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:22.692  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:22.692  1735  2547 W SearchServiceCore: Abort, client detached.
+12-12 16:53:22.694  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:22.694  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:22.694  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode 1
+12-12 16:53:22.695  5781  5877 E Pay     : [Migration operation] Active tapandpay account not found! [CONTEXT service_id=198 ]
+12-12 16:53:22.700  5781  5877 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-12 16:53:22.718  5781  5877 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-12 16:53:22.722  5781  5877 I Pay     : Migration already completed. [CONTEXT service_id=198 ]
+12-12 16:53:22.722  5781  5877 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-12 16:53:22.722  5781  5877 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-12 16:53:22.722  5781  5877 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-12 16:53:22.723  5781  5877 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-12 16:53:22.723  5781  5877 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-12 16:53:22.725  5781  5877 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-12 16:53:22.728  5781  5877 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-12 16:53:22.730  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 93 uptime_millis: 93 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.843  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.861  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 37 uptime_millis: 37 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.870   336  6169 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10132 0}
+12-12 16:53:22.871   336  6170 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:53:22.871   336  6170 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c6134ab90
+12-12 16:53:22.871   336  6170 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-12 16:53:22.874   336  6171 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:53:22.874   336  6171 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780ac1347850
+12-12 16:53:22.875   336  6171 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-12 16:53:22.877  5781  5877 D TrafficStats: tagSocket(159) with statsTag=0x30003000, statsUid=-1
+12-12 16:53:22.900  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.902  5781  5877 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-12 16:53:22.903  5781  5877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 16:53:22.903  5781  5877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 16:53:22.906  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 15 uptime_millis: 15 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.948  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.955  5781  5877 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-12 16:53:22.955  5781  5877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 16:53:22.955  5781  5877 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 16:53:22.957  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 35 uptime_millis: 35 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.975   336  6172 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:53:22.976   336  6174 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:53:22.977   336  6174 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133f4b0
+12-12 16:53:22.977   336  6174 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:53:22.978   336  6173 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:53:22.980   336  6173 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133f030
+12-12 16:53:22.980   336  6173 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:53:22.996  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:22.998  5781  5876 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-12 16:53:22.999  5781  5876 W Pay     : No account found on the task or the device. Notification task will not be rescheduled. [CONTEXT service_id=198 ]
+12-12 16:53:23.000  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:23.056  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:23.062  5732  5954 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 40 uptime_millis: 40 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:23.100  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:23.110  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 23 uptime_millis: 23 exec_start_elapsed_seconds: 146 [CONTEXT service_id=218 ]
+12-12 16:53:23.134  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:5 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+12-12 16:53:23.156  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:5 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+12-12 16:53:23.252   838   909 D EGL_emulation: app_time_stats: avg=365.94ms min=11.29ms max=900.55ms count=4
+12-12 16:53:23.308  5781  5877 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:53:23.316   521   827 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 16:53:23.320  5781  5877 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:53:23.339  1058  1058 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-12 16:53:23.340  1058  1058 D CarrierSvcBindHelper: No carrier app for: 0
+12-12 16:53:23.341  1034  1034 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 16:53:23.341  1034  1034 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 16:53:23.342   838   838 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-12 16:53:23.344   839  4236 I PermissionControllerServiceImpl: Updating user sensitive for uid 10154
+12-12 16:53:23.382   521   628 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-12 16:53:23.386   838   908 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-12 16:53:23.392   838   908 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-12 16:53:23.393   838   908 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-12 16:53:23.393   838   908 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-12 16:53:23.396   838   908 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-12 16:53:23.396  1058  1340 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-12 16:53:23.400   838   908 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-12 16:53:23.404   838   908 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-12 16:53:23.405   838   908 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-12 16:53:23.415   521   549 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-12 16:53:23.415   521   549 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-12 16:53:23.418  5732  5988 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 16:53:23.423   838   908 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-12 16:53:23.424   838   908 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-12 16:53:23.426   838   908 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-12 16:53:23.428  1660  2963 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:53:23.429  1660  2963 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:53:23.430  1660  2963 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:53:23.430  1660  2963 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:53:23.433  5732  6131 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 16:53:23.441  1660  2963 I MediaProvider: Open with lower FS for /storage/emulated/0/DCIM/Instagram/sahte.kisi/Reels/.pending-1797699203-2025-10-08_Gönderi 1_C8vOfxsY0Yp.mp4. Uid: 10192
+12-12 16:53:23.447  1660  2963 D MediaProvider: Moving /storage/emulated/0/DCIM/Instagram/sahte.kisi/Reels/.pending-1797699203-2025-10-08_Gönderi 1_C8vOfxsY0Yp.mp4 to /storage/emulated/0/DCIM/Instagram/sahte.kisi/Reels/2025-10-08_Gönderi 1_C8vOfxsY0Yp.mp4
+12-12 16:53:23.451  1656  1656 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-12 16:53:23.452  1656  3235 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-12 16:53:23.452  1656  3235 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-12 16:53:23.457   463   904 W MPEG4Extractor: Identified supported mpeg4 through LegacySniffMPEG4.
+12-12 16:53:23.461   463   904 W MPEG4Extractor: Identified supported mpeg4 through LegacySniffMPEG4.
+12-12 16:53:23.468  5732  5771 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 16:53:23.471  1660  2963 W MediaProvider: Ignoring mutation of datetaken from io.github.avsessisozx.instagramindirici
+12-12 16:53:23.472  5732  5771 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 16:53:23.489  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+12-12 16:53:23.504  5732  5774 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+12-12 16:53:23.518  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:23.518  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:23.534  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:23.535  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:23.557   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:23.564   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:23.754  4646  4698 D EGL_emulation: app_time_stats: avg=112.28ms min=8.10ms max=374.58ms count=10
+12-12 16:53:23.767   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:23.771   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:23.836  4210  4391 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@c26d79e
+12-12 16:53:24.209   838   838 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 16:53:24.213  1735  1735 W JobService: onNetworkChanged() not implemented in com.google.android.apps.gsa.tasks.BackgroundTasksJobService. Must override in a subclass.
+12-12 16:53:24.213  2969  2969 W JobService: onNetworkChanged() not implemented in com.android.voicemail.impl.scheduling.TaskSchedulerJobService. Must override in a subclass.
+12-12 16:53:24.337   521   897 I WifiService: releaseWifiLock uid=10192
+12-12 16:53:24.353   838   909 D EGL_emulation: app_time_stats: avg=157.30ms min=11.46ms max=545.03ms count=7
+12-12 16:53:24.459  5781  5876 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:53:24.462  5781  5876 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:53:24.485  5781  5876 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 16:53:24.488  5781  5876 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 16:53:24.536  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:24.536  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:24.764   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:24.765   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:25.185   521  2333 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 16:53:25.224  4646  4698 D EGL_emulation: app_time_stats: avg=40.88ms min=5.21ms max=940.67ms count=32
+12-12 16:53:25.230  1660  6182 W MediaProvider: Ignoring mutation of datetaken from io.github.avsessisozx.instagramindirici
+12-12 16:53:25.388  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:25.388  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:25.395  1656  2135 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:53:25.396  1656  2135 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:53:25.397  1660  6182 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external due to io.github.avsessisozx.instagramindirici
+12-12 16:53:25.405   838   886 D SplashScreenView: Build android.window.SplashScreenView{64eae8e V.E...... ......ID 0,0-0,0}
+12-12 16:53:25.405   838   886 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:53:25.405   838   886 D SplashScreenView: Branding: view: android.view.View{883c6af G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:53:25.410   838   909 D EGL_emulation: app_time_stats: avg=211.25ms min=16.02ms max=606.42ms count=5
+12-12 16:53:25.411  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5a5644a in: PAUSED
+12-12 16:53:25.411  4646  4646 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5a5644a
+12-12 16:53:25.428   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:25.430   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:53:25.460  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 149 [CONTEXT service_id=218 ]
+12-12 16:53:25.474  5732  5956 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 20 uptime_millis: 20 exec_start_elapsed_seconds: 149 [CONTEXT service_id=218 ]
+12-12 16:53:25.475   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:25.494  5157  5179 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:53:25.631   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:25.637   838   908 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:53:25.723   521   540 W ziparchive: Unable to open '/data/app/~~uxCVVpYYUvvUDgk9XKMIeQ==/io.github.avsessisozx.instagramindirici.test-cCb69LM0eHrUaYC5_zlNlA==/base.dm': No such file or directory
+12-12 16:53:25.729   521   540 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +319ms
+12-12 16:53:25.730   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:53:25.740  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:25.741  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:53:25.741  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode 1
+12-12 16:53:25.742  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5a5644a in: STOPPED
+12-12 16:53:25.743  4646  4646 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5a5644a
+12-12 16:53:25.755  4646  4646 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:53:25.769  1735  2347 I A       : group apa_head_suggest not present without account in *
+12-12 16:53:25.769  1735  2347 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.008S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT1M52.227S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M21.788S (ONE_TO_FIVE_MINUTES))
+12-12 16:53:25.770  1735  2347 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 16:53:25.771   838   885 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@63fdca7
+12-12 16:53:25.772   521  1680 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 16:53:25.773  1111  2247 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=25, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@a990006
+12-12 16:53:25.778  1735  2547 I A       : Using proto config with mendel
+12-12 16:53:25.788  1735  1735 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 16:53:25.791  1735  2547 I A       : Using proto config with mendel
+12-12 16:53:25.796  1656  1986 I AiAiEcho: Predicting[0]:
+12-12 16:53:25.798  1656  1986 I AiAiEcho: EchoTargets:
+12-12 16:53:25.798  1656  1986 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:53:25.799  1656  1986 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:53:25.800  1656  1986 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 16:53:25.800   521   827 W InputManager-JNI: Input channel object '9575921 Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 16:53:25.809  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5a5644a in: DESTROYED
+12-12 16:53:25.809  4646  4646 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:53:25.809  4646  4678 I TestRunner: finished: c2_singleVideoToGallery(io.github.avsessisozx.instagramindirici.EndToEndTest)

@@ -1,0 +1,685 @@
+12-12 16:52:45.441  4646  4678 I TestRunner: started: a2_shareMenuFillsLink(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:52:45.443  5180  5180 E gs.intelligence: Not starting debugger since process cannot load the jdwp agent.
+12-12 16:52:45.451   400  1142 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-12 16:52:45.451   400  1142 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (15761 us)
+12-12 16:52:45.453   521  2333 W InputManager-JNI: Input channel object '6f160 io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:52:45.463  1416  1424 I .gms.persistent: Background young concurrent copying GC freed 249773(10MB) AllocSpace objects, 0(0B) LOS objects, 27% free, 23MB/31MB, paused 86us,31us total 329.973ms
+12-12 16:52:45.472  1111  1111 I ContentCaptureHelper: Setting logging level to DEBUG
+12-12 16:52:45.472  1111  1111 D ContentCaptureManager: setFlushViewTreeAppearingEventDisabled(): setting to false
+12-12 16:52:45.472  1111  1111 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-12 16:52:45.479  5157  5179 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:52:45.482  1416  5010 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 16:52:45.491  4646  4678 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:52:45.493  1416  5010 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 16:52:45.494  3171  4617 W DG      : [flow devicekey] DroidGuardRunner.newVmProcessForFastSignalCollection(): Fast program not found [CONTEXT service_id=25 ]
+12-12 16:52:45.501  1416  5010 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 16:52:45.506  1537  4115 W MDD     : MDDManager Clearing MDD since FilesMetadata failed or needs migration.
+12-12 16:52:45.509  1111  1111 I Choreographer: Skipped 52 frames!  The application may be doing too much work on its main thread.
+12-12 16:52:45.520  1462  4930 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:52:45.534  1111  1111 D TISBindHelper: TIS service connected
+12-12 16:52:45.534  1111  1111 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@91b5743
+12-12 16:52:45.534  1111  1111 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-12 16:52:45.535  1111  1111 D MainContentCaptureSession: handleScheduleFlush(act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-12 16:52:45.545  1111  1154 I ImeTracker: com.google.android.apps.nexuslauncher:3f5b24cd: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:52:45.545  1111  1154 I ImeTracker: com.google.android.apps.nexuslauncher:3f5b24cd: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-12 16:52:45.546  1462  4930 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:52:45.549  1462  4930 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:52:45.577   838   886 D SplashScreenView: Build android.window.SplashScreenView{e88f654 V.E...... ......ID 0,0-0,0}
+12-12 16:52:45.577   838   886 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:52:45.577   838   886 D SplashScreenView: Branding: view: android.view.View{456a9fd G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:52:45.594  1462  4930 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:52:45.594  1537  4115 I DownloadManager: DownloadManager.downloadInternal():385 Download for nebulae-lc-artifacts scheduled with params DownloadParams{allowMetered=false, requireCharging=false, foreground=false, immediately=false, priority=0}
+12-12 16:52:45.602  1537  4115 I JobSchedulerImpl: JobSchedulerImpl.schedule():91 Schedule task: mdd_download_task_unmetered_battery (id=-1811300920). Success.
+12-12 16:52:45.618  1462  4930 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:52:45.619  1462  4930 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:52:45.626   135   135 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-12 16:52:45.626  5157  5179 I Gralloc4: mapper 4.x is not supported
+12-12 16:52:45.644  1537  1927 I SP      : Successfully got manifest for dynamic_art-manifest: manifests:dynamic_art-20220108
+12-12 16:52:45.650  1537  1927 I SP      : Successfully got manifest for transformer_concept-manifest: manifests:transformer_concept-2023011913
+12-12 16:52:45.652   521  2456 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-12 16:52:45.654  1537  1927 I SP      : Successfully got manifest for delight-manifest: manifests:delight-2023020919
+12-12 16:52:45.676  3633  4903 I ConfigUpdater: Update started
+12-12 16:52:45.686  1537  1927 I SuperDelight: SuperDelightDownloadMetadataParser.parse():185 SuperDelightDownloadMetadataParser#parse(delight): Manifest parsed with 885 packs
+12-12 16:52:45.695  1537  1927 I SP      : Successfully got manifest for content_cache-manifest: manifests:content_cache-2022112214
+12-12 16:52:45.700  1537  1927 I SP      : <==== Finishing job {m:b:u:l, bg}, 476 ms. elapsed since start
+12-12 16:52:45.701  1537  1927 I SP      : Download stopped: emoji:60932fe37d5f6d7a3e60488d8a1755c4, succeeded, size: 89667
+12-12 16:52:45.704  5180  5180 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10118; state: ENABLED
+12-12 16:52:45.710  5180  5180 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10118; state: ENABLED
+12-12 16:52:45.715  1537  1621 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():568 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2023020919
+12-12 16:52:45.722  1537  1927 I SP      : Syncing dynamic_art (20220108) with slices: [b1f6f47a53f7820be91b9fe247728980, 305f81355a729e382ea9f374dd286d9f], metadata: false
+12-12 16:52:45.722  1537  1927 I SP      : Successfully got manifest for gboard-small-speech-packs-manifest: manifests:gboard-small-speech-packs-1327534105
+12-12 16:52:45.728  1416  4999 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 16:52:45.735  1537  4115 I SpeechPackManager: SpeechPackManager$2.onSuccess():359 refreshManifest() : Refreshed URL = https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json
+12-12 16:52:45.746  1462  3543 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:52:45.751   521   521 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-12 16:52:45.757  1537  1537 I JobSchedulerImpl: JobSchedulerImpl$TaskRunnerJobService.onStartJob():204 onStartJob(): mdd_download_task_unmetered_battery.
+12-12 16:52:45.757  1537  1537 I MDDTaskScheduler: MDDTaskScheduler$Runner.onRunTask():41 task mdd_download_task_unmetered_battery started
+12-12 16:52:45.757  1537  1537 I DownloadManager: DownloadManager.startDownload():471 start download of nebulae-lc-artifacts
+12-12 16:52:45.759  1537  1613 E MDDMetricsProcessor: MDDMetricsProcessor.processDownloadSuccess():87 nebulae-lc-artifacts is not requested
+12-12 16:52:45.761   521  2258 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-12 16:52:45.762  1984  5215 D DownloadManager: [7] Starting
+12-12 16:52:45.765  1537  1537 I JobSchedulerImpl: JobSchedulerImpl$TaskRunnerJobService$Callback.onSuccess():379 Task: mdd_download_task_unmetered_battery successes.
+12-12 16:52:45.773  1462  3543 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:52:45.775   521  2258 I RemoteProvisionSysSvc: Fetching key 10132 for client 20653116
+12-12 16:52:45.775   521  2258 I RegistrationProxy: getKeyAsync operation started with callback 228648389
+12-12 16:52:45.775  3744  3844 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10132, callback: 256373381
+12-12 16:52:45.776  3744  3844 I RkpdRegistrationBinder: Key successfully assigned to client
+12-12 16:52:45.782   521   521 I RemoteProvisionSysSvc: Successfully fetched key for client 20653116
+12-12 16:52:45.805  5180  5180 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/SettingsIntelligenceGooglePrebuilt/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.settings.intelligence
+12-12 16:52:45.809  5180  5180 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-12 16:52:45.825  1537  1927 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-12 16:52:45.847  5180  5180 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-12 16:52:45.860  1537  1927 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}
+12-12 16:52:45.864  1537  1927 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 2 candidates
+12-12 16:52:45.877  1735  1735 I ImeTracker: com.google.android.googlequicksearchbox:search:e1ae09e3: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:52:45.877  1735  1735 I ImeTracker: com.google.android.googlequicksearchbox:search:e1ae09e3: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-12 16:52:45.879   521  2448 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=0
+12-12 16:52:45.879   521  2448 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (57 us)
+12-12 16:52:45.879   521  2448 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-12 16:52:45.879   521  2448 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (30 us)
+12-12 16:52:45.879   521  2448 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=0
+12-12 16:52:45.879   521  2448 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (23 us)
+12-12 16:52:45.890  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:45.890  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:52:45.890  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:52:45.891  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:45.891  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.892  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:45.892  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:45.892  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:45.893  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.893  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:45.896  1537  1927 I SP      : Scheduling: download registered, 0 started, 0 paused, 2 scheduled, 2 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}
+12-12 16:52:45.900  1537  1927 I SP      : Syncing transformer_concept (2023011913) with slices: [2023011913_en], metadata: false
+12-12 16:52:45.903  1537  1927 I SP      : Syncing content_cache (2022112214) with slices: [e9a5a2de48a4f8b9a658b411bcfb375d, 8722425f4121ffdea802b1066df73991, fa1da98da1212aad6fb9a8efaff48148], metadata: true
+12-12 16:52:45.909  1735  1735 W PhoneWindow: Previously focused view reported id 2131435089 during save, but can't be found during restore.
+12-12 16:52:45.910  1735  1735 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@3a80bd
+12-12 16:52:45.911   521   827 W InputManager-JNI: Input channel object 'd17bf14 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:52:45.915  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:45.916  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:45.916  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.916  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:45.916  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:45.916  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:45.917  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.917  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:45.934  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50 in: PRE_ON_CREATE
+12-12 16:52:45.935  4646  4646 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:52:45.952  4646  4646 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-12 16:52:45.963  1537  1927 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 3 candidates
+12-12 16:52:45.972  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50 in: CREATED
+12-12 16:52:45.972  4646  4646 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50
+12-12 16:52:45.973  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50 in: STARTED
+12-12 16:52:45.973  4646  4646 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50
+12-12 16:52:45.974  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50 in: RESUMED
+12-12 16:52:45.974  4646  4646 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50
+12-12 16:52:45.979  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:45.979  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:45.982  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.982  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:45.982  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:45.982  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:45.982  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.982  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:45.989   838   885 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d1cd106
+12-12 16:52:45.991   521  1103 W InputManager-JNI: Input channel object '6a71af0 Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 16:52:45.992  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:45.992  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:45.993  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.993  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:45.993  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:45.993  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:45.994  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:45.994  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:46.007  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:46.008  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:46.008  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.009  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:46.009  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:46.009  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:46.010  3633  4903 I ConfigUpdater: Update started
+12-12 16:52:46.010  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.011  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:46.025  1416  5011 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:46.025  1416  5011 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:46.026  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.026  1416  5011 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:46.027  1416  5011 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:46.027  1416  5011 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:46.027  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.028  1416  5011 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:46.033  1462  3543 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:52:46.034  1462  3543 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:52:46.066  1656  2157 I AiAiStatsd: Successfully logged feature usage for VISUAL_CORTEX.
+12-12 16:52:46.067   336  5216 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10087 0}
+12-12 16:52:46.070   336  5220 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:52:46.070   336  5220 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780ac1349ed0
+12-12 16:52:46.070   336  5220 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-12 16:52:46.076  1984  5217 D DownloadManager: [8] Starting
+12-12 16:52:46.080  1656  2575 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-12 16:52:46.083   336  5219 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:52:46.084   336  5219 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c6134a810
+12-12 16:52:46.084   336  5219 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-12 16:52:46.086  1984  5215 D TrafficStats: tagSocket(75) with statsTag=0xffffff01, statsUid=10130
+12-12 16:52:46.088  1656  1986 I AiAiEcho: Predicting[0]:
+12-12 16:52:46.091  1656  1986 I AiAiEcho: EchoTargets:
+12-12 16:52:46.091  1656  1986 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:52:46.092  1656  1986 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:52:46.093  1656  1986 I AiAiEcho: Predicting[0]:
+12-12 16:52:46.093  1656  1986 I AiAiEcho: EchoTargets:
+12-12 16:52:46.093  1656  1986 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:52:46.093  1656  1986 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:52:46.094  1656  1986 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 16:52:46.096  1656  1986 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 16:52:46.101   838   838 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 16:52:46.101  1537  1927 I SP      : Scheduling: download registered, 0 started, 0 paused, 3 scheduled, 3 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, transformer_concept:2023011913_en * {m:b:u:l, bg}
+12-12 16:52:46.105  1984  5217 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10130
+12-12 16:52:46.109  5180  5180 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+12-12 16:52:46.109  5180  5180 D nativeloader: Configuring product-clns-7 for unbundled product apk /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk. target_sdk_version=34, uses_libraries=, library_path=/product/priv-app/SettingsIntelligenceGooglePrebuilt/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.settings.intelligence:/product/lib64:/system/product/lib64
+12-12 16:52:46.112  5180  5180 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-12 16:52:46.136  1416  5011 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:46.143  1416  5011 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:46.149  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.149  1416  5011 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:46.151  1416  5011 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:46.162  1416  5011 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:46.168  5180  5180 V GraphicsEnvironment: Currently set values for:
+12-12 16:52:46.168  5180  5180 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-12 16:52:46.168  5180  5180 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-12 16:52:46.170  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.170  1416  5011 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:46.170  5180  5180 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.settings.intelligence: false
+12-12 16:52:46.170  5180  5180 V GraphicsEnvironment: com.google.android.settings.intelligence is not listed in per-application setting
+12-12 16:52:46.170  5180  5180 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-12 16:52:46.185  5180  5180 D CompatibilityChangeReporter: Compat change id reported: 3400644; UID 10118; state: ENABLED
+12-12 16:52:46.188  1984  5215 D DownloadManager: [7] Finished with status SUCCESS
+12-12 16:52:46.208   521   540 W ziparchive: Unable to open '/data/app/~~CGMjJITDpVjm6vcOuSgRhA==/io.github.avsessisozx.instagramindirici-RMBOifh05MKIEWapgQweQg==/base.dm': No such file or directory
+12-12 16:52:46.212   521   540 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +656ms
+12-12 16:52:46.237  5157  5157 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@126c9bd
+12-12 16:52:46.245   838   885 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@da923c0
+12-12 16:52:46.247   521  1103 W InputManager-JNI: Input channel object 'a2b7c35 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:52:46.252   521   827 W InputManager-JNI: Input channel object '407a335 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:52:46.257   336  5228 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10132 0}
+12-12 16:52:46.258   521  2647 I ImeTracker: io.github.avsessisozx.instagramindirici:41d91fb5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:52:46.258  3171  4617 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-12 16:52:46.259   521  2647 I ImeTracker: io.github.avsessisozx.instagramindirici:41d91fb5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:52:46.259  1537  1927 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 4 candidates
+12-12 16:52:46.262  3171  4617 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-12 16:52:46.263  1984  5217 D DownloadManager: [8] Finished with status SUCCESS
+12-12 16:52:46.264  3171  4617 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-12 16:52:46.273  3171  4617 W SystemServiceRegistry: No service published for: persistent_data_block
+12-12 16:52:46.290  5180  5180 W gs.intelligence: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (max-target-o, reflection, denied)
+12-12 16:52:46.290  5180  5180 W gs.intelligence: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-12 16:52:46.290  5180  5180 W gs.intelligence: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-12 16:52:46.292  5180  5180 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10118; state: ENABLED
+12-12 16:52:46.296  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:52:46.304  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:52:46.304  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:52:46.304  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:52:46.304  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:52:46.305  5180  5180 W BatterySettingsContentProvider: create content provider from null
+12-12 16:52:46.309  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.309  1537  1537 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-12 16:52:46.309  1537  1537 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-12 16:52:46.309  1537  1537 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-12 16:52:46.317  1537  1537 I StyledKeyboardTheme: StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff1f0f7-ffb2c5ff-734dbefe1e6f4840c010420f35e14fb0]
+12-12 16:52:46.320  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.321  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.322  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.322  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.323  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.324  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_300_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff1f0f7-ffb2c5ff-734dbefe1e6f4840c010420f35e14fb0_port
+12-12 16:52:46.326  1537  1537 I GoogleInputMethodService: GoogleInputMethodService.onCreateInputView():1768 onCreateInputView()
+12-12 16:52:46.342  1984  5230 D DownloadManager: [9] Starting
+12-12 16:52:46.350  1416  5011 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-12 16:52:46.354  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.355  1537  1537 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-12 16:52:46.356  1984  5230 D TrafficStats: tagSocket(75) with statsTag=0xffffff01, statsUid=10130
+12-12 16:52:46.359  1537  1537 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:320
+12-12 16:52:46.362  1537  1537 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-12 16:52:46.362  1537  1537 I AndroidIME: KeyboardViewManager.updateKeyboardBackgroundFrameVisibility():357 Set background frame visibility. old:8, new:8
+12-12 16:52:46.363  1537  1537 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-12 16:52:46.367  1537  1537 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-12 16:52:46.372  1537  1537 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-12 16:52:46.373  1537  1537 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@307b0c2
+12-12 16:52:46.373  1537  1537 I SP      : ====> Starting job {m:b:u:l, bg}
+12-12 16:52:46.405   521   540 I GnssBlocklistHelper: Update GNSS satellite blocklist:
+12-12 16:52:46.458  5180  5180 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10118; state: ENABLED
+12-12 16:52:46.460  5180  5180 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10118; state: ENABLED
+12-12 16:52:46.463  3171  4617 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 16:52:46.464  3171  4617 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 16:52:46.460  3171  3171 W binder:3171_7: type=1400 audit(0.0:189): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 16:52:46.460  3171  3171 W binder:3171_7: type=1400 audit(0.0:190): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 16:52:46.524  5180  5229 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10118; state: ENABLED
+12-12 16:52:46.584  1537  1560 I putmethod.latin: Background concurrent copying GC freed 248562(9024KB) AllocSpace objects, 88(2584KB) LOS objects, 49% free, 11MB/22MB, paused 31us,26us total 193.349ms
+12-12 16:52:46.588   521  2447 W WifiService: Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
+12-12 16:52:46.595  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:46.614  1462  3543 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:52:46.615  1462  3543 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:52:46.616  1984  5282 D DownloadManager: [10] Starting
+12-12 16:52:46.618  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:46.618  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.618  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:46.618  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:46.618  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:46.619  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.619  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:46.630  1537  1562 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[4]
+12-12 16:52:46.630  1537  1562 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[4]
+12-12 16:52:46.637  1537  1927 I SP      : Scheduling: download registered, 0 started, 0 paused, 4 scheduled, 4 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, transformer_concept:2023011913_en * {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d * {m:b:u:l, bg}
+12-12 16:52:46.653  1984  5282 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10130
+12-12 16:52:46.686  1537  1927 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 5 candidates
+12-12 16:52:46.691   336  5288 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:52:46.697   336  5290 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:52:46.697   336  5290 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133f4b0
+12-12 16:52:46.697   336  5290 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:52:46.699  1984  5286 D DownloadManager: [11] Starting
+12-12 16:52:46.700  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:46.701   336  5289 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:52:46.701   336  5289 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133f030
+12-12 16:52:46.701   336  5289 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:52:46.702  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:46.702  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.703  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:46.703  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:46.703  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:46.704  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.704  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:46.727  1735  1735 I BgTaskExecutorImpl: Starting EXCLUSIVE background task FETCH_LOCATION_REPORTING_STATE.
+12-12 16:52:46.811  1984  5286 D TrafficStats: tagSocket(85) with statsTag=0xffffff01, statsUid=10130
+12-12 16:52:46.819  1537  1927 I SP      : Scheduling: download registered, 0 started, 0 paused, 5 scheduled, 5 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, transformer_concept:2023011913_en * {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d * {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 * {m:b:u:l, bg}
+12-12 16:52:46.838  1984  5230 D DownloadManager: [9] Finished with status SUCCESS
+12-12 16:52:46.839  1537  1927 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 6 candidates
+12-12 16:52:46.898  1537  1927 I SP      : Scheduling: download registered, 0 started, 0 paused, 6 scheduled, 6 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}, transformer_concept:2023011913_en * {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d * {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 * {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 * {m:b:u:l, bg}
+12-12 16:52:46.910  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:46.910  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:46.912  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.912  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:46.916  1984  5282 D DownloadManager: [10] Finished with status SUCCESS
+12-12 16:52:46.941  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:46.949  1537  1927 I SP      : Scheduling: job start ({m:b:u:l, bg}), 6 started, 0 paused, 0 scheduled, 6 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ * {m:b:u:l, bg}, transformer_concept:2023011913_en @ * {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ * {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ * {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ * {m:b:u:l, bg}
+12-12 16:52:46.951  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:46.951  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:46.953  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:46.959  1416  1424 I .gms.persistent: Background young concurrent copying GC freed 172202(7250KB) AllocSpace objects, 8(508KB) LOS objects, 18% free, 26MB/31MB, paused 4.364ms,33us total 254.483ms
+12-12 16:52:46.961  1537  1927 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():68 DownloadSlicing#getSlices() : Locale = [en_US]
+12-12 16:52:46.980  1537  1927 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():125 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_840_2022102600_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-12 16:52:46.986  1537  1927 I SP      : Syncing delight (2023020919) with slices: [{main_en_840_2022102600_1, m:*:*:*, fg}], metadata: false
+12-12 16:52:46.987  1537  1927 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/animation.zip to b1f6f47a53f7820be91b9fe247728980.zip.fetched (constraints: m:b:u:l)
+12-12 16:52:46.993  1537  1927 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/fonts.zip to 305f81355a729e382ea9f374dd286d9f.zip.fetched (constraints: m:b:u:l)
+12-12 16:52:46.996  1537  1927 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/en.zip to 2023011913_en.zip.fetched (constraints: m:b:u:l)
+12-12 16:52:46.997  1537  1927 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/emoji2expr.pb to e9a5a2de48a4f8b9a658b411bcfb375d.fetched (constraints: m:b:u:l)
+12-12 16:52:46.997  1537  1927 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/text2expr.pb to 8722425f4121ffdea802b1066df73991.fetched (constraints: m:b:u:l)
+12-12 16:52:46.997  1537  1927 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/contextual_ek.pb to fa1da98da1212aad6fb9a8efaff48148.fetched (constraints: m:b:u:l)
+12-12 16:52:47.011   336  5299 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10145 0}
+12-12 16:52:47.012   336  5301 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:52:47.013   336  5301 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780ac1349ed0
+12-12 16:52:47.013   336  5301 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-12 16:52:47.014   336  5300 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:52:47.015   336  5300 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c6134a810
+12-12 16:52:47.015   336  5300 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-12 16:52:47.017  1984  5302 D DownloadManager: [12] Starting
+12-12 16:52:47.019  1537  5298 D TrafficStats: tagSocket(141) with statsTag=0xffffffff, statsUid=-1
+12-12 16:52:47.032  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.032  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.032  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-12 16:52:47.032  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.032  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.033  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-12 16:52:47.033  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.033  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+12-12 16:52:47.057  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.059  1462  3543 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:52:47.066  1984  5302 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10130
+12-12 16:52:47.067  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.067  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.067  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.067  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.067  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.068  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.068  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.087  1462  3543 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:52:47.097  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.097  1537  5298 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
+12-12 16:52:47.124  1537  1927 I SP      : Pausing download content_cache:8722425f4121ffdea802b1066df73991, reason: PREEMPTED
+12-12 16:52:47.124  1537  1927 I SP      : Pausing download content_cache:e9a5a2de48a4f8b9a658b411bcfb375d, reason: PREEMPTED
+12-12 16:52:47.126  1537  1927 I SP      : Pausing download dynamic_art:b1f6f47a53f7820be91b9fe247728980, reason: PREEMPTED
+12-12 16:52:47.127  1537  1927 I SP      : Pausing download content_cache:fa1da98da1212aad6fb9a8efaff48148, reason: PREEMPTED
+12-12 16:52:47.128  1537  1927 I SP      : Pausing download dynamic_art:305f81355a729e382ea9f374dd286d9f, reason: PREEMPTED
+12-12 16:52:47.128  1537  1927 I SP      : Pausing download transformer_concept:2023011913_en, reason: PREEMPTED
+12-12 16:52:47.129  1537  1927 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-12 16:52:47.143  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:52:47.143  1034  1309 D BtGatt.ScanManager: uid 10132 isForeground true scanMode -1
+12-12 16:52:47.147  1537  1537 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():41 SuperpacksForegroundTaskService.onStartCommand(): 1
+12-12 16:52:47.159  1537  1537 I SP      : ====> Starting job {m:b:u:l, fg}
+12-12 16:52:47.168  1537  1927 I SP      : Scheduling: download registered, 0 started, 6 paused, 1 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ {m:b:u:l, bg}, delight:main_en_840_2022102600_1 * {m:b:u:l, fg}
+12-12 16:52:47.184  3633  3652 I d.configupdater: Background concurrent copying GC freed 6590(376KB) AllocSpace objects, 30(1560KB) LOS objects, 49% free, 2280KB/4560KB, paused 17us,7us total 154.161ms
+12-12 16:52:47.192  1537  1927 I SP      : Scheduling: job start ({m:b:u:l, fg}), 1 started, 6 paused, 0 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ * {m:b:u:l, fg}
+12-12 16:52:47.192  1537  1927 I SP      : Requesting download of URL https://dl.google.com/gboard/klp/dict/en-840/en-840_d3_2022102600_7pl011ntk-hwpe7_main.dict to main_en_840_2022102600_1.fst-decompress.fetched (constraints: m:b:u:l)
+12-12 16:52:47.197  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.198  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.198  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.198  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.198  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.198  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.198  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.199  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.204   336  5307 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10145 0}
+12-12 16:52:47.207   336  5309 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:52:47.207   336  5309 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780c81348970
+12-12 16:52:47.207   336  5309 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-12 16:52:47.209   336  5308 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:52:47.209   336  5308 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x780af133dad0
+12-12 16:52:47.209   336  5308 I resolv  : doQuery: rcode=0, ancount=4, return value=143
+12-12 16:52:47.210  1537  5306 D TrafficStats: tagSocket(141) with statsTag=0xffffffff, statsUid=-1
+12-12 16:52:47.231  1537  1927 I SP      : Download for dynamic_art:b1f6f47a53f7820be91b9fe247728980 was canceled
+12-12 16:52:47.231  1537  1927 I SP      : Download stopped: dynamic_art:b1f6f47a53f7820be91b9fe247728980, failed (retriable) paused, size: 8986
+12-12 16:52:47.242  3633  4903 I ConfigUpdater: Update downloaded, starting installation
+12-12 16:52:47.255  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.255  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.255  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-12 16:52:47.256  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.256  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.256  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-12 16:52:47.256  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-12 16:52:47.256  1537  5306 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+12-12 16:52:47.256  1537  5306 W putmethod.latin: Reached maximum number of hidden api access warnings.
+12-12 16:52:47.257  1537  1927 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}
+12-12 16:52:47.257  1537  1927 I SP      : Download for dynamic_art:305f81355a729e382ea9f374dd286d9f was canceled
+12-12 16:52:47.257  1537  1927 I SP      : Download stopped: dynamic_art:305f81355a729e382ea9f374dd286d9f, failed (retriable) paused, size: 0
+12-12 16:52:47.279  3633  4903 I ConfigUpdater: doneInstall
+12-12 16:52:47.302  1984  5305 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/model.smfb.metadata via provider delete
+12-12 16:52:47.303  1660  2963 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb.metadata
+12-12 16:52:47.309  1537  1927 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}
+12-12 16:52:47.310  1537  1927 I SP      : Download for transformer_concept:2023011913_en was canceled
+12-12 16:52:47.310  1537  1927 I SP      : Download stopped: transformer_concept:2023011913_en, failed (retriable) paused, size: 0
+12-12 16:52:47.313  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.313  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.313  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.313  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.314  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.314  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.314  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.315  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.320  1660  2963 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 17ms, 0 inserts 0 updates 0 deletes
+12-12 16:52:47.345  1984  5305 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/model.smfb via provider delete
+12-12 16:52:47.345  1416  3130 W GLSUser : [AppCertManager] Exception while requesting key:
+12-12 16:52:47.345  1416  3130 W GLSUser : java.io.IOException: Invalid device key response.
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):40)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 16:52:47.345  1416  3130 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:52:47.352  1660  2963 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb
+12-12 16:52:47.353  1537  1927 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}
+12-12 16:52:47.353  1537  1927 I SP      : Download for content_cache:e9a5a2de48a4f8b9a658b411bcfb375d was canceled
+12-12 16:52:47.353  1537  1927 I SP      : Download stopped: content_cache:e9a5a2de48a4f8b9a658b411bcfb375d, failed (retriable) paused, size: 0
+12-12 16:52:47.356  1660  2963 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 7ms, 0 inserts 0 updates 0 deletes
+12-12 16:52:47.360  1416  5008 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.360  1416  5008 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.361  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.361  1416  5008 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.362  1416  5008 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.362  1416  5008 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.363  1416  5008 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.364  1416  5008 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.369  1416  5077 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 2575 uptime_millis: 2575 exec_start_elapsed_seconds: 108 [CONTEXT service_id=218 ]
+12-12 16:52:47.381  1537  1927 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}
+12-12 16:52:47.381  1537  1927 I SP      : Download for content_cache:8722425f4121ffdea802b1066df73991 was canceled
+12-12 16:52:47.381  1537  1927 I SP      : Download stopped: content_cache:8722425f4121ffdea802b1066df73991, failed (retriable) paused, size: 0
+12-12 16:52:47.399  1537  1927 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}
+12-12 16:52:47.400  1537  1927 I SP      : Download for content_cache:fa1da98da1212aad6fb9a8efaff48148 was canceled
+12-12 16:52:47.400  1537  1927 I SP      : <==== Finishing job {m:b:u:l, bg}, 1027 ms. elapsed since start
+12-12 16:52:47.400  1537  1927 I SP      : Download stopped: content_cache:fa1da98da1212aad6fb9a8efaff48148, failed (retriable) paused, size: 0
+12-12 16:52:47.418  1537  1927 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 7 pending: dynamic_art:b1f6f47a53f7820be91b9fe247728980 {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f {m:b:u:l, bg}, transformer_concept:2023011913_en {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 {m:b:u:l, bg}, delight:main_en_840_2022102600_1 @ {m:b:u:l, fg}
+12-12 16:52:47.418  1537  1927 I SP      : Sync for emoji succeeded in 2649 ms: {added: [60932fe37d5f6d7a3e60488d8a1755c4], metadata: false
+12-12 16:52:47.422  1416  5011 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.423  1416  5011 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.424  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.424  1416  5011 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.427  1416  5011 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.427  1416  5011 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.428  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.428  1416  5011 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.444  1416  5011 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.446  1537  1927 I SP      : GC for 'emoji' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-12 16:52:47.448  1537  2002 I EmojiSuperpacksManager: EmojiSuperpacksManager.processPackSet():498 processPackSet() : isBundled = false
+12-12 16:52:47.448  1537  1938 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():63 0 emoji shortcut maps loaded.
+12-12 16:52:47.449  1537  1938 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():72 Finished loading emoji shortcuts
+12-12 16:52:47.451  1416  5011 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.452  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.452  1416  5011 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.452  1416  5011 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.452  1416  5011 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.453  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.453  1416  5011 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.493  1416  5011 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.493  1416  5011 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.494  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.494  1416  5011 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.494  1416  5011 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.494  1416  5011 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.495  1416  5011 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.495  1416  5011 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.502  1416  5009 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.503  1416  5009 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.504  1416  5009 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.504  1416  5009 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.505  1416  5009 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.506  1416  5009 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.507  1416  5009 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.507  1416  5009 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.535  1416  5010 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.539  1416  5010 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.541  1416  5010 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.541  1416  5010 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.548  1416  5010 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.549  1416  5010 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.549  1416  5010 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.550  1416  5010 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.573  5180  5180 W rules.WifiRx: FenceState currentState is not true
+12-12 16:52:47.616  5180  5180 W rules.WifiRx: FenceState currentState is not true
+12-12 16:52:47.617   133   133 I lowmemorykiller: lmkd data connection established
+12-12 16:52:47.630  1416  5010 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.631  1416  5010 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.631  1416  5010 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.632  1416  5010 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.635  1416  5010 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.636  1416  5010 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.636  1416  5010 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.637  1416  5010 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.648   133   133 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-12 16:52:47.648   133   133 I lowmemorykiller: Properties reinitilized
+12-12 16:52:47.648  5312  5312 I lowmemorykiller: lmkd updated properties successfully
+12-12 16:52:47.649   133   133 I lowmemorykiller: lmkd data connection dropped
+12-12 16:52:47.649   133   133 I lowmemorykiller: closing lmkd data connection
+12-12 16:52:47.695  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.697  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.698  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.698  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.700  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.703  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.703  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.703  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.735  1416  5010 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.736  1416  5010 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.736  1416  5010 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.736  1416  5010 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.737  1416  5010 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.737  1416  5010 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.738  1416  5010 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.738  1416  5010 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.754  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.754  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.754  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.755  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.755  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.755  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.756  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.756  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.767  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.768  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.771  4646  4698 D EGL_emulation: app_time_stats: avg=224.80ms min=2.96ms max=1056.33ms count=7
+12-12 16:52:47.779  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.779  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.780  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.781  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.784  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.784  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.830  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.830  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.837  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.837  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.838  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.838  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.839  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.839  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.855  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.856  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.857  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.859  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.863  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.863  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.863  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.864  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.891  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.891  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.891  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.892  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.892  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.892  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.892  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.892  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.912  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.913  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.913  1984  5286 D DownloadManager: [11] Finished with status SUCCESS
+12-12 16:52:47.920  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.920  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.920  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.920  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.920  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.921  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.960  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:47.963  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:47.963  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.963  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:47.964  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:47.967  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:47.968  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:47.969  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:47.988  1416  5077 W ctxmgr  : [NetworkStateProducer] No state change for network connection context [CONTEXT service_id=47 ]
+12-12 16:52:48.008   336   371 I netd    : tetherGetStats() -> {[]} <2.26ms>
+12-12 16:52:48.069   336   371 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.62ms>
+12-12 16:52:48.071   336   371 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.47ms>
+12-12 16:52:48.073   336   371 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-12 16:52:48.102  1416  4999 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.103  1416  4999 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:48.105  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.105  1416  4999 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:48.109  1416  4999 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:48.112  1416  4999 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:48.112  1416  4999 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.114  1416  4999 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:48.119   521   837 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:521/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3431359 ] accessLevel:3
+12-12 16:52:48.120   521   760 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:521/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3428126 ] accessLevel:3
+12-12 16:52:48.137   336   371 I netd    : tetherGetStats() -> {[]} <0.60ms>
+12-12 16:52:48.145   336   371 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.73ms>
+12-12 16:52:48.146   336   371 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.91ms>
+12-12 16:52:48.153  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.154  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:48.154  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.155  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:48.156  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:48.156  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:48.156  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.158  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:48.172  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.173  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:48.177  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.178  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:48.179  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:48.180  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:48.180  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.181  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:48.236   521   521 D BluetoothDeviceConfigChangeTracker: shouldRestartWhenPropertiesUpdated: INIT_gd_hal_snoop_logger_filtering='true',scan_timeout_millis='300000',location_denylist_name='',audio_policy_hf_enabled='true',INIT_gd_hal_snoop_logger_socket='true',location_denylist_advertising_data='⊈0016AAFE40/00FFFFFFF0,⊆0016AAFE/00FFFFFF,⊆00FF4C0002/00FFFFFFFF',le_audio_enabled_by_default='false',location_denylist_mac='',audio_policy_ag_enabled='true'
+12-12 16:52:48.242   521   521 D BluetoothDeviceConfigChangeTracker: Property INIT_gd_hal_snoop_logger_filtering changed from null -> true
+12-12 16:52:48.244   521   521 D BluetoothDeviceConfigChangeTracker: Property INIT_gd_hal_snoop_logger_socket changed from null -> true
+12-12 16:52:48.246   521   521 D BluetoothDeviceConfigListener: Properties changed, enqueuing restart
+12-12 16:52:48.262  1660  2963 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:52:48.275  1660  1706 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/05_paylas_menusu.png. Uid: 10192
+12-12 16:52:48.307  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.311  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:48.312  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.313  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:48.316  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:48.319  1984  5302 D DownloadManager: [12] Finished with status SUCCESS
+12-12 16:52:48.337  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:48.342  3633  4903 I ConfigUpdater: Update downloaded, starting installation
+12-12 16:52:48.342  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.342  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:48.358   838   886 D SplashScreenView: Build android.window.SplashScreenView{cec0927 V.E...... ......ID 0,0-0,0}
+12-12 16:52:48.358   838   886 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:52:48.358   838   886 D SplashScreenView: Branding: view: android.view.View{673f7d4 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:52:48.387  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50 in: PAUSED
+12-12 16:52:48.387  4646  4646 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50
+12-12 16:52:48.414   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:52:48.439  3633  4903 I ConfigUpdater: doneInstall
+12-12 16:52:48.442  1984  5305 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/en.fb.metadata via provider delete
+12-12 16:52:48.449  1660  1706 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb.metadata
+12-12 16:52:48.450  1660  1706 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 0ms, 0 inserts 0 updates 0 deletes
+12-12 16:52:48.511  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50 in: STOPPED
+12-12 16:52:48.512  4646  4646 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50
+12-12 16:52:48.542  5157  5179 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:52:48.544  4646  4646 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:52:48.546  1416  5021 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 16:52:48.552  1416  1424 I .gms.persistent: Background concurrent copying GC freed 501734(17MB) AllocSpace objects, 9(328KB) LOS objects, 49% free, 19MB/38MB, paused 174us,401us total 850.632ms
+12-12 16:52:48.585  4646  4646 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@5cd1f50 in: DESTROYED
+12-12 16:52:48.586  4646  4646 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:52:48.588  4646  4646 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@da9c10
+12-12 16:52:48.590  1416  5021 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 16:52:48.594   521  2190 W InputManager-JNI: Input channel object 'eab00ea io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:52:48.697  1984  5305 V DownloadManager: Deleting /data/data/com.android.providers.downloads/cache/en.fb via provider delete
+12-12 16:52:48.734  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.735  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:48.736  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.736  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:48.737  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:48.738  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:48.738  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.739  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:48.742  1660  1706 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb
+12-12 16:52:48.743  1660  1706 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 2ms, 0 inserts 0 updates 0 deletes
+12-12 16:52:48.745   336   371 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.16ms>
+12-12 16:52:48.752   521   540 W ziparchive: Unable to open '/data/app/~~uxCVVpYYUvvUDgk9XKMIeQ==/io.github.avsessisozx.instagramindirici.test-cCb69LM0eHrUaYC5_zlNlA==/base.dm': No such file or directory
+12-12 16:52:48.760   521   540 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +413ms
+12-12 16:52:48.760   336   371 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.06ms>
+12-12 16:52:48.760   336   371 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.05ms>
+12-12 16:52:48.760   336   371 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.02ms>
+12-12 16:52:48.796  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.797  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:48.797  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.798  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:48.799  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:48.799  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:48.803  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.806  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:48.816  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.816  1416  5158 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 16:52:48.816  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.817  1416  5158 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 16:52:48.817  1416  5158 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-12 16:52:48.817  1416  5158 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 16:52:48.818  1416  5158 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 16:52:48.820  1416  5158 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 16:52:48.833   521   521 E DeviceConfig: Parsing int failed for location_mode
+12-12 16:52:48.844   838   885 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@85435be
+12-12 16:52:48.851   521  2258 W InputManager-JNI: Input channel object '3754d8f Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 16:52:48.860  1416  5158 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 16:52:48.868  4646  4678 I TestRunner: finished: a2_shareMenuFillsLink(io.github.avsessisozx.instagramindirici.EndToEndTest)

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="io.github.avsessisozx.instagramindirici.DeviceVectorsTest" tests="20" failures="0" errors="0" skipped="0" time="136.428" timestamp="2026-12-12T16:54:39" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="naming" classname="io.github.avsessisozx.instagramindirici.DeviceVectorsTest" time="0.013" />
+  <testcase name="finders" classname="io.github.avsessisozx.instagramindirici.DeviceVectorsTest" time="0.035" />
+  <testcase name="links" classname="io.github.avsessisozx.instagramindirici.DeviceVectorsTest" time="0.055" />
+  <testcase name="posts" classname="io.github.avsessisozx.instagramindirici.DeviceVectorsTest" time="0.234" />
+  <testcase name="classify" classname="io.github.avsessisozx.instagramindirici.DeviceVectorsTest" time="0.028" />
+  <testcase name="a1_profileLoggedOutThroughUi" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="21.823" />
+  <testcase name="a2_shareMenuFillsLink" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="3.429" />
+  <testcase name="a3_englishInterface" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="3.578" />
+  <testcase name="b1_loginWindowCanBeHiddenReopenedAndClosed" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="5.988" />
+  <testcase name="b2_loginCompletesByItself" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="9.156" />
+  <testcase name="c1_fullProfileWithVerification" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="14.373" />
+  <testcase name="c2_singleVideoToGallery" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="3.825" />
+  <testcase name="c3_sessionEndsThenContinuesFromHistory" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="16.594" />
+  <testcase name="c4_stopButton" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="5.679" />
+  <testcase name="c5_screenRebuiltDuringCollection" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="10.768" />
+  <testcase name="d1_tabsAndHistoryList" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="4.148" />
+  <testcase name="d2_wizardOnFreshInstallThenSkips" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="2.887" />
+  <testcase name="d3_wizardSkippedForExistingUser" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="1.39" />
+  <testcase name="e1_historySearchAndUpdateSelected" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="15.651" />
+  <testcase name="e2_severalLinksInOrder" classname="io.github.avsessisozx.instagramindirici.EndToEndTest" time="15.467" />
+</testsuite>

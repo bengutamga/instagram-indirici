@@ -1,0 +1,3 @@
+12-12 16:52:23.303  4646  4678 I TestRunner: started: links(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:52:23.310  1656  2186 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/kg_collections_table/21051103/collections_table_main_21980965fbd997111d89f86c16e9e090.zip to collections_table_main_21980965fbd997111d89f86c16e9e090.zip.fetched (constraints: W:b:u:l)
+12-12 16:52:23.345  4646  4678 I TestRunner: finished: links(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

@@ -1,0 +1,4 @@
+12-12 16:52:23.140  4646  4678 I TestRunner: started: naming(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:52:23.151  4646  4678 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-12 16:52:23.165  1416  1424 I .gms.persistent: Background young concurrent copying GC freed 174157(9894KB) AllocSpace objects, 0(0B) LOS objects, 31% free, 18MB/27MB, paused 58us,32us total 128.065ms
+12-12 16:52:23.214  4646  4678 I TestRunner: finished: naming(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
