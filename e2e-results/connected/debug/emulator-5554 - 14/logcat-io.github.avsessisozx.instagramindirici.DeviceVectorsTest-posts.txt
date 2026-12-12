@@ -1,0 +1,33 @@
+12-12 16:17:21.735  4654  4687 I TestRunner: started: posts(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:17:21.823  2089  4651 D DownloadManager: [2] Finished with status SUCCESS
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: Could not register for notifications with InnerTube:
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: abqx: zvm: Precondition check failed.
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at yyi.r(PG:5)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at yyi.b(PG:2)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at abqp.d(PG:4)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at agsb.c(PG:63)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at agsb.j(PG:38)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at agsb.d(PG:3)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at smg.run(PG:2)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at snu.run(PG:5)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at abpb.e(PG:5)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at zhp.f(PG:1)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at zhp.e(PG:1)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at zgl.run(PG:19)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at aosb.run(PG:3)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at yxr.run(PG:11)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: Caused by: efc
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	at zgl.run(PG:13)
+12-12 16:17:21.890  1666  2625 W YouTubeMusic: 	... 5 more
+12-12 16:17:21.891  4654  4687 I TestRunner: finished: posts(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

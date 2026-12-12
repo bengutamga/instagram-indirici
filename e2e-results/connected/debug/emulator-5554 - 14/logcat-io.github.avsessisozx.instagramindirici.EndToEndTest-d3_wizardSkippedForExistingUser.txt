@@ -1,0 +1,92 @@
+12-12 16:18:53.367  4654  4687 I TestRunner: started: d3_wizardSkippedForExistingUser(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:18:53.369  4654  4654 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@8eaad22
+12-12 16:18:53.377   521   589 W InputManager-JNI: Input channel object '3f170ba io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:53.382  4654  4687 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:18:53.406   825   863 D SplashScreenView: Build android.window.SplashScreenView{c06f8fc V.E...... ......ID 0,0-0,0}
+12-12 16:18:53.406   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:53.406   825   863 D SplashScreenView: Branding: view: android.view.View{dbcfb85 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:53.432  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@e0a715 in: PRE_ON_CREATE
+12-12 16:18:53.432  4654  4654 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:18:53.436   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:53.438  4654  4654 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:18:53.449  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@e0a715 in: CREATED
+12-12 16:18:53.449  4654  4654 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@e0a715
+12-12 16:18:53.450  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@e0a715 in: STARTED
+12-12 16:18:53.450  4654  4654 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@e0a715
+12-12 16:18:53.451  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@e0a715 in: RESUMED
+12-12 16:18:53.451  4654  4654 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@e0a715
+12-12 16:18:53.499   521   538 W ziparchive: Unable to open '/data/app/~~j5goXSr_b7lk4yYTvrhKkg==/io.github.avsessisozx.instagramindirici-9LOUryp1TCORvFoWXliK1Q==/base.dm': No such file or directory
+12-12 16:18:53.500   521   538 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +98ms
+12-12 16:18:53.508   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@db5f3e7
+12-12 16:18:53.509   521   589 W InputManager-JNI: Input channel object '4cb3cbb Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:18:53.514  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:7b2e1f59: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:53.514   521  2754 I ImeTracker: com.google.android.apps.nexuslauncher:7b2e1f59: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:53.516  1074  2037 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 16:18:53.516  1074  5718 I IPCThreadState: oneway function results for code 2 on binder at 0x7df795de59a0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 16:18:53.522  1714  2924 I PBSessionCacheImpl: Deleted sessionId[7540048812242852] from persistence.
+12-12 16:18:53.525  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:53.526  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:53.527   521  2754 I ImeTracker: io.github.avsessisozx.instagramindirici:c319a0f2: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:53.527   521  2754 I ImeTracker: io.github.avsessisozx.instagramindirici:c319a0f2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:53.528  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:53.529  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:53.529  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:53.529  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:53.529  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:53.532  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:53.533  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:53.533  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:53.533  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:53.534  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:53.534  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:53.535  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:53.609   334  6560 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:18:53.610   334  6561 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:18:53.610   334  6561 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672810
+12-12 16:18:53.610   334  6561 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:53.612   334  6562 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:18:53.612   334  6562 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672270
+12-12 16:18:53.613   334  6562 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:53.762   825   863 D SplashScreenView: Build android.window.SplashScreenView{3d257cf V.E...... ......ID 0,0-0,0}
+12-12 16:18:53.762   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:53.762   825   863 D SplashScreenView: Branding: view: android.view.View{6aa55c G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:53.764  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@e0a715 in: PAUSED
+12-12 16:18:53.765  4654  4654 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@e0a715
+12-12 16:18:53.769   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:53.799  5577  5600 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:18:53.911   521   538 W ziparchive: Unable to open '/data/app/~~Zrrx6beQJPfnp5OHr0DQew==/io.github.avsessisozx.instagramindirici.test-5FhvT-KSj6owXohSltrVGQ==/base.dm': No such file or directory
+12-12 16:18:53.912   521   538 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +150ms
+12-12 16:18:53.928   521   535 I ImeTracker: io.github.avsessisozx.instagramindirici.test:2f88976d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:53.928   521   535 I ImeTracker: io.github.avsessisozx.instagramindirici.test:2f88976d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:53.928   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@71c3706
+12-12 16:18:53.929  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:53.930  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:53.930  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici.test fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:53.930  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:53.931  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:53.932  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:53.932  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:53.933   521  2131 W InputManager-JNI: Input channel object '2b185a Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 16:18:53.936   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:53.946  1714  2265 I A       : group apa_head_suggest not present without account in *
+12-12 16:18:53.947  1714  2265 I A       : incrementApaDataDownloadStoreStatus(latency = PT0S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M5.776S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M32.825S (ONE_TO_FIVE_MINUTES))
+12-12 16:18:53.947  1714  2265 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 16:18:53.951  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:53.957  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:53.967   521  1627 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 16:18:53.968  1074  2037 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=49, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@6c6407
+12-12 16:18:53.980  1714  1714 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 16:18:53.983  1619  1991 I AiAiEcho: Predicting[0]:
+12-12 16:18:53.983  1619  1991 I AiAiEcho: EchoTargets:
+12-12 16:18:53.983  1619  1991 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:18:53.983  1619  1991 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:18:53.984  1619  1991 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 16:18:53.993  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@e0a715 in: STOPPED
+12-12 16:18:53.995  1714  2259 W A       : Batch timed out; batchId=1 taskId=-1000006
+12-12 16:18:53.995  4654  4654 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@e0a715
+12-12 16:18:53.996   825   870 D EGL_emulation: app_time_stats: avg=263.29ms min=17.77ms max=512.29ms count=4
+12-12 16:18:53.999  4654  4654 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:18:53.999  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@e0a715 in: DESTROYED
+12-12 16:18:54.001  4654  4654 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:18:54.001  4654  4654 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@79f75c4
+12-12 16:18:54.002  4654  4687 I TestRunner: finished: d3_wizardSkippedForExistingUser(io.github.avsessisozx.instagramindirici.EndToEndTest)

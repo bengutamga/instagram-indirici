@@ -1,0 +1,507 @@
+12-12 16:18:54.006  4654  4687 I TestRunner: started: e1_historySearchAndUpdateSelected(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:18:54.008  1074  1074 D SearchTargetUtil:  query= size=0
+12-12 16:18:54.013  4654  4687 D TrafficStats: tagSocket(85) with statsTag=0xffffffff, statsUid=-1
+12-12 16:18:54.015   521  2131 W InputManager-JNI: Input channel object '137748f io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:54.022   521  2754 I ImeTracker: com.google.android.apps.nexuslauncher:ca6186c2: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:54.022   521  2754 I ImeTracker: com.google.android.apps.nexuslauncher:ca6186c2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:54.026  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:54.046  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:54.047  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:54.047  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:54.048  1714  2265 I A       : NGA Sync: MDD Task: MDD.CHARGING.PERIODIC.TASK done.
+12-12 16:18:54.048  1714  2265 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
+12-12 16:18:54.049  1714  2222 I A       : Refresh account policy.
+12-12 16:18:54.050  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:54.054  1714  6342 D t       : Starting download: https://www.gstatic.com/assistant/appintegration/models/1/662c5aa4617258c027708e2bb9323ead.binarypb
+12-12 16:18:54.054  1714  6342 V t       : Is http uri, downloading (uri: https://www.gstatic.com/assistant/appintegration/models/1/662c5aa4617258c027708e2bb9323ead.binarypb)
+12-12 16:18:54.063  1714  2496 D t       : Starting download: https://www.gstatic.com/assistant/appintegration/models/1/05a8f7c516a3ad6c26cc4161a3dd6ac6.binarypb
+12-12 16:18:54.063  1714  2496 V t       : Is http uri, downloading (uri: https://www.gstatic.com/assistant/appintegration/models/1/05a8f7c516a3ad6c26cc4161a3dd6ac6.binarypb)
+12-12 16:18:54.082  4654  4687 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:18:54.082  1714  2496 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240867
+12-12 16:18:54.083  1714  6342 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240866
+12-12 16:18:54.091  1714  2510 D t       : Starting download: https://dl.google.com/assistant/nga/1/4bce3720332aff95260f75ee29bbe97bd379e868.mddz
+12-12 16:18:54.091  1714  2510 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/4bce3720332aff95260f75ee29bbe97bd379e868.mddz)
+12-12 16:18:54.094   825   863 D SplashScreenView: Build android.window.SplashScreenView{5cee6f9 V.E...... ......ID 0,0-0,0}
+12-12 16:18:54.094   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:54.094   825   863 D SplashScreenView: Branding: view: android.view.View{10e663e G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:54.112  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5 in: PRE_ON_CREATE
+12-12 16:18:54.113  4654  4654 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:18:54.114  1714  2496 D t       : Starting download: https://dl.google.com/assistant/nga/1/17d453d07f334b7d810f8e6e05dbd6001dc45eea.mddz
+12-12 16:18:54.114  1714  2496 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/17d453d07f334b7d810f8e6e05dbd6001dc45eea.mddz)
+12-12 16:18:54.128  4654  4654 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:18:54.139  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5 in: CREATED
+12-12 16:18:54.139  4654  4654 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5
+12-12 16:18:54.140  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5 in: STARTED
+12-12 16:18:54.140  4654  4654 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5
+12-12 16:18:54.141  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5 in: RESUMED
+12-12 16:18:54.141  4654  4654 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5
+12-12 16:18:54.207  1714  2510 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240869_1d48ae4b292cd15bc945ae5ddedb9565d268f7e2
+12-12 16:18:54.233   521   538 W ziparchive: Unable to open '/data/app/~~j5goXSr_b7lk4yYTvrhKkg==/io.github.avsessisozx.instagramindirici-9LOUryp1TCORvFoWXliK1Q==/base.dm': No such file or directory
+12-12 16:18:54.234   521   538 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +148ms
+12-12 16:18:54.241   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@527a0d8
+12-12 16:18:54.242   521  2232 W InputManager-JNI: Input channel object '496a027 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:18:54.245  5577  5577 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@defa165
+12-12 16:18:54.246  1074  1074 D TaplTarget: sendStateEventToTest: 0
+12-12 16:18:54.247  1074  2037 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 16:18:54.252  1074  3933 I IPCThreadState: oneway function results for code 2 on binder at 0x7df795ddd570 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 16:18:54.259  1714  2496 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240870_a64a3f98d26fa7e7180cd6d29bf44fced216fc32
+12-12 16:18:54.260  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:e5689ecf: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:54.260   521   589 I ImeTracker: com.google.android.apps.nexuslauncher:e5689ecf: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:54.261  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:1cbb92bd: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:54.261   521  1764 I ImeTracker: com.google.android.apps.nexuslauncher:1cbb92bd: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:54.261   521  2420 W InputManager-JNI: Input channel object '7f395b9 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:54.264  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:54.264  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:54.290   521  2232 I ImeTracker: io.github.avsessisozx.instagramindirici:d751c2f0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:54.290   521  2232 I ImeTracker: io.github.avsessisozx.instagramindirici:d751c2f0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:54.291  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:54.291  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:54.291  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:54.291  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:54.292  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:54.306  1714  2924 I PBSessionCacheImpl: Deleted sessionId[7540048812242853] from persistence.
+12-12 16:18:54.306  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:54.307  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:54.307  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:54.308  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:54.310  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:54.318  1714  6342 D t       : Starting download: https://dl.google.com/assistant/nga/1/c11ffd9ddd4f0c6433a5cb07a437812b735fa547.mddz
+12-12 16:18:54.318  1714  6342 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/c11ffd9ddd4f0c6433a5cb07a437812b735fa547.mddz)
+12-12 16:18:54.335  1714  2496 D t       : Starting download: https://dl.google.com/assistant/nga/1/1658155c551c182a9c9cbdff0bc6cd4293920bc3.mddz
+12-12 16:18:54.335  1714  2496 V t       : Is http uri, downloading (uri: https://dl.google.com/assistant/nga/1/1658155c551c182a9c9cbdff0bc6cd4293920bc3.mddz)
+12-12 16:18:54.351  1039  1039 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-12 16:18:54.353  1714  6342 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240871_5e9da2701f510020f2592c1e5b468922569445d7
+12-12 16:18:54.354  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 16:18:54.354  1014  1014 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 16:18:54.356   825   825 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-12 16:18:54.364   521   619 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-12 16:18:54.367   826  3361 I PermissionControllerServiceImpl: Updating user sensitive for uid 10154
+12-12 16:18:54.368  1714  2496 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240872_b56351a773b9354cf1ebcacf86f309b6489173ac
+12-12 16:18:54.369   825   869 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-12 16:18:54.377   825   869 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-12 16:18:54.377  1039  1039 D CarrierSvcBindHelper: No carrier app for: 0
+12-12 16:18:54.377   825   869 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-12 16:18:54.378   825   869 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-12 16:18:54.378   825   869 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-12 16:18:54.378   825   869 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-12 16:18:54.382   825   869 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-12 16:18:54.383   825   869 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-12 16:18:54.391  1039  1327 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-12 16:18:54.391   825   869 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-12 16:18:54.392   825   869 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-12 16:18:54.392   825   869 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-12 16:18:54.407  1714  2510 D t       : Starting download: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb
+12-12 16:18:54.407  1714  2510 V t       : Is http uri, downloading (uri: https://www.gstatic.com/federated_assistant/policy_config_federated_hotword-v610555528.binarypb)
+12-12 16:18:54.438   334  6571 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:18:54.439   334  6572 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:18:54.439   334  6572 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672810
+12-12 16:18:54.439   334  6572 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:54.441   521   547 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-12 16:18:54.441   521   547 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-12 16:18:54.443  1714  2510 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240868
+12-12 16:18:54.444  1619  1619 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-12 16:18:54.445   334  6573 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:18:54.445   334  6573 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672270
+12-12 16:18:54.445   334  6573 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:54.450  1619  2493 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-12 16:18:54.450  1619  2493 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-12 16:18:54.453  1714  2166 E SingleDataFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@45e20a4} with executor MoreExecutors.directExecutor()
+12-12 16:18:54.453  1714  2166 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 16:18:54.453  1714  2166 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:18:54.453  1714  2166 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+12-12 16:18:54.453  1714  2166 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 16:18:54.453  1714  2166 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.453  1714  2166 I A       : Download file group for language pack: en-US
+12-12 16:18:54.453  1714  2166 W A       : Locale en-US is not compatible, please check manifest exists
+12-12 16:18:54.453  1714  2511 I A       : Starting new batch; batchId=2 corpus=1015
+12-12 16:18:54.453  1714  6342 I A       : Joining existing batch; batchId=2 corpus=1008
+12-12 16:18:54.454  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.454  1714  2496 I A       : Joining existing batch; batchId=2 corpus=1014
+12-12 16:18:54.454  1714  2510 I A       : Joining existing batch; batchId=2 corpus=1004
+12-12 16:18:54.454  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.454  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.454  1714  2166 I A       : Merging legacy hotword config map with new proto.
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I A       : Skipping. Expected model: 2 Found: 1
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 16:18:54.454  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.454  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.454  1714  2166 I A       : Merging legacy hotword config map with new proto.
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I A       : Skipping. Expected model: 2 Found: 1
+12-12 16:18:54.454  1714  2166 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.454  1714  2166 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 16:18:54.455  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.455  1714  2166 I A       : Merging legacy hotword config map with new proto.
+12-12 16:18:54.455  1714  2166 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.455  1714  2166 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 16:18:54.455  1714  2166 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 16:18:54.455  1714  2166 I A       : Skipping. Expected model: 2 Found: 1
+12-12 16:18:54.455  1714  2166 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.458  1714  2166 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 16:18:54.461  1714  2166 D PhFileGroupPop: Added file groups assistant_appintegration_appactions_config
+12-12 16:18:54.463  1714  2166 D PhFileGroupPop: Added file groups fedass_policy_config_group
+12-12 16:18:54.463  1714  2166 E SingleDataFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@eaea310} with executor MoreExecutors.directExecutor()
+12-12 16:18:54.463  1714  2166 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.android.libraries.mdi.download.gf.apply(Unknown Source:4)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.common.util.concurrent.do.run(PG:4)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 16:18:54.463  1714  2166 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:18:54.463  1714  2166 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+12-12 16:18:54.463  1714  2166 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 16:18:54.463  1714  2166 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 E PhFileGroupPop: Failed to add file group
+12-12 16:18:54.463  1714  2166 I A       : Download file group for language pack: en-US
+12-12 16:18:54.463  1714  2166 W A       : Locale en-US is not compatible, please check manifest exists
+12-12 16:18:54.463  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.464  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.464  1714  2511 I A       : Joining existing batch; batchId=2 corpus=1015
+12-12 16:18:54.464  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.464  1714  2166 I A       : Merging legacy hotword config map with new proto.
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 16:18:54.464  1714  2166 I A       : Skipping. Expected model: 2 Found: 1
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.464  1714  2166 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 16:18:54.464  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.464  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.464  1714  2166 I A       : Merging legacy hotword config map with new proto.
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.464  1714  2510 I A       : Joining existing batch; batchId=2 corpus=1004
+12-12 16:18:54.464  1714  2496 I A       : Joining existing batch; batchId=2 corpus=1008
+12-12 16:18:54.464  1714  6342 I A       : Joining existing batch; batchId=2 corpus=1014
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 16:18:54.464  1714  2166 I A       : Skipping. Expected model: 2 Found: 1
+12-12 16:18:54.464  1714  2166 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.465  1714  2166 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 16:18:54.465  1714  2166 I A       : Using proto config with mendel
+12-12 16:18:54.465  1714  2166 I A       : Merging legacy hotword config map with new proto.
+12-12 16:18:54.465  1714  2166 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.465  1714  2166 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 16:18:54.465  1714  2166 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 16:18:54.465  1714  2166 I A       : Skipping. Expected model: 2 Found: 1
+12-12 16:18:54.465  1714  2166 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 16:18:54.465  1714  2166 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 16:18:54.465  1714  2166 D PhFileGroupPop: Added file groups tapas_cortex
+12-12 16:18:54.466  1714  2166 D PhFileGroupPop: Added file groups assistant_appintegration_appactions_config
+12-12 16:18:54.466  1714  2166 D PhFileGroupPop: Added file groups fedass_policy_config_group
+12-12 16:18:54.466  1714  2166 D PhFileGroupPop: Added file groups tapas_cortex
+12-12 16:18:54.467  1714  2183 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240865]
+12-12 16:18:54.468  1714  2221 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240865]
+12-12 16:18:54.468  1714  2187 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240865]
+12-12 16:18:54.468  1714  2187 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 16:18:54.468  1714  2187 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240865]
+12-12 16:18:54.468  1714  2222 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240865]
+12-12 16:18:54.469  1714  2187 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 16:18:54.469  1714  2187 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797092240865]
+12-12 16:18:54.469  1714  2222 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 16:18:54.469  1714  2221 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 16:18:54.470  1714  2183 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 16:18:54.470  1714  2187 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 16:18:54.862  5304  6575 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 16:18:54.866  5400  5457 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-12 16:18:54.867  5304  5699 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 16:18:54.870  5400  5457 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-12 16:18:54.870  5304  5699 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 16:18:54.874  5400  5455 I Icing   : Usage reports ok 1, Failed Usage reports 0, indexed 0, rejected 0
+12-12 16:18:54.876  5400  5455 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-12 16:18:54.878  5400  5455 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 16:18:54.880  5400  5455 I Icing   : Indexing done com.google.android.gms-apps
+12-12 16:18:54.887  5304  6574 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 16:18:55.334   334   363 I netd    : tetherGetStats() -> {[]} <0.32ms>
+12-12 16:18:55.337   334   363 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-12 16:18:55.456  1714  2166 I A       : Scheduled one-off task for batch; batchId=2 taskId=-1000008 corpora=[1004,1008,1014,1015]
+12-12 16:18:55.456  1714  2166 I A       : Pending callbacks: 1
+12-12 16:18:55.775  4654  4716 D EGL_emulation: app_time_stats: avg=220.71ms min=8.96ms max=1217.67ms count=7
+12-12 16:18:56.043  1624  1711 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:18:56.046  1624  1711 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/23_gecmis_arama.png. Uid: 10192
+12-12 16:18:56.061  5304  5375 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 152 [CONTEXT service_id=218 ]
+12-12 16:18:56.069  5304  6448 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 12 uptime_millis: 12 exec_start_elapsed_seconds: 152 [CONTEXT service_id=218 ]
+12-12 16:18:56.073   521  2232 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 16:18:56.223  5400  5400 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-12 16:18:56.228  5400  5400 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-12 16:18:56.275  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:56.275  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:56.279  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:56.279  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:56.291   825   870 D EGL_emulation: app_time_stats: avg=573.79ms min=14.40ms max=2098.75ms count=4
+12-12 16:18:56.293   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:56.294   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:56.503   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:56.505   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:56.856  4654  4716 D EGL_emulation: app_time_stats: avg=54.06ms min=15.55ms max=581.39ms count=20
+12-12 16:18:57.291  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:57.291  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:57.305   825   870 D EGL_emulation: app_time_stats: avg=202.82ms min=12.67ms max=766.31ms count=5
+12-12 16:18:57.519   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:57.521   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:57.928  4654  4716 D EGL_emulation: app_time_stats: avg=59.51ms min=15.41ms max=600.73ms count=18
+12-12 16:18:57.940  4654  5066 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-12 16:18:57.945  4654  4956 D TrafficStats: tagSocket(201) with statsTag=0xffffffff, statsUid=-1
+12-12 16:18:57.946  4654  4960 D TrafficStats: tagSocket(231) with statsTag=0xffffffff, statsUid=-1
+12-12 16:18:58.293  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:58.293  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:58.306   825   870 D EGL_emulation: app_time_stats: avg=333.40ms min=49.49ms max=749.52ms count=3
+12-12 16:18:58.519   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:58.522   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:59.124  4654  4716 D EGL_emulation: app_time_stats: avg=398.67ms min=213.78ms max=597.55ms count=3
+12-12 16:18:59.296  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:59.296  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:59.327   334   363 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.10ms>
+12-12 16:18:59.327   334   363 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.01ms>
+12-12 16:18:59.327   334   363 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.02ms>
+12-12 16:18:59.327   334   363 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.01ms>
+12-12 16:18:59.508   825   870 D EGL_emulation: app_time_stats: avg=300.48ms min=48.81ms max=749.64ms count=4
+12-12 16:18:59.520   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:59.521   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:00.022  1619  1991 I AiAiEcho: Predicting[0]:
+12-12 16:19:00.023  1619  1991 I AiAiEcho: EchoTargets:
+12-12 16:19:00.023  1619  1991 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:19:00.023  1619  1991 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:19:00.024  1619  1991 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 16:19:00.036   825   825 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 16:19:00.299  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:19:00.299  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:19:00.341  4654  4716 D EGL_emulation: app_time_stats: avg=607.95ms min=599.46ms max=616.44ms count=2
+12-12 16:19:00.521   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:00.522   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:00.557   825   870 D EGL_emulation: app_time_stats: avg=209.81ms min=49.66ms max=467.25ms count=5
+12-12 16:19:01.056  1624  1954 D PickerSyncController: syncAllMedia
+12-12 16:19:01.056  1624  1954 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-12 16:19:01.056  1624  1954 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-12 16:19:01.057  1624  1954 D PickerSyncController:    Latest ID/Gen=1407:d4703495-eacd-4425-bdd7-e7eabae9d269:external_primary/97
+12-12 16:19:01.057  1624  1954 D PickerSyncController:    Cached ID/Gen=1407:d4703495-eacd-4425-bdd7-e7eabae9d269:external_primary/74
+12-12 16:19:01.057  1624  1954 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=74, latest=Bundle[{last_media_sync_generation=97, media_collection_id=1407:d4703495-eacd-4425-bdd7-e7eabae9d269:external_primary}]}
+12-12 16:19:01.057  1624  1954 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-12 16:19:01.057  1624  1954 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=74}]. Result count: 5. Cursor count: 5
+12-12 16:19:01.059  1624  1954 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-12 16:19:01.059  1624  1954 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=74}]. Result count: 0. Cursor count: 0
+12-12 16:19:01.059  1624  1954 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+12-12 16:19:01.059  1624  1954 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+12-12 16:19:01.059  1624  1954 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+12-12 16:19:01.059  1624  1954 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+12-12 16:19:01.059  1624  1954 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+12-12 16:19:01.059  1624  1954 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-12 16:19:01.059  1624  1954 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+12-12 16:19:01.059  1624  1954 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+12-12 16:19:01.059  1624  1954 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+12-12 16:19:01.059  1624  1954 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+12-12 16:19:01.301  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:19:01.301  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:19:01.343  4654  4716 D EGL_emulation: app_time_stats: avg=83.47ms min=13.16ms max=397.27ms count=12
+12-12 16:19:01.390   825   825 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 16:19:01.395  5400  5499 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-12 16:19:01.519   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:01.520   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:02.302  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:19:02.302  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:19:02.322   825   870 D EGL_emulation: app_time_stats: avg=441.31ms min=50.29ms max=765.50ms count=4
+12-12 16:19:02.536   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:02.539   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:02.708  4654  4716 D EGL_emulation: app_time_stats: avg=105.00ms min=13.81ms max=567.45ms count=13
+12-12 16:19:03.305  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:19:03.305  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:19:03.324   825   870 D EGL_emulation: app_time_stats: avg=334.10ms min=50.37ms max=750.51ms count=3
+12-12 16:19:03.536   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:03.538   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:03.957  4654  4716 D EGL_emulation: app_time_stats: avg=62.47ms min=14.67ms max=412.59ms count=20
+12-12 16:19:04.308  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:19:04.308  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:19:04.523   825   870 D EGL_emulation: app_time_stats: avg=299.52ms min=47.66ms max=751.67ms count=4
+12-12 16:19:04.536   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:04.537   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:05.157  4654  4716 D EGL_emulation: app_time_stats: avg=63.12ms min=14.66ms max=598.17ms count=19
+12-12 16:19:05.309  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:19:05.309  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:19:05.523   825   870 D EGL_emulation: app_time_stats: avg=333.47ms min=51.14ms max=748.30ms count=3
+12-12 16:19:05.536   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:05.537   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:06.111   521  2754 I WifiService: releaseWifiLock uid=10192
+12-12 16:19:06.224  4654  4716 D EGL_emulation: app_time_stats: avg=355.78ms min=283.00ms max=466.67ms count=3
+12-12 16:19:06.312  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:19:06.312  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:19:06.536   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:06.537   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:19:06.572   825   870 D EGL_emulation: app_time_stats: avg=174.77ms min=15.61ms max=551.47ms count=6
+12-12 16:19:07.257  4654  4716 D EGL_emulation: app_time_stats: avg=60.74ms min=15.06ms max=765.06ms count=17
+12-12 16:19:08.355  1624  1711 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:19:08.357  1624  1711 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/24_yenileri_indirildi.png. Uid: 10192
+12-12 16:19:08.371  5304  6397 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-12 16:19:08.375   825   863 D SplashScreenView: Build android.window.SplashScreenView{8ae0874 V.E...... ......ID 0,0-0,0}
+12-12 16:19:08.375   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:19:08.375   825   863 D SplashScreenView: Branding: view: android.view.View{665219d G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:19:08.378  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5 in: PAUSED
+12-12 16:19:08.378  4654  4654 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5
+12-12 16:19:08.380  5304  6583 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 18 uptime_millis: 18 exec_start_elapsed_seconds: 165 [CONTEXT service_id=218 ]
+12-12 16:19:08.402   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:19:08.415  1714  1714 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+12-12 16:19:08.418  1714  2166 I NetworkRecognitionRnr: Using pair HTTP connection
+12-12 16:19:08.418  1714  2924 W LocationOracle: getBestLocation(): no location is available
+12-12 16:19:08.420  1714  2839 I A       : [Upload] Connected
+12-12 16:19:08.423  1714  2183 W LocationOracle: No location returned by GMS core getLastLocation()
+12-12 16:19:08.426  1714  2187 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-12 16:19:08.434  4654  4716 D EGL_emulation: app_time_stats: avg=1177.17ms min=1177.17ms max=1177.17ms count=1
+12-12 16:19:08.439  1714  1714 E A       : onError
+12-12 16:19:08.439  1714  1714 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-12 16:19:08.439  1714  1714 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-12 16:19:08.439  1714  1714 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:19:08.439  1714  1714 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:19:08.439  1714  1714 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:19:08.439  1714  1714 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-12 16:19:08.439  1714  1714 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-12 16:19:08.439  1714  1714 E A       : 	... 15 more
+12-12 16:19:08.439  1714  1714 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-12 16:19:08.439  1714  1714 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-12 16:19:08.439  1714  1714 E A       : 	... 12 more
+12-12 16:19:08.440  1714  2839 I NetworkRecognitionRnr: Using pair HTTP connection
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: Exception in upload method
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:19:08.440  1714  2259 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-12 16:19:08.440  1714  2922 I A       : [Upload] Connected
+12-12 16:19:08.443  1714  1714 W A       : Failed to sync device settings.
+12-12 16:19:08.444  1714  1714 I A       : Retrying to sync device settings.
+12-12 16:19:08.450  1714  2259 W A       : Failed to get connectivityLock in 4000 ms
+12-12 16:19:08.450  1714  2259 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-12 16:19:08.457  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:19:08.457  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:19:08.466  5577  5600 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:19:08.480  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5 in: STOPPED
+12-12 16:19:08.481  4654  4654 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5
+12-12 16:19:08.483  4654  4654 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:19:08.485  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@c9df0d5 in: DESTROYED
+12-12 16:19:08.485  4654  4654 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:19:08.486  4654  4654 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@1c7ae6d
+12-12 16:19:08.489   521  2232 W InputManager-JNI: Input channel object '84dbc3b io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:19:08.494  4654  4687 I TestRunner: finished: e1_historySearchAndUpdateSelected(io.github.avsessisozx.instagramindirici.EndToEndTest)

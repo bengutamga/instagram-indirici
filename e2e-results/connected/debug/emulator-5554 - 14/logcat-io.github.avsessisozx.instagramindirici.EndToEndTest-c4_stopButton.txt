@@ -1,0 +1,171 @@
+12-12 16:18:31.361  4654  4687 I TestRunner: started: c4_stopButton(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:18:31.363  1074  2037 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=33, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@312730f
+12-12 16:18:31.369   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.374  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:31.374  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:31.394  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:31.397  1714  2606 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-12 16:18:31.399  1714  1714 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 16:18:31.401  4654  4687 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:18:31.402  1619  1991 I AiAiEcho: Predicting[0]:
+12-12 16:18:31.402  1619  1991 I AiAiEcho: EchoTargets:
+12-12 16:18:31.402  1619  1991 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:18:31.405  1619  1991 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:18:31.407  1714  2259 I A       : group apa_head_suggest not present without account in *
+12-12 16:18:31.407  1714  2259 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.009S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT1M43.228S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M10.277S (ONE_TO_FIVE_MINUTES))
+12-12 16:18:31.408  1714  2259 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 16:18:31.411  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:31.415   825   863 D SplashScreenView: Build android.window.SplashScreenView{d2baaa5 V.E...... ......ID 0,0-0,0}
+12-12 16:18:31.415   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:31.415   825   863 D SplashScreenView: Branding: view: android.view.View{a341e7a G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:31.417  1619  1991 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 16:18:31.427  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8 in: PRE_ON_CREATE
+12-12 16:18:31.427  4654  4654 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:18:31.432   825   825 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 16:18:31.448  4654  4654 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:18:31.458  1074  1074 D SearchTargetUtil:  query= size=0
+12-12 16:18:31.484  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8 in: CREATED
+12-12 16:18:31.484  4654  4654 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8
+12-12 16:18:31.485  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8 in: STARTED
+12-12 16:18:31.485  4654  4654 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8
+12-12 16:18:31.495  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8 in: RESUMED
+12-12 16:18:31.495  4654  4654 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8
+12-12 16:18:31.561  4654  4687 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-12 16:18:31.562   521   538 W ziparchive: Unable to open '/data/app/~~j5goXSr_b7lk4yYTvrhKkg==/io.github.avsessisozx.instagramindirici-9LOUryp1TCORvFoWXliK1Q==/base.dm': No such file or directory
+12-12 16:18:31.563   521   538 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +139ms
+12-12 16:18:31.567  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:31.567  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:31.568  5577  5577 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@ce0f1f8
+12-12 16:18:31.570  1074  1074 D TaplTarget: sendStateEventToTest: 0
+12-12 16:18:31.574  1074  2037 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 16:18:31.575  1074  5718 I IPCThreadState: oneway function results for code 2 on binder at 0x7df795de36f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 16:18:31.576   521   937 W InputManager-JNI: Input channel object 'b0e64a8 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:31.589   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@5d14c21
+12-12 16:18:31.590  1714  2924 I PBSessionCacheImpl: Deleted sessionId[7540048812242849] from persistence.
+12-12 16:18:31.591  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:34b053f1: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:31.591  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:34b053f1: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-12 16:18:31.593   521  2730 I ImeTracker: io.github.avsessisozx.instagramindirici:4c7c5964: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:31.593   521  2376 W InputManager-JNI: Input channel object 'c346613 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:18:31.597  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:31.597   521  2730 I ImeTracker: io.github.avsessisozx.instagramindirici:4c7c5964: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:31.598  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:1299d4fe: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:31.598  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:31.599  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:31.599  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:31.599  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:31.599  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:31.606  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:1299d4fe: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-12 16:18:31.606  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:31.607  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:31.607  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:31.608  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:31.609  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:31.609  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:31.643   521   530 I system_server: Background concurrent copying GC freed 505568(21MB) AllocSpace objects, 20(2112KB) LOS objects, 47% free, 26MB/50MB, paused 393us,43us total 154.013ms
+12-12 16:18:31.645   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.645   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.645   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.646   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.646   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.646   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.647   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.647   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.647   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.648   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.648   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.648   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.649   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.649   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.650   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:31.650   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:31.689   334  6414 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:18:31.689   334  6416 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:18:31.690   334  6415 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:18:31.727   334  6415 I resolv  : res_nsend: used send_dg 107 terrno: 0
+12-12 16:18:31.728   334  6415 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:31.761   334  6416 I resolv  : res_nsend: used send_dg 107 terrno: 0
+12-12 16:18:31.761   334  6416 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:31.975   521  2754 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 16:18:32.177  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:32.177  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:32.179  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:32.179  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:32.189   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:32.190   825   870 D EGL_emulation: app_time_stats: avg=306.52ms min=10.01ms max=777.08ms count=5
+12-12 16:18:32.191   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:32.406   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:32.406   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:32.559  4654  4716 D EGL_emulation: app_time_stats: avg=49.86ms min=1.18ms max=365.64ms count=20
+12-12 16:18:33.181  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:33.182  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:33.391   825   870 D EGL_emulation: app_time_stats: avg=200.23ms min=13.84ms max=745.38ms count=6
+12-12 16:18:33.403   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:33.404   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:33.665   521   865 D ConnectivityService: requestNetwork for uid/pid:10128/2813 activeRequest: null callbackRequest: 153 [NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-12 16:18:33.666   521   757 D ConnectivityService: NetReassign [154 : null → 100] [c 0] [a 0] [i 1]
+12-12 16:18:33.667   521   750 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 16:18:33.667  2813  2813 I DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.startWork:66 starting work
+12-12 16:18:33.668  2813  2984 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+12-12 16:18:33.668   521   750 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 16:18:33.668   521   750 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 16:18:33.668   521   750 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=154, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 16:18:33.668  2813  2984 I DialerCachedVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.CachedVerifiedNumberProvider.refreshConstellationInfo:190 Retrieving constellation info and refreshing the cache.
+12-12 16:18:33.678  5400  5400 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-12 16:18:33.678  5400  5400 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-12 16:18:33.679  5400  5400 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-12 16:18:33.679  5400  5447 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+12-12 16:18:33.679  5400  5447 E constellation: acwp: Stored private key deleted
+12-12 16:18:33.679  5400  5447 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-12 16:18:33.679  5400  5447 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-12 16:18:33.679  5400  5447 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-12 16:18:33.679  5400  5447 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-12 16:18:33.679  5400  5447 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-12 16:18:33.679  5400  5447 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-12 16:18:33.679  5400  5447 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 16:18:33.679  5400  5447 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 16:18:33.679  5400  5447 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-12 16:18:33.679  5400  5447 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 16:18:33.679  5400  5447 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 16:18:33.679  5400  5447 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 16:18:33.679  5400  5447 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: nkq: 5004:
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 16:18:33.681  2813  2999 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 16:18:33.684  2813  2984 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+12-12 16:18:33.684  2813  2986 I WM-WorkerWrapper: Worker result RETRY for Work [ id=28024c98-af50-4da4-aab4-e06b285cb3b6, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+12-12 16:18:33.828  4654  4716 D EGL_emulation: app_time_stats: avg=52.87ms min=14.56ms max=467.73ms count=24
+12-12 16:18:33.926  4654  4956 D TrafficStats: tagSocket(198) with statsTag=0xffffffff, statsUid=-1
+12-12 16:18:33.926  4654  4957 D TrafficStats: tagSocket(211) with statsTag=0xffffffff, statsUid=-1
+12-12 16:18:34.006  5304  5366 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-12 16:18:34.183  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:34.183  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:34.403   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:34.404   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:34.441   825   870 D EGL_emulation: app_time_stats: avg=262.41ms min=47.91ms max=749.30ms count=4
+12-12 16:18:34.986   521   865 I WifiService: releaseWifiLock uid=10192
+12-12 16:18:35.027  4654  4716 D EGL_emulation: app_time_stats: avg=599.37ms min=598.41ms max=600.33ms count=2
+12-12 16:18:35.186  1619  2050 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 16:18:35.187  1619  2050 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 16:18:35.419   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:35.421   825   869 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 16:18:35.456   825   870 D EGL_emulation: app_time_stats: avg=202.96ms min=13.73ms max=567.76ms count=5
+12-12 16:18:36.194  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8 in: PAUSED
+12-12 16:18:36.194  4654  4654 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8
+12-12 16:18:36.194   825   863 D SplashScreenView: Build android.window.SplashScreenView{56c1b28 V.E...... ......ID 0,0-0,0}
+12-12 16:18:36.194   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:36.194   825   863 D SplashScreenView: Branding: view: android.view.View{83df041 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:36.219   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:36.226  4654  4716 D EGL_emulation: app_time_stats: avg=1199.21ms min=1199.21ms max=1199.21ms count=1
+12-12 16:18:36.244  5577  5600 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:18:36.248  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8 in: STOPPED
+12-12 16:18:36.249  4654  4654 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8
+12-12 16:18:36.255  4654  4654 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:18:36.259  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@1ee2ba8 in: DESTROYED
+12-12 16:18:36.260  4654  4654 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:18:36.260  4654  4687 I TestRunner: finished: c4_stopButton(io.github.avsessisozx.instagramindirici.EndToEndTest)

@@ -1,0 +1,153 @@
+12-12 16:18:50.719  4654  4687 I TestRunner: started: d2_wizardOnFreshInstallThenSkips(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:18:50.735   521  2754 I ImeTracker: com.google.android.apps.nexuslauncher:2b28ac0b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:50.735   521  2754 I ImeTracker: com.google.android.apps.nexuslauncher:2b28ac0b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:50.739   521   589 W InputManager-JNI: Input channel object 'f3d2a36 io.github.avsessisozx.instagramindirici/io.github.avsessisozx.instagramindirici.MainActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:50.740  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:50.749  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:50.750  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:50.750  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:50.750  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:50.751   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@78ec729
+12-12 16:18:50.758  1714  1714 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-12 16:18:50.758  1714  1714 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-12 16:18:50.759   521  2754 W InputManager-JNI: Input channel object '6ce51fd Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 16:18:50.777  4654  4687 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:18:50.782   825   863 D SplashScreenView: Build android.window.SplashScreenView{de8771a V.E...... ......ID 0,0-0,0}
+12-12 16:18:50.782   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:50.782   825   863 D SplashScreenView: Branding: view: android.view.View{860d24b G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:50.796  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@721936a in: PRE_ON_CREATE
+12-12 16:18:50.797  4654  4654 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:18:50.808  4654  4654 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:18:50.817  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@721936a in: CREATED
+12-12 16:18:50.817  4654  4654 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@721936a
+12-12 16:18:50.818  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@721936a in: STARTED
+12-12 16:18:50.819  4654  4654 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@721936a
+12-12 16:18:50.825  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@721936a in: RESUMED
+12-12 16:18:50.826  4654  4654 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@721936a
+12-12 16:18:50.900   521   538 W ziparchive: Unable to open '/data/app/~~j5goXSr_b7lk4yYTvrhKkg==/io.github.avsessisozx.instagramindirici-9LOUryp1TCORvFoWXliK1Q==/base.dm': No such file or directory
+12-12 16:18:50.901   521   538 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +115ms
+12-12 16:18:50.905  5577  5577 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@91c00cd
+12-12 16:18:50.906   521  1732 W InputManager-JNI: Input channel object 'e9b2116 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:50.907  1074  1074 D TaplTarget: sendStateEventToTest: 0
+12-12 16:18:50.909  1074  2037 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 16:18:50.909  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:b0c18481: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:50.909   521  1732 I ImeTracker: com.google.android.apps.nexuslauncher:b0c18481: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:50.910  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:aed81043: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:50.911   521  2767 I ImeTracker: com.google.android.apps.nexuslauncher:aed81043: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:50.913  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:50.913  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:50.914  1714  2839 I PBSessionCacheImpl: Deleted sessionId[7540048812242851] from persistence.
+12-12 16:18:50.915  1074  5718 I IPCThreadState: oneway function results for code 2 on binder at 0x7df795deecd0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 16:18:50.916   521  1732 I ImeTracker: io.github.avsessisozx.instagramindirici:6e06fb0f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:50.916   521  1732 I ImeTracker: io.github.avsessisozx.instagramindirici:6e06fb0f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:50.917  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:50.917  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:50.917  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:50.918  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:50.918  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:50.927   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@937247d
+12-12 16:18:50.929   521  1732 W InputManager-JNI: Input channel object 'dd762fe Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:18:50.929  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:50.929  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:50.930  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:50.930  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:50.930  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:50.930  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:50.930  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:50.979   334  6538 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:18:50.980   334  6539 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:18:50.980   334  6539 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672810
+12-12 16:18:50.980   334  6539 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:50.981   334  6540 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:18:50.981   334  6540 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672270
+12-12 16:18:50.981   334  6540 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:51.333  1826  1826 V ContactsProvider: Scheduled notifyChange started.
+12-12 16:18:51.334  1014  1014 D BluetoothPbapService:  onChange on contact uri
+12-12 16:18:51.338  1014  6541 D BluetoothPbapUtils: primaryVersionCounter = 0, secondaryVersionCounter=0
+12-12 16:18:51.346  5304  5375 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:9 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+12-12 16:18:51.348  5304  6397 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:9 result: 1 elapsed_millis: 4 uptime_millis: 4 exec_start_elapsed_seconds: 148 [CONTEXT service_id=218 ]
+12-12 16:18:51.390   825   825 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 16:18:51.695  5400  6544 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-12 16:18:51.701  5400  6544 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-12 16:18:51.704  5400  6544 I GmsDebugLogger: [73] 1801
+12-12 16:18:51.705  5400  6544 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-12 16:18:51.705  5400  6544 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-12 16:18:51.706  5400  5400 D StrictMode: StrictMode policy violation: android.os.strictmode.UnsafeIntentLaunchViolation: Launch of unsafe intent: Intent { act=com.google.android.gms.chimera.container.CHIMERA_LOG cat=[targeted_intent_op_prefix:.chimera.container.FileApkIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.os.StrictMode.onUnsafeIntentLaunch(StrictMode.java:2366)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:12157)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.content.Intent.prepareToLeaveProcess(Intent.java:12069)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.app.ContextImpl.startServiceCommon(ContextImpl.java:1930)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.app.ContextImpl.startService(ContextImpl.java:1900)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.content.ContextWrapper.startService(ContextWrapper.java:825)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.content.ContextWrapper.startService(ContextWrapper.java:825)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at aoea.apply(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at aoeb.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at aoeb.startService(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.content.ContextWrapper.startService(ContextWrapper.java:825)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at com.google.android.gms.chimera.container.FileApkIntentOperation$ExternalFileApkChimeraService.onStartCommand(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at hhn.onStartCommand(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at zdg.onStartCommand(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.app.ActivityThread.handleServiceArgs(ActivityThread.java:4821)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.app.ActivityThread.-$$Nest$mhandleServiceArgs(Unknown Source:0)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2289)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.os.Looper.loop(Looper.java:294)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at java.lang.reflect.Method.invoke(Native Method)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-12 16:18:51.706  5400  5400 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-12 16:18:51.709  5400  6544 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-12 16:18:51.709  5400  6544 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-12 16:18:51.710  5400  6542 W Vision  : Request for optional module download of ocr failed. Request again.
+12-12 16:18:51.710  5400  6542 W Vision  : Would have logged:
+12-12 16:18:51.710  5400  6542 W Vision  : # dsae@37884fe7
+12-12 16:18:51.710  5400  6542 I Vision  : Schedule retrying download ocr at 148521 with backoff 20 seconds
+12-12 16:18:52.478  4654  4716 D EGL_emulation: app_time_stats: avg=264.41ms min=4.44ms max=1409.60ms count=6
+12-12 16:18:52.650  1624  1711 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:18:52.652  1624  1711 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/22_sihirbaz.png. Uid: 10192
+12-12 16:18:52.668  5304  6397 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 149 [CONTEXT service_id=218 ]
+12-12 16:18:52.674  5304  6397 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 149 [CONTEXT service_id=218 ]
+12-12 16:18:52.752   825   863 D SplashScreenView: Build android.window.SplashScreenView{e46a821 V.E...... ......ID 0,0-0,0}
+12-12 16:18:52.752   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:52.752   825   863 D SplashScreenView: Branding: view: android.view.View{5d5d446 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:52.756  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@721936a in: PAUSED
+12-12 16:18:52.756  4654  4654 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@721936a
+12-12 16:18:52.782  5577  5600 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:18:52.803   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:52.877  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:52.877  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:52.880   521  1627 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 16:18:52.881  1074  2037 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=45, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@6f52b57
+12-12 16:18:52.883  1619  1991 I AiAiEcho: Predicting[0]:
+12-12 16:18:52.883  1619  1991 I AiAiEcho: EchoTargets:
+12-12 16:18:52.883  1619  1991 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:18:52.883  1619  1991 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:18:52.884  1619  1991 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 16:18:52.892  1714  1714 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 16:18:52.896  1714  2265 I A       : group apa_head_suggest not present without account in *
+12-12 16:18:52.896  1714  2259 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.001S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M4.726S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M31.774S (ONE_TO_FIVE_MINUTES))
+12-12 16:18:52.897  1714  2259 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 16:18:52.898  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:52.898  1714  2606 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-12 16:18:52.899  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:52.942  1074  1074 D SearchTargetUtil:  query= size=0
+12-12 16:18:52.943   825   870 D EGL_emulation: app_time_stats: avg=557.51ms min=12.02ms max=2083.48ms count=4
+12-12 16:18:52.956   521  2767 I ImeTracker: com.google.android.apps.nexuslauncher:b3e53299: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:52.956   521  2767 I ImeTracker: com.google.android.apps.nexuslauncher:b3e53299: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:52.957  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:52.958  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:52.958  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:52.958  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:52.958  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:52.965   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@8665ea0
+12-12 16:18:52.966   521  2754 W InputManager-JNI: Input channel object '37a083 Splash Screen io.github.avsessisozx.instagramindirici.test (client)' was disposed without first being removed with the input manager!
+12-12 16:18:53.330   399   412 W VsyncModulator: setTransactionSchedule: Unexpected EarlyEnd
+12-12 16:18:53.333  5577  5577 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@cf18a39
+12-12 16:18:53.335   521   589 W InputManager-JNI: Input channel object '1838118 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:53.343  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@721936a in: STOPPED
+12-12 16:18:53.343  4654  4654 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@721936a
+12-12 16:18:53.362  4654  4654 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:18:53.365  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@721936a in: DESTROYED
+12-12 16:18:53.366  4654  4654 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:18:53.366  4654  4687 I TestRunner: finished: d2_wizardOnFreshInstallThenSkips(io.github.avsessisozx.instagramindirici.EndToEndTest)

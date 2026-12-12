@@ -1,0 +1,2 @@
+12-12 16:17:21.671  4654  4687 I TestRunner: started: finders(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:17:21.707  4654  4687 I TestRunner: finished: finders(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

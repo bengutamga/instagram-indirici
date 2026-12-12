@@ -1,0 +1,59 @@
+12-12 16:17:21.894  4654  4687 I TestRunner: started: classify(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:17:21.896   469  4670 I GenericSource: start
+12-12 16:17:21.899   825   825 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 16:17:21.899   825   825 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 16:17:21.902   469  2768 D NuPlayerDriver: stop(0x7f31feccdb50)
+12-12 16:17:21.906   469  4696 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-12 16:17:21.907   825  4656 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 16:17:21.907   825  4656 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 16:17:21.907   469  2768 D NuPlayerDriver: reset(0x7f31feccdb50) at state 8
+12-12 16:17:21.908   469  4696 I CCodec  : setting up 'default' as default (vendor) store
+12-12 16:17:21.925   469  4696 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-12 16:17:21.927   469  4696 D CCodecConfig: read media type: audio/vorbis
+12-12 16:17:21.927   469  4696 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-12 16:17:21.928   469  4696 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-12 16:17:21.928   469  4696 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-12 16:17:21.928   469  4696 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-12 16:17:21.928   469  4696 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-12 16:17:21.928   469  4696 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-12 16:17:21.928   469  4696 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-12 16:17:21.929   469  4696 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 16:17:21.930   469  4696 D CCodecConfig: c2 config diff is Dict {
+12-12 16:17:21.930   469  4696 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-12 16:17:21.930   469  4696 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-12 16:17:21.930   469  4696 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-12 16:17:21.930   469  4696 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-12 16:17:21.930   469  4696 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-12 16:17:21.930   469  4696 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-12 16:17:21.930   469  4696 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-12 16:17:21.930   469  4696 D CCodecConfig: }
+12-12 16:17:21.931   469  4696 D MediaCodec: flushMediametrics
+12-12 16:17:21.931   469  4696 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-12 16:17:21.931   469  4696 D CCodecConfig: no c2 equivalents for durationUs
+12-12 16:17:21.931   469  4696 D CCodecConfig: no c2 equivalents for csd-1
+12-12 16:17:21.931   469  4696 D CCodecConfig: no c2 equivalents for flags
+12-12 16:17:21.931   469  4696 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-12 16:17:21.931   469  4696 W Codec2Client: query -- param skipped: index = 1107298332.
+12-12 16:17:21.931   469  4696 D CCodec  : encoding statistics level = 0
+12-12 16:17:21.931   469  4696 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t bitrate = 70000
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t channel-count = 1
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t max-input-size = 32768
+12-12 16:17:21.931   469  4696 D CCodec  :   string mime = "audio/vorbis"
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t sample-rate = 48000
+12-12 16:17:21.931   469  4696 D CCodec  : }
+12-12 16:17:21.931   469  4696 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t channel-count = 1
+12-12 16:17:21.931   469  4696 D CCodec  :   string mime = "audio/raw"
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t sample-rate = 48000
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t channel-mask = 1
+12-12 16:17:21.931   469  4696 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-12 16:17:21.931   469  4696 D CCodec  : }
+12-12 16:17:21.931   469  4696 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 16:17:21.932   469  4696 I MediaCodec: MediaCodec will operate in async mode
+12-12 16:17:21.932   469  4695 D MediaCodec: keep callback message for reclaim
+12-12 16:17:21.933   469  4696 W Codec2Client: query -- param skipped: index = 1342179345.
+12-12 16:17:21.933   469  4696 W Codec2Client: query -- param skipped: index = 2415921170.
+12-12 16:17:21.933   469  4696 D C2Store : Using DMABUF Heaps
+12-12 16:17:21.934   469  4696 D CCodecBufferChannel: [c2.android.vorbis.decoder#283] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-12 16:17:21.936  4654  4687 I TestRunner: finished: classify(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

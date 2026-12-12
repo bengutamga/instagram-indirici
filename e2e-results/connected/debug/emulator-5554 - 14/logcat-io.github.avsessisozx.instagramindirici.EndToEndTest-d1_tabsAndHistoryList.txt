@@ -1,0 +1,147 @@
+12-12 16:18:46.965  4654  4687 I TestRunner: started: d1_tabsAndHistoryList(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 16:18:46.982   521  2131 I ImeTracker: com.google.android.apps.nexuslauncher:993b8098: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:46.982   521  2131 I ImeTracker: com.google.android.apps.nexuslauncher:993b8098: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:46.983  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:46.983  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:46.983  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:46.984  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:46.984  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:46.993  4654  4687 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 16:18:47.001   825   863 D SplashScreenView: Build android.window.SplashScreenView{df2dc9b V.E...... ......ID 0,0-0,0}
+12-12 16:18:47.001   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:47.001   825   863 D SplashScreenView: Branding: view: android.view.View{a815838 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:47.026  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@798674c in: PRE_ON_CREATE
+12-12 16:18:47.030  4654  4654 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 16:18:47.050  4654  4654 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 16:18:47.067  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@798674c in: CREATED
+12-12 16:18:47.068  4654  4654 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@798674c
+12-12 16:18:47.074  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@798674c in: STARTED
+12-12 16:18:47.074  4654  4654 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@798674c
+12-12 16:18:47.075  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@798674c in: RESUMED
+12-12 16:18:47.075  4654  4654 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@798674c
+12-12 16:18:47.125   521   538 W ziparchive: Unable to open '/data/app/~~j5goXSr_b7lk4yYTvrhKkg==/io.github.avsessisozx.instagramindirici-9LOUryp1TCORvFoWXliK1Q==/base.dm': No such file or directory
+12-12 16:18:47.126   521   538 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +127ms
+12-12 16:18:47.128  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:deb45d31: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:47.128   521  1732 I ImeTracker: com.google.android.apps.nexuslauncher:deb45d31: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:47.128  1074  1074 D TaplTarget: sendStateEventToTest: 0
+12-12 16:18:47.129  5577  5577 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@699b921
+12-12 16:18:47.130   521  2766 W InputManager-JNI: Input channel object '99a9995 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 16:18:47.130  1074  1136 I ImeTracker: com.google.android.apps.nexuslauncher:7debed96: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 16:18:47.130   521  2420 I ImeTracker: com.google.android.apps.nexuslauncher:7debed96: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:47.131  1074  2037 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 16:18:47.132  1074  1386 I IPCThreadState: oneway function results for code 2 on binder at 0x7df795deed30 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 16:18:47.134  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:47.135  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:47.142   521  1732 I ImeTracker: io.github.avsessisozx.instagramindirici:20ea1043: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 16:18:47.142   521  1732 I ImeTracker: io.github.avsessisozx.instagramindirici:20ea1043: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 16:18:47.146  1714  2839 I PBSessionCacheImpl: Deleted sessionId[7540048812242850] from persistence.
+12-12 16:18:47.146  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 16:18:47.147  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:47.147  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:47.147  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:47.147  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:47.147  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:47.147  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:47.147  1714  2606 W SearchServiceCore: Abort, client detached.
+12-12 16:18:47.147  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 16:18:47.147  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 16:18:47.147  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 16:18:47.147  1530  1530 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 16:18:47.154   825   862 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@708f302
+12-12 16:18:47.154   521  1732 W InputManager-JNI: Input channel object '4271c61 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 16:18:47.195   334  6523 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 16:18:47.196   334  6524 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 16:18:47.196   334  6524 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672810
+12-12 16:18:47.196   334  6524 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:47.201   334  6525 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 16:18:47.201   334  6525 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x712734672270
+12-12 16:18:47.201   334  6525 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 16:18:48.692  4654  4716 D EGL_emulation: app_time_stats: avg=225.33ms min=9.96ms max=1267.07ms count=7
+12-12 16:18:48.916  1624  1711 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:18:48.919  1624  1711 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/20_gecmis_sekmesi.png. Uid: 10192
+12-12 16:18:48.929  5304  5366 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-12 16:18:48.932  5304  6448 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 6 uptime_millis: 6 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-12 16:18:48.957  5304  5366 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-12 16:18:48.960  5304  5375 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 145 [CONTEXT service_id=218 ]
+12-12 16:18:49.934   825   825 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 16:18:50.474  1624  1711 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 16:18:50.477  1624  1711 I MediaProvider: Open with lower FS for /storage/emulated/0/Download/ii-screens/21_ayarlar_sekmesi.png. Uid: 10192
+12-12 16:18:50.492   825   863 D SplashScreenView: Build android.window.SplashScreenView{77266d6 V.E...... ......ID 0,0-0,0}
+12-12 16:18:50.492   825   863 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 16:18:50.492   825   863 D SplashScreenView: Branding: view: android.view.View{68f2d57 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 16:18:50.496  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@798674c in: PAUSED
+12-12 16:18:50.497  4654  4654 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@798674c
+12-12 16:18:50.503   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.516   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.516   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.517   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.517  5304  5375 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+12-12 16:18:50.517   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.518   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.518   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.518   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.519   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.519   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.519   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.529  5304  6448 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 28 uptime_millis: 28 exec_start_elapsed_seconds: 147 [CONTEXT service_id=218 ]
+12-12 16:18:50.531  5577  5600 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.534   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.534   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.535   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.535   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.535   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.535   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.535   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.535   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.535   521   531 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-12 16:18:50.535   521   531 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 16:18:50.542  4654  4716 D EGL_emulation: app_time_stats: avg=108.84ms min=9.42ms max=1529.37ms count=17
+12-12 16:18:50.658   521   538 W ziparchive: Unable to open '/data/app/~~Zrrx6beQJPfnp5OHr0DQew==/io.github.avsessisozx.instagramindirici.test-5FhvT-KSj6owXohSltrVGQ==/base.dm': No such file or directory
+12-12 16:18:50.659   521   538 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +172ms
+12-12 16:18:50.664  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:50.664  1014  1307 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 16:18:50.664   521  1627 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 16:18:50.666  1074  2037 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=41, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@153d11c
+12-12 16:18:50.672  1619  1991 I AiAiEcho: Predicting[0]:
+12-12 16:18:50.673  1619  1991 I AiAiEcho: EchoTargets:
+12-12 16:18:50.673  1619  1991 I AiAiEcho: Filtered by AiAi flag check:
+12-12 16:18:50.673  1619  1991 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 16:18:50.673  1619  1991 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 16:18:50.673  1714  1714 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-12 16:18:50.673  1714  1714 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-12 16:18:50.680  1714  2265 I A       : group apa_head_suggest not present without account in *
+12-12 16:18:50.681  1714  2259 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.001S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M2.51S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M29.558S (ONE_TO_FIVE_MINUTES))
+12-12 16:18:50.681  1714  2259 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 16:18:50.689  1714  1714 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 16:18:50.689  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:50.690  1714  2606 I A       : Using proto config with mendel
+12-12 16:18:50.708  1074  1074 D SearchTargetUtil:  query= size=0
+12-12 16:18:50.709   825   870 D EGL_emulation: app_time_stats: avg=936.64ms min=11.76ms max=3636.57ms count=4
+12-12 16:18:50.713  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@798674c in: STOPPED
+12-12 16:18:50.713  4654  4654 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@798674c
+12-12 16:18:50.716  4654  4654 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 16:18:50.717  4654  4654 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@798674c in: DESTROYED
+12-12 16:18:50.717  4654  4654 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 16:18:50.717  4654  4687 I TestRunner: finished: d1_tabsAndHistoryList(io.github.avsessisozx.instagramindirici.EndToEndTest)

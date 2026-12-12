@@ -1,0 +1,2 @@
+12-12 16:17:21.709  4654  4687 I TestRunner: started: links(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 16:17:21.733  4654  4687 I TestRunner: finished: links(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
