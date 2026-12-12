@@ -279,13 +279,26 @@ jobs:
 
       - name: Sürüm numarasını oku
         id: ver
-        run: echo "version=$(python3 -c 'import instagram_indirici as d; print(d.__version__)')" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(python3 -c 'import instagram_indirici as d; print(d.__version__)')
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          # Aynı sürüm numarası bir kez yayınlanır; yayındaki dosyalar sessizce değişmesin.
+          if gh release view "v$v" >/dev/null 2>&1; then
+            echo "yeni=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::v$v zaten yayında; yeniden yayınlanmadı (yeni yayın için sürümü artır)."
+          else
+            echo "yeni=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/download-artifact@v4
+        if: steps.ver.outputs.yeni == 'true'
         with:
           path: dist
 
       - name: Sürüm yayınla
+        if: steps.ver.outputs.yeni == 'true'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.ver.outputs.version }}
