@@ -10,6 +10,7 @@ giriş yapılmış hesapla (c_) senaryolar.
 
 import json
 import os
+import re
 import sys
 import tempfile
 import time
@@ -816,6 +817,51 @@ class IntegrationTests(unittest.TestCase):
         self.assertEqual([a["private"] for a in accounts], [False, False, True])
         self.assertTrue(accounts[0]["pic"].startswith(self.fake.base), accounts[0])
         self.assertEqual(self.files(out), [])           # tarama hiçbir şey indirmez
+
+    def test_g1_several_links_in_order(self):
+        post = self.fake.data.posts[fi.PROFILE_OK][3]   # albüm
+        many = [fi.PROFILE_OK, "https://www.instagram.com/explore/",
+                f"https://www.instagram.com/p/{post['code']}/"]
+        os.environ["INSTAGRAM_INDIRICI_ACCOUNT_WAIT"] = "0"
+        try:
+            snap, out = self.run_job("", "links", extra={"links": many, "base_mode": "single"},
+                                     limit=3, stories=False, highlights=False, avatar=False)
+        finally:
+            os.environ.pop("INSTAGRAM_INDIRICI_ACCOUNT_WAIT", None)
+        self.assertEqual(snap["phase"], "done", snap["summary"])
+        self.assertEqual((snap["queue_total"], snap["queue_index"], snap["queue_failed"]), (3, 3, 1))
+        self.assertEqual(snap["summary"]["params"]["links_failed"], 1)
+        keys = self.keys(snap)
+        self.assertEqual(keys.count("engine.queue_item"), 3, keys)
+        self.assertIn("engine.queue_item_failed", keys)
+        files = self.files(out)
+        self.assertTrue(any(f.startswith(f"{fi.PROFILE_OK}/") for f in files), files)
+        # Dosya tarihi gönderinin tarihi (dosya adındaki gün), indirildiği an değil
+        import datetime as _dt
+        dated = [f for f in files if re.search(r"/(\d{4}-\d{2}-\d{2})_", f)]
+        self.assertTrue(dated, files)
+        for f in dated:
+            day = _dt.datetime.strptime(re.search(r"/(\d{4}-\d{2}-\d{2})_", f).group(1), "%Y-%m-%d").replace(tzinfo=_dt.timezone.utc)
+            self.assertLess(abs((out / f).stat().st_mtime - day.timestamp()), 2 * 86400, f)
+
+    def test_g2_update_profiles_only_new(self):
+        self.ensure_login()
+        os.environ["INSTAGRAM_INDIRICI_ACCOUNT_WAIT"] = "0"
+        try:
+            # update: ayarda geçmiş kapalı ve sınır olsa bile geçmiş açılır, sınır kalkar
+            extra = {"links": [f"https://www.instagram.com/{fi.PROFILE_OK}/", fi.PROFILE_EMPTY],
+                     "base_mode": "profile", "update": True}
+            snap, out = self.run_job("", "links", extra=dict(extra), timeout=300, history=False, limit=2,
+                                     stories=False, highlights=False, avatar=False)
+            self.assertEqual(snap["phase"], "done", snap["summary"])
+            self.assertGreater(snap["files_done"], 10)
+            snap2, out2 = self.run_job("", "links", extra=dict(extra), timeout=300,
+                                       stories=False, highlights=False, avatar=False)
+        finally:
+            os.environ.pop("INSTAGRAM_INDIRICI_ACCOUNT_WAIT", None)
+        self.assertEqual(snap2["phase"], "done", snap2["summary"])
+        self.assertEqual(snap2["files_done"], 0)
+        self.assertEqual(self.files(out2), [])
 
     def test_f6_selected_accounts_are_downloaded_as_profiles(self):
         self.ensure_login()

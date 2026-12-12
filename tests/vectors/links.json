@@ -505,5 +505,48 @@
    "url": "",
    "username": ""
   }
+ ],
+ "split": [
+  {
+   "input": "",
+   "output": []
+  },
+  {
+   "input": "nasa",
+   "output": [
+    "nasa"
+   ]
+  },
+  {
+   "input": "nasa\n@NASA\nhttps://www.instagram.com/natgeo/\n",
+   "output": [
+    "nasa",
+    "https://www.instagram.com/natgeo/"
+   ]
+  },
+  {
+   "input": "  https://www.instagram.com/p/DAbc123XyZ/  \r\n\r\nmerhaba dünya\n@spacex\nhttps://instagram.com/p/DAbc123XyZ",
+   "output": [
+    "https://www.instagram.com/p/DAbc123XyZ/",
+    "@spacex"
+   ]
+  },
+  {
+   "input": "https://www.instagram.com/reel/C1/ https://www.instagram.com/p/C2/?igsh=x",
+   "output": [
+    "https://www.instagram.com/reel/C1/",
+    "https://www.instagram.com/p/C2/?igsh=x"
+   ]
+  },
+  {
+   "input": "Şu gönderiye bak: https://www.instagram.com/p/DAbc123XyZ/?utm_source=ig_web_copy_link) güzel",
+   "output": [
+    "https://www.instagram.com/p/DAbc123XyZ/?utm_source=ig_web_copy_link"
+   ]
+  },
+  {
+   "input": "site.com\nexample.tv",
+   "output": []
+  }
  ]
 }

@@ -845,3 +845,39 @@ class CollectionHelperTests(unittest.TestCase):
 
     def test_owner_summary_empty_without_username(self):
         self.assertEqual(media.owner_summary({"pk": "1"}), {})
+
+
+class MultiLinkAndDateTests(unittest.TestCase):
+    def test_split_matches_shared_vectors(self):
+        import json
+        from instagram_indirici import links
+        data = json.loads((Path(__file__).resolve().parent / "vectors" / "links.json").read_text(encoding="utf-8"))
+        self.assertGreater(len(data["split"]), 3)
+        for case in data["split"]:
+            self.assertEqual(links.split_links(case["input"]), case["output"], repr(case["input"]))
+
+    def test_parse_for_ui(self):
+        from instagram_indirici import links
+        one = links.parse_for_ui("@nasa")
+        self.assertEqual((one["ok"], one["kind"], one["count"], one["username"]), (True, "profile", 1, "nasa"))
+        many = links.parse_for_ui("nasa\nhttps://www.instagram.com/p/DAbc123XyZ/\nhttps://www.instagram.com/explore/")
+        self.assertEqual((many["ok"], many["kind"], many["count"], many["bad"]), (True, "multi", 3, 1))
+        self.assertEqual(many["message"]["params"]["profiles"], 1)
+        self.assertEqual(many["message"]["params"]["posts"], 1)
+        self.assertFalse(links.parse_for_ui("https://www.instagram.com/explore/\nhttps://www.instagram.com/accounts/").get("ok"))
+
+    def test_post_time_on_file(self):
+        from instagram_indirici.engine import set_post_time
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "a.jpg"
+            f.write_bytes(b"x")
+            set_post_time(f, 1760000000)
+            self.assertEqual(int(f.stat().st_mtime), 1760000000)
+            set_post_time(f, 0)
+            set_post_time(f, 5)
+            self.assertEqual(int(f.stat().st_mtime), 1760000000)
+            set_post_time(Path(d) / "yok.jpg", 1760000000)
+
+    def test_summary_counts_skipped_links(self):
+        from instagram_indirici import i18n
+        self.assertIn("2 link", i18n.compose_summary("tr", done=1, links_failed=2))

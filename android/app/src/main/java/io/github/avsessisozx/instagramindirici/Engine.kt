@@ -29,7 +29,9 @@ class Engine(
     private val workers: Int = 3,
     private val onLoginState: (Boolean) -> Unit = {},
 ) {
-    data class Job(val link: String, val mode: String, val settings: SettingsValues)
+    /** links doluysa sırayla indirilir (birden çok link ya da geçmişteki profiller); update: "yenileri indir". */
+    data class Job(val link: String, val mode: String, val settings: SettingsValues,
+                   val links: List<String> = emptyList(), val update: Boolean = false)
 
     private val lock = Any()
     private val progressLock = Any()
@@ -50,6 +52,9 @@ class Engine(
     @Volatile var lastLocation: String? = null; private set
     @Volatile var waitUntil = 0L; private set
     @Volatile var waitKind = ""; private set
+    @Volatile var queueTotal = 0; private set
+    @Volatile var queueIndex = 0; private set
+    @Volatile var queueFailed = 0; private set
     val foundPosts = AtomicInteger()
     val postsDone = AtomicInteger()
     val postsSkipped = AtomicInteger()
@@ -77,6 +82,7 @@ class Engine(
     private var progressCtx: Triple<String, String, String>? = null
     private var jumped = false
     private var pendingComplete: (() -> Unit)? = null
+    private val pendingExtra = ArrayList<() -> Unit>()   // sırayla indirilen profillerin "tam tarandı" kayıtları
 
     // sekme sayaçları: bölüm -> [bulunan, inen, inemeyen, atlanan]
     private val tabs = LinkedHashMap<String, IntArray>()
@@ -95,12 +101,13 @@ class Engine(
         phase = "idle"; mode = ""; verify = false; loginWall = false; rateLimited = false; loggedIn = null
         author = ""; folder = ""; collecting = false; summary = null; current = ""; lastLocation = null
         waitUntil = 0; waitKind = ""
+        queueTotal = 0; queueIndex = 0; queueFailed = 0
         for (a in listOf(foundPosts, postsDone, postsSkipped, postsUnavailable, postsKnown, postsRepaired, filesTotal, filesDone, filesSkipped, filesFailed)) a.set(0)
         paused = false
         currentBytes.set(0); currentTotal.set(0)
         synchronized(progressLock) {
             known.clear(); enqueued.clear(); pages.clear()
-            progressCtx = null; jumped = false; pendingComplete = null
+            progressCtx = null; jumped = false; pendingComplete = null; pendingExtra.clear()
         }
         synchronized(lock) {
             tabs.clear(); failures.clear(); failedPosts.clear(); infoRows.clear()
@@ -178,6 +185,9 @@ class Engine(
             .put("waiting", waiting)
             .put("wait_kind", waitKind)
             .put("collecting", collecting)
+            .put("queue_total", queueTotal)
+            .put("queue_index", queueIndex)
+            .put("queue_failed", queueFailed)
             .put("files_total", filesTotal.get())
             .put("files_done", filesDone.get())
             .put("files_skipped", filesSkipped.get())
@@ -196,6 +206,8 @@ class Engine(
         synchronized(lock) { if (running) return msg("engine.already_running") }
         if (job.mode == MODE_COOKIE) {
             if (SessionInput.parse(job.link).isEmpty()) return msg("engine.cookie_invalid")
+        } else if (job.links.isNotEmpty()) {
+            if (job.links.none { it.isNotBlank() }) return msg("ui.form_need_link")
         } else if (job.mode != MODE_LOGIN) {
             val p = Links.parse(job.link)
             if (!p.ok) return p.error
@@ -241,7 +253,8 @@ class Engine(
     }
 
     private suspend fun runJob(job: Job, cancel: AtomicBoolean) {
-        val settings = job.settings
+        // "yenileri indir" geçmiş olmadan çalışamaz; bilinen gönderiye gelince durur, sınır yok.
+        val settings = if (job.update) job.settings.copy(history = true, limit = 0, onlyNew = true) else job.settings
         useHistory = settings.history
         historyAuto = settings.autoContinue
         history = try { historyProvider() } catch (e: Exception) {
@@ -325,7 +338,7 @@ class Engine(
         infoCsv = s.infoCsv
         dateFrom = SettingsValues.dateStartTs(s.dateFrom)
         dateTo = SettingsValues.dateEndTs(s.dateTo)
-        var parsed = Links.parse(job.link)
+        var parsed = if (job.links.isEmpty()) Links.parse(job.link) else Links.Parsed(true)
         val li = web.loggedIn()
         loggedIn = li
         onLoginState(li)
@@ -352,6 +365,9 @@ class Engine(
             val ws = List(workers) { launch(Dispatchers.IO) { pool.worker(queue) } }
             try {
                 phase = "collecting"
+                if (job.links.isNotEmpty()) {
+                    collectError = linksDownload(insta, job, s, queue, li)
+                } else {
                 if (parsed.kind == Links.SHARE) {
                     parsed = insta.resolveShare(parsed.url)
                     if (job.mode == MODE_SINGLE && parsed.kind == Links.PROFILE) throw IgError(msg("engine.share_to_profile"))
@@ -369,6 +385,7 @@ class Engine(
                     collectError = e
                     log("error", e.m)
                 }
+                }
                 collecting = false
                 repeat(workers) { queue.send(null) }
                 phase = "downloading"
@@ -385,20 +402,81 @@ class Engine(
 
         if (cancel.get()) { finishStopped(); return }
         val ce = collectError
-        if (filesFailed.get() == 0 && ce == null) pendingComplete?.invoke()
+        if (filesFailed.get() == 0 && ce == null) {
+            for (done in synchronized(progressLock) { pendingExtra.toList() }) done()
+            pendingComplete?.invoke()
+        }
         if (ce != null && filesDone.get() == 0 && filesSkipped.get() == 0 && postsKnown.get() == 0) {
             phase = "error"; summary = ce.m; return
         }
         phase = "done"
         summary = msg("summary", "done" to filesDone.get(), "skipped" to filesSkipped.get(),
             "failed" to filesFailed.get(), "unmatched" to postsSkipped.get(),
-            "unavailable" to postsUnavailable.get(), "known" to postsKnown.get())
-        if (filesDone.get() == 0 && filesSkipped.get() == 0 && postsKnown.get() == 0) {
+            "unavailable" to postsUnavailable.get(), "known" to postsKnown.get(), "links_failed" to queueFailed)
+        if (filesDone.get() == 0 && filesSkipped.get() == 0 && postsKnown.get() == 0 && queueTotal == 0) {
             phase = if (filesFailed.get() > 0 || foundPosts.get() == 0) "error" else "done"
             val first = synchronized(lock) { notes.firstOrNull() }
             if (foundPosts.get() == 0 && first != null) summary = first
         }
         log(if (phase == "done") "ok" else "error", summary!!)
+    }
+
+    /**
+     * Birden çok linki sırayla indirir. Profil linkleri (ya da "Profilin tamamı" seçiliyse her linkin sahibi) profil
+     * olarak, gönderi/hikaye linkleri tek gönderi olarak iner. Profiller arasında Instagram'ı yormamak için bekler.
+     * Instagram yavaşlamamızı isterse kalanları bırakır ve o hatayı döndürür.
+     */
+    private suspend fun linksDownload(insta: Insta, job: Job, s: SettingsValues, queue: Channel<Media.Post?>, li: Boolean): IgError? {
+        val items = job.links.map { it.trim() }.filter { it.isNotEmpty() }
+        val asProfiles = job.mode == MODE_PROFILE
+        val waitMs = TestHooks.accountWaitMs ?: 20_000L
+        queueTotal = items.size
+        log("info", msg("engine.queue_start", "n" to items.size))
+        var lastWasProfile = false
+        val doneUsers = HashSet<String>()
+        for ((i, link) in items.withIndex()) {
+            if (cancel.get()) return null
+            pauseGate()
+            val index = i + 1
+            queueIndex = index
+            author = ""
+            synchronized(progressLock) {
+                known.clear(); progressCtx = null; jumped = false
+                pendingComplete?.let { pendingExtra += it }
+                pendingComplete = null
+            }
+            log("info", msg("engine.queue_item", "i" to index, "n" to items.size, "link" to link.take(80)))
+            try {
+                var p = Links.parse(link)
+                if (!p.ok) throw IgError(p.error ?: msg("link.not_found"))
+                if (p.kind == Links.SHARE) p = insta.resolveShare(p.url)
+                if (p.kind == Links.PROFILE || asProfiles) {
+                    val user = ownerOf(insta, p, li)
+                    if (!doneUsers.add(user.lowercase())) continue
+                    if (lastWasProfile && waitMs > 0) {
+                        val end = System.currentTimeMillis() + waitMs + (Math.random() * waitMs).toLong()
+                        while (System.currentTimeMillis() < end && !cancel.get()) delay(200)
+                    }
+                    profile(insta, user, s, queue, li)
+                    lastWasProfile = true
+                } else {
+                    single(insta, p, queue, li)
+                }
+            } catch (e: RateLimited) {
+                rateLimited = true
+                queueFailed += items.size - index + 1
+                log("error", e.m)
+                note(msg("engine.queue_rate", "i" to index, "n" to items.size), "warn")
+                return e
+            } catch (e: IgError) {
+                if (cancel.get()) throw e
+                queueFailed++
+                log("warn", msg("engine.queue_item_failed", "i" to index, "error" to e.m))
+            }
+        }
+        author = ""
+        folder = MediaStoreSink.BASE
+        return null
     }
 
     // ------------------------------------------------------------ yeniden deneme ve bilgi dosyası
@@ -1052,7 +1130,16 @@ class DownloadPool(
         }
     }
 
+    /** İnen ya da zaten olan dosyanın tarihini gönderinin paylaşıldığı ana çeker. */
     private fun downloadFile(folder: String, media: Media.MediaFile, post: Media.Post? = null): String {
+        val result = downloadFileInner(folder, media, post)
+        if (result != "failed" && post != null && post.takenAt > 0) {
+            try { sink.setTime("$folder/${media.relStem}", media.ext, post.takenAt) } catch (e: Exception) {}
+        }
+        return result
+    }
+
+    private fun downloadFileInner(folder: String, media: Media.MediaFile, post: Media.Post? = null): String {
         val rel = "$folder/${media.relStem}"
         if (sink.exists(rel, media.ext)) { eng.filesSkipped.incrementAndGet(); return "skipped" }
         // Eski sürümler dosyayı başka klasöre koyuyordu (kök, Fotoğraflar, Videolar): yeni yerine taşı.

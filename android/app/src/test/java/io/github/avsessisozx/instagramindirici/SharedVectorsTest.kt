@@ -37,6 +37,16 @@ class SharedVectorsTest {
             assertEquals(label, c.getString("describe"), p.describe().key)
         }
         assertTrue(cases.length() > 30)
+        val split = data.getJSONArray("split")
+        assertTrue(split.length() > 3)
+        for (i in 0 until split.length()) {
+            val c = split.getJSONObject(i)
+            assertEquals(c.getString("input"), strings(c.getJSONArray("output")), Links.split(c.getString("input")))
+        }
+        val multi = Links.parseForUi("nasa\nhttps://www.instagram.com/p/DAbc123XyZ/\nhttps://www.instagram.com/explore/")
+        assertEquals("multi", multi.getString("kind"))
+        assertEquals(3, multi.getInt("count"))
+        assertEquals(1, multi.getInt("bad"))
         val codes = data.getJSONArray("codes")
         for (i in 0 until codes.length()) {
             val c = codes.getJSONObject(i)

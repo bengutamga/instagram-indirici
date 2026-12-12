@@ -66,9 +66,7 @@ class Api(private val host: ApiHost) {
             }
 
             "/api/parse" -> {
-                val p = Links.parse(data?.optString("link", "") ?: "")
-                200 to JSONObject().put("ok", p.ok).put("kind", p.kind ?: JSONObject.NULL)
-                    .put("message", p.describe().toJson()).put("username", p.username)
+                200 to Links.parseForUi(data?.optString("link", "") ?: "")
             }
 
             "/api/settings" -> {
@@ -82,7 +80,14 @@ class Api(private val host: ApiHost) {
                 if (mode != Engine.MODE_SINGLE && mode != Engine.MODE_PROFILE) return err(400, msg("server.choose_mode"))
                 Core.saveSettings(Core.settings.merge(data?.optJSONObject("settings"), Core.languages()))
                 host.applyIdentity(Core.settings.identity)
-                val e = engine.start(Engine.Job(data?.optString("link", "") ?: "", mode, Core.settings))
+                val linkText = data?.optString("link", "") ?: ""
+                val arr = data?.optJSONArray("links")
+                val many = if (arr != null) (0 until minOf(arr.length(), 2000)).mapNotNull { arr.opt(it) as? String }.map { it.take(500) }
+                    else Links.split(linkText)
+                val update = data?.optBoolean("update", false) ?: false
+                val job = if (many.size > 1 || (update && many.isNotEmpty())) Engine.Job(linkText, mode, Core.settings, many, update)
+                    else Engine.Job(linkText, mode, Core.settings)
+                val e = engine.start(job)
                 if (e != null) return err(400, e)
                 host.requestNotificationPermission()
                 host.startDownloadService()

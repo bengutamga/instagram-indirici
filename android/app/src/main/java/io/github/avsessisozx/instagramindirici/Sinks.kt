@@ -45,6 +45,23 @@ class MediaStoreSink(private val ctx: Context) : MediaSink {
         }
     }
 
+    override fun setTime(relStem: String, ext: String, epochSec: Long) {
+        if (!validPostTime(epochSec)) return
+        val (dir, name) = split(relStem)
+        val names = if (ext.isNotEmpty()) listOf(name + ext) else KNOWN_EXTS.map { name + it }
+        val placeholders = names.joinToString(",") { "?" }
+        val values = ContentValues().apply { put(MediaStore.MediaColumns.DATE_TAKEN, epochSec * 1000) }
+        try {
+            resolver.update(
+                MediaStore.Files.getContentUri(MediaStore.VOLUME_EXTERNAL),
+                values,
+                "${MediaStore.MediaColumns.RELATIVE_PATH}=? AND ${MediaStore.MediaColumns.DISPLAY_NAME} IN ($placeholders) " +
+                    "AND (${MediaStore.MediaColumns.DATE_TAKEN} IS NULL OR ${MediaStore.MediaColumns.DATE_TAKEN}!=?)",
+                arrayOf(dir, *names.toTypedArray(), (epochSec * 1000).toString()),
+            )
+        } catch (e: Exception) { /* tarih yazılamazsa dosya yine de durur */ }
+    }
+
     override fun begin(relStem: String, ext: String, mime: String): PendingFile {
         val (dir, name) = split(relStem)
         val collection = if (mime.startsWith("video/")) MediaStore.Video.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
@@ -176,6 +193,12 @@ class FileSink(private val base: File) : MediaSink {
     }
 
     override fun exists(relStem: String, ext: String): Boolean = find(relStem, ext) != null
+
+    override fun setTime(relStem: String, ext: String, epochSec: Long) {
+        if (!validPostTime(epochSec)) return
+        val f = find(relStem, ext) ?: return
+        if (f.lastModified() / 1000 != epochSec) f.setLastModified(epochSec * 1000)
+    }
 
     override fun moveLegacy(oldRelStem: String, newRelStem: String, ext: String): Boolean {
         val old = find(oldRelStem, ext) ?: return false

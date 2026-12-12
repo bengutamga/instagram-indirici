@@ -94,6 +94,14 @@ class EngineTest {
         return snap
     }
 
+    private fun runJob(e: Engine, job: Engine.Job, timeoutMs: Long = 180_000): JSONObject {
+        assertNull(e.start(job))
+        val end = System.currentTimeMillis() + timeoutMs
+        while (e.running && System.currentTimeMillis() < end) Thread.sleep(50)
+        assertFalse("iş zamanında bitmedi", e.running)
+        return e.snapshot(0)
+    }
+
     private fun login() {
         set("autologin" to 1)
         val e = engine()
@@ -183,6 +191,46 @@ class EngineTest {
         val snap = run(engine(), "@yok.boyle.biri")
         assertEquals("error", snap.getString("phase"))
         assertEquals("browser.user_not_found", snap.getJSONObject("summary").getString("key"))
+    }
+
+    @Test
+    fun q1_severalLinksInOrderWithPostDates() {
+        TestHooks.accountWaitMs = 0L
+        try {
+            val links = listOf(profile, "https://www.instagram.com/explore/", "https://www.instagram.com/p/${code(2)}/")
+            val snap = runJob(engine(), Engine.Job("", Engine.MODE_SINGLE,
+                settings(limit = 3, stories = false, highlights = false, avatar = false), links))
+            assertEquals(snap.toString(), "done", snap.getString("phase"))
+            assertEquals(3, snap.getInt("queue_total"))
+            assertEquals(1, snap.getInt("queue_failed"))
+            val f = files()
+            assertTrue(f.toString(), f.any { it.startsWith("$profile/") })
+            // dosya tarihi = dosya adındaki gün (gönderi tarihi), indirildiği an değil
+            val day = Regex("/(\\d{4}-\\d{2}-\\d{2})_")
+            val fmt = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.ROOT).apply { timeZone = java.util.TimeZone.getTimeZone("UTC") }
+            val dated = f.filter { day.containsMatchIn(it) }
+            assertTrue(f.toString(), dated.isNotEmpty())
+            for (name in dated) {
+                val d = fmt.parse(day.find(name)!!.groupValues[1])!!.time
+                assertTrue(name, Math.abs(File(out, name).lastModified() - d) < 2 * 86_400_000L)
+            }
+        } finally { TestHooks.accountWaitMs = null }
+    }
+
+    @Test
+    fun q2_updateModeForcesHistoryAndOnlyNew() {
+        login()
+        TestHooks.accountWaitMs = 0L
+        try {
+            val s = settings(limit = 2, history = false, stories = false, highlights = false, avatar = false)
+            val links = listOf("https://www.instagram.com/$profile/")
+            val first = runJob(engine(), Engine.Job("", Engine.MODE_PROFILE, s, links, update = true), 300_000)
+            assertEquals(first.toString(), "done", first.getString("phase"))
+            assertTrue(first.toString(), first.getInt("files_done") > 10)
+            val second = runJob(engine(), Engine.Job("", Engine.MODE_PROFILE, s, links, update = true), 300_000)
+            assertEquals(second.toString(), "done", second.getString("phase"))
+            assertEquals(0, second.getInt("files_done"))
+        } finally { TestHooks.accountWaitMs = null }
     }
 
     @Test

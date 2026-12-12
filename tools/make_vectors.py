@@ -51,6 +51,17 @@ NAMING = [
 ]
 
 
+SPLIT_INPUTS = [
+    "",
+    "nasa",
+    "nasa\n@NASA\nhttps://www.instagram.com/natgeo/\n",
+    "  https://www.instagram.com/p/DAbc123XyZ/  \r\n\r\nmerhaba dünya\n@spacex\nhttps://instagram.com/p/DAbc123XyZ",
+    "https://www.instagram.com/reel/C1/ https://www.instagram.com/p/C2/?igsh=x",
+    "Şu gönderiye bak: https://www.instagram.com/p/DAbc123XyZ/?utm_source=ig_web_copy_link) güzel",
+    "site.com\nexample.tv",
+]
+
+
 def link_vectors():
     out = []
     for text in LINK_INPUTS:
@@ -65,7 +76,8 @@ def link_vectors():
         code = links.shortcode_from_id(pk)
         codes.append({"id": str(pk), "code": code, "back": links.id_from_shortcode(code)})
     codes.append({"id": "", "code": "", "back": links.id_from_shortcode(fi.shortcode(3394145943868104119) + "x" * 28)})
-    return {"parse": out, "codes": codes}
+    split = [{"input": t, "output": links.split_links(t)} for t in SPLIT_INPUTS]
+    return {"parse": out, "codes": codes, "split": split}
 
 
 def naming_vectors():

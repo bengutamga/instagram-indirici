@@ -25,7 +25,13 @@ interface MediaSink {
     fun readText(relPath: String): String? = null
     /** Varsa üzerine yazar. Yazılabildiyse true. */
     fun writeText(relPath: String, text: String): Boolean = false
+
+    /** Dosyanın tarihini gönderinin paylaşıldığı ana çeker (galeride doğru sırada dursun). epochSec: saniye. */
+    fun setTime(relStem: String, ext: String, epochSec: Long) {}
 }
+
+/** 2000'den önceki ya da boş tarih gönderi tarihi sayılmaz. */
+fun validPostTime(epochSec: Long): Boolean = epochSec >= 946684800L
 
 interface PendingFile {
     val stream: OutputStream
