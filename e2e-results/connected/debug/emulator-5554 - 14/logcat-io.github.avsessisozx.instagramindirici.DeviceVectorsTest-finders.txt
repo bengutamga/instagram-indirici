@@ -1,0 +1,12 @@
+12-12 17:07:16.256  4524  4553 I TestRunner: started: finders(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 17:07:16.259  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.262  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.265  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.271  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.285  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.298  1466  1552 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:07:16.300  1466  1552 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:07:16.301  1466  1552 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:07:16.322  1466  4430 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 17:07:16.326  1466  4430 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 17:07:16.328  4524  4553 I TestRunner: finished: finders(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

@@ -1,0 +1,9 @@
+12-12 17:07:16.183  4524  4553 I TestRunner: started: naming(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)
+12-12 17:07:16.187  1513  3507 I Icing   : Indexing done com.google.android.gms-apps
+12-12 17:07:16.194  1466  1552 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:07:16.196  1466  1552 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:07:16.199  4524  4553 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-12 17:07:16.231  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.232  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.238  1466  4075 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:07:16.250  4524  4553 I TestRunner: finished: naming(io.github.avsessisozx.instagramindirici.DeviceVectorsTest)

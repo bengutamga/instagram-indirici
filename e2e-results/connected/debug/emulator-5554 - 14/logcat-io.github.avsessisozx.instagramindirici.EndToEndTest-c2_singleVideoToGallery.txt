@@ -1,0 +1,578 @@
+12-12 17:08:09.323  4524  4553 I TestRunner: started: c2_singleVideoToGallery(io.github.avsessisozx.instagramindirici.EndToEndTest)
+12-12 17:08:09.324  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task NGA_READ_ONLY_LOGS_BASED_TOP_CONTACTS_NGA_PUSH.
+12-12 17:08:09.331  1852  2267 I A       : group apa_head_suggest not present without account in *
+12-12 17:08:09.338  1852  2324 I A       : Using proto config with mendel
+12-12 17:08:09.344  1852  2267 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.024S, appVersion = 13.17.16.23, status = NOT_FOUND, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT1M26.284S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT57.051S (THIRTY_SECONDS_TO_ONE_MINUTE))
+12-12 17:08:09.345  1852  2267 I A       : incrementApaDataDownloadStoreStatusNotFound(appVersion = 13.17.16.23, locale = *, groupName = apa_head_suggest, accountScoped = false, foundGroups = 0, status = 0, localGroupsAvailable = false)
+12-12 17:08:09.349   899   967 D EGL_emulation: app_time_stats: avg=2894.33ms min=2894.33ms max=2894.33ms count=1
+12-12 17:08:09.355   519  1752 I ImeTracker: com.google.android.apps.nexuslauncher:2e26efdf: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 17:08:09.355   519  1752 I ImeTracker: com.google.android.apps.nexuslauncher:2e26efdf: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:08:09.358  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 17:08:09.361  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 17:08:09.361  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-12 17:08:09.361  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 17:08:09.362  1852  2324 I A       : Using proto config with mendel
+12-12 17:08:09.373  1852  6416 I A       : Attempting to cache the data for corpora [21].
+12-12 17:08:09.376  1662  1944 I MediaProvider: Deleted 0 0 0 0 0 0 0 items on external due to io.github.avsessisozx.instagramindirici
+12-12 17:08:09.387  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 17:08:09.393  5222  5222 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f0cec97
+12-12 17:08:09.394  4524  4553 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:08:09.395   519   973 W InputManager-JNI: Input channel object 'cae0859 io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 17:08:09.405  1152  1152 D SearchTargetUtil:  query= size=15
+12-12 17:08:09.406  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nintendo switch weekly game updates,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=nintendo switch weekly game updates searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: bd1e79e8-2844-4952-9622-317140cfc510
+12-12 17:08:09.406  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=hagia sophia underground tunnels,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=hagia sophia underground tunnels searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 83057f4a-3984-4202-8f5f-e74f1adeeae0
+12-12 17:08:09.406  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=snow storm weather forecast,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=snow storm weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 0b26bdb2-fe38-4e89-b31e-ac376266b980
+12-12 17:08:09.406  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=boston celtics nba cup,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=boston celtics nba cup searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: d04215f2-d619-4921-819d-3df0e6df306c
+12-12 17:08:09.406  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa probe solar system edge,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=nasa probe solar system edge searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c52becb2-1c0e-49ae-908f-10b9e5f45720
+12-12 17:08:09.406  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=injustice 3 game,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=injustice 3 game searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: ac1223fb-61bd-4621-a2f4-770369dd4bed
+12-12 17:08:09.406  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=apple iphone settlement,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=apple iphone settlement searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 000bdf60-8344-4320-b42e-58aeef592140
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nvidia gaming pc deal costco,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=nvidia gaming pc deal costco searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 1fb57d39-b5f3-469f-8369-13964d99a193
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=falun gong shen yun,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=falun gong shen yun searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 43485552-0c34-454c-a54b-5ae30444f8d0
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nfr round 9 bull riding results,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=nfr round 9 bull riding results searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 19d3b5dd-3f0a-47ba-a79c-5242b203e2e9
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=covid variants,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=covid variants searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b136a04b-6dd4-4d46-b324-06ccccc3e44e
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=today wordle hints,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=today wordle hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e6f639f0-38d0-4e96-a53b-e8d918691ddc
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa voyager 1,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=nasa voyager 1 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c4d01bcc-562c-4c6a-a108-47856b5b369f
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=punch monkeys,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=punch monkeys searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 24e84db6-b762-40b1-9a58-721547215bd1
+12-12 17:08:09.407  1152  1152 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=billboard top kpop albums 2026,group_id=web91663,response_id=8a7e8cde-5e35-46e1-bb18-e850d83a732b,support_query_builder=false,} searchAction=billboard top kpop albums 2026 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: daef2083-f265-452c-a353-392510b0da99
+12-12 17:08:09.424   899   957 D SplashScreenView: Build android.window.SplashScreenView{a0e49cc V.E...... ......ID 0,0-0,0}
+12-12 17:08:09.424   899   957 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:08:09.424   899   957 D SplashScreenView: Branding: view: android.view.View{259c415 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:08:09.433   397   397 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:08:09.438  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task SYNC_TAPAS_ZERO_PREFIX_CACHE.
+12-12 17:08:09.440  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task UPLOAD_HOTWORD_SETTINGS.
+12-12 17:08:09.440  4524  4524 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@265724 in: PRE_ON_CREATE
+12-12 17:08:09.440  4524  4524 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 17:08:09.442  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task PCP_V1_BACKGROUND_REFRESH.
+12-12 17:08:09.443  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task FETCH_ADVERTISING_INFO.
+12-12 17:08:09.455  1852  6415 E PCP.BackgroundTask: Missing PCP TNG entry point binding, or zero state response to PCP is not enabled.
+12-12 17:08:09.463  4524  4524 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 17:08:09.476  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task GELLER_CORE_REFRESH_TASK.
+12-12 17:08:09.479  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task GELLER_OPA_REFRESH_TASK.
+12-12 17:08:09.494  4524  4524 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@265724 in: CREATED
+12-12 17:08:09.494  4524  4524 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@265724
+12-12 17:08:09.495  4524  4524 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@265724 in: STARTED
+12-12 17:08:09.496  4524  4524 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@265724
+12-12 17:08:09.497  4524  4524 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@265724 in: RESUMED
+12-12 17:08:09.497  4524  4524 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@265724
+12-12 17:08:09.504  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task GELLER_PKG_REFRESH_TASK.
+12-12 17:08:09.505  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task GELLER_PKG_ENTITIES_REFRESH_TASK.
+12-12 17:08:09.505  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task MDD_CELLULAR_CHARGING_TASK.
+12-12 17:08:09.506  1852  2606 I A       : Attempting to cache the data for corpora [81, 22, 55, 49, 33, 32, 12].
+12-12 17:08:09.508  1852  6423 I A       : Attempting to cache the data for corpora [21].
+12-12 17:08:09.528  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task LEGACY_NOW_SYNC.
+12-12 17:08:09.532  1852  6410 I A       : No accounts found for [PKG_ENTITIES], not syncing anything.
+12-12 17:08:09.546  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task GELLER_REFRESH_TASK.
+12-12 17:08:09.547  1852  6405 I A       : Attempting to cache the data for corpora [].
+12-12 17:08:09.563  1852  6418 I A       : #fetchAndUpdateConfigurationInternal
+12-12 17:08:09.570  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task MDD_WIFI_CHARGING_TASK.
+12-12 17:08:09.571  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task MDD_MAINTENANCE_TASK.
+12-12 17:08:09.573   519   608 W ziparchive: Unable to open '/data/app/~~RgfH9KbcdidN0T51iJZlng==/io.github.avsessisozx.instagramindirici-7xt4bsM8Mf1bZkxKiEdyZA==/base.dm': No such file or directory
+12-12 17:08:09.573   519   608 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici/.MainActivity for user 0: +169ms
+12-12 17:08:09.576  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task MDD_CHARGING_TASK.
+12-12 17:08:09.579  1852  6423 E SingleDataFileGroupPop: Failed to add file group
+12-12 17:08:09.579  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_AUTH_TOKENS.
+12-12 17:08:09.590   899   956 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@abc36b8
+12-12 17:08:09.591  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_NOW_CONFIGURATION.
+12-12 17:08:09.592  1852  6405 E SingleDataFileGroupPop: Failed to add file group
+12-12 17:08:09.592   519   970 W InputManager-JNI: Input channel object '7f044f3 Splash Screen io.github.avsessisozx.instagramindirici (client)' was disposed without first being removed with the input manager!
+12-12 17:08:09.596  1152  2091 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 17:08:09.598  1152  1183 I IPCThreadState: oneway function results for code 2 on binder at 0x7f41d87d74e0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 17:08:09.601  1852  6419 E SingleDataFileGroupPop: Failed to add file group
+12-12 17:08:09.603  1087  1387 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:08:09.603  1087  1387 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:08:09.604  1152  1235 I ImeTracker: com.google.android.apps.nexuslauncher:e2e2be81: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 17:08:09.605   519   970 I ImeTracker: com.google.android.apps.nexuslauncher:e2e2be81: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:08:09.611  1852  2702 I PBSessionCacheImpl: Deleted sessionId[8146979233769649] from persistence.
+12-12 17:08:09.623  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.623   519  1907 I ImeTracker: io.github.avsessisozx.instagramindirici:b4cbedde: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 17:08:09.623   519  1907 I ImeTracker: io.github.avsessisozx.instagramindirici:b4cbedde: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 17:08:09.624  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 17:08:09.626  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 17:08:09.627  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.instagramindirici fieldId=0 fieldName=null extras=null}, false)
+12-12 17:08:09.627  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 17:08:09.630  1575  1575 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 17:08:09.631  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.631  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task REFRESH_SEARCH_HISTORY.
+12-12 17:08:09.632  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.632  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.633  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.634  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.634  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.634  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.635  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.635  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.635  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.635  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.636  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.636  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.636  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.669  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.672  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.672  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.672  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.673  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.673  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.673  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.674  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.674  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.675  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.677  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.677  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.688  1852  6419 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@930a12d} with executor MoreExecutors.directExecutor()
+12-12 17:08:09.688  1852  6419 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.mdi.download.gs.s(PG:1)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.mdi.download.gs.g(PG:2)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.apps.gsa.staticplugins.bw.a.a(PG:1)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.gsa.k.a.i.apply(PG:2)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 17:08:09.688  1852  6419 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 17:08:09.688  1852  6419 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+12-12 17:08:09.688  1852  6419 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 17:08:09.688  1852  6419 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 17:08:09.688  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.688  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.688  1852  6419 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.690  1852  6410 I A       : Starting new batch; batchId=1 corpus=1004
+12-12 17:08:09.692  1852  6423 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@71d407b} with executor MoreExecutors.directExecutor()
+12-12 17:08:09.692  1852  6423 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.mdi.download.gs.s(PG:1)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.mdi.download.gs.g(PG:3)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.apps.gsa.staticplugins.bw.a.a(PG:1)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.gsa.k.a.i.apply(PG:2)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 17:08:09.692  1852  6423 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 17:08:09.692  1852  6423 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+12-12 17:08:09.692  1852  6423 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 17:08:09.692  1852  6423 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 17:08:09.694  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.694  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.694  1852  6423 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.695  1852  6423 I A       : Download file group for language pack: en-US
+12-12 17:08:09.697  1852  6423 W A       : Locale en-US is not compatible, please check manifest exists
+12-12 17:08:09.701  1852  6423 I A       : Using proto config with mendel
+12-12 17:08:09.701  1852  6423 I A       : Using proto config with mendel
+12-12 17:08:09.701  1852  6423 I A       : Using proto config with mendel
+12-12 17:08:09.701  1852  6423 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.701  1852  6423 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.701  1852  6423 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.701  1852  6423 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.701  1852  6423 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.701  1852  6423 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.701  1852  6423 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.701  1852  6423 I A       : Using proto config with mendel
+12-12 17:08:09.702  1852  6423 I A       : Using proto config with mendel
+12-12 17:08:09.702  1852  6423 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.702  1852  6423 I A       : Using proto config with mendel
+12-12 17:08:09.702  1852  6423 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.702  1852  6423 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.702  1852  6423 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.703  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.703  1852  6419 I A       : Download file group for language pack: en-US
+12-12 17:08:09.703  1852  6419 W A       : Locale en-US is not compatible, please check manifest exists
+12-12 17:08:09.703  1852  6419 I A       : Using proto config with mendel
+12-12 17:08:09.703  1852  6419 I A       : Using proto config with mendel
+12-12 17:08:09.704  1852  6419 I A       : Using proto config with mendel
+12-12 17:08:09.704  1852  6419 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.704  1852  6419 I A       : Using proto config with mendel
+12-12 17:08:09.704  1852  6419 I A       : Using proto config with mendel
+12-12 17:08:09.704  1852  6419 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.704  1852  6419 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.704  1852  6419 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.705  1852  3598 W LocationOracle: getBestLocation(): no location is available
+12-12 17:08:09.705  1852  6421 I A       : Joining existing batch; batchId=1 corpus=1015
+12-12 17:08:09.705  1852  2606 I A       : Joining existing batch; batchId=1 corpus=1014
+12-12 17:08:09.705  1852  6420 I A       : Joining existing batch; batchId=1 corpus=1008
+12-12 17:08:09.705  1852  2134 I A       : Joining existing batch; batchId=1 corpus=1015
+12-12 17:08:09.705  1852  6422 I A       : Joining existing batch; batchId=1 corpus=1014
+12-12 17:08:09.706  1852  6410 I A       : Joining existing batch; batchId=1 corpus=1004
+12-12 17:08:09.706  1852  6415 I A       : Joining existing batch; batchId=1 corpus=1008
+12-12 17:08:09.706  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.706  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.707  1852  6405 E d       : RuntimeException while executing runnable cb{com.google.apps.tiktok.tracing.ej@7e2a6ae} with executor MoreExecutors.directExecutor()
+12-12 17:08:09.707  1852  6405 E d       : java.lang.NullPointerException: Attempt to read from field 'java.lang.String com.google.android.libraries.mdi.download.ae.b' on a null object reference in method 'void com.google.android.libraries.mdi.download.h.bq.gH(java.lang.Object)'
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.mdi.download.h.bq.gH(PG:2)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.apps.tiktok.tracing.ej.gH(PG:2)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.common.util.concurrent.cb.run(PG:7)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.common.util.concurrent.d.i(PG:1)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.common.util.concurrent.d.iq(PG:5)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.common.util.concurrent.ci.t(PG:1)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.mdi.download.h.bu.b(PG:26)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.mdi.download.gs.p(PG:3)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.mdi.download.gs.g(PG:4)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.apps.gsa.staticplugins.bw.a.a(PG:1)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.gsa.k.a.i.apply(PG:2)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.common.util.concurrent.h.e(PG:2)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.common.util.concurrent.j.run(PG:9)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-12 17:08:09.707  1852  6405 E d       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 17:08:09.707  1852  6405 E d       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.i.i.run(PG:2)
+12-12 17:08:09.707  1852  6405 E d       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-12 17:08:09.707  1852  6405 E d       : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 17:08:09.707  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.707  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.707  1852  6405 E PhFileGroupPop: Failed to add file group
+12-12 17:08:09.707  1852  2134 I A       : Joining existing batch; batchId=1 corpus=1015
+12-12 17:08:09.707  1852  6405 I A       : Download file group for language pack: en-US
+12-12 17:08:09.707  1852  6405 W A       : Locale en-US is not compatible, please check manifest exists
+12-12 17:08:09.707  1852  6405 I A       : Using proto config with mendel
+12-12 17:08:09.707  1852  6405 I A       : Using proto config with mendel
+12-12 17:08:09.707  1852  6415 I A       : Joining existing batch; batchId=1 corpus=1004
+12-12 17:08:09.707  1852  6422 I A       : Joining existing batch; batchId=1 corpus=1014
+12-12 17:08:09.709  1852  6410 I A       : Joining existing batch; batchId=1 corpus=1008
+12-12 17:08:09.710  1852  6419 I A       : Using proto config with mendel
+12-12 17:08:09.710  1852  6419 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.712  1852  6419 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.712  1852  6419 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.712  1852  6419 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.712  1852  6419 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.712  1852  6419 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.712  1852  6419 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.713  1852  6405 I A       : Using proto config with mendel
+12-12 17:08:09.713  1852  6405 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.713  1852  6405 I A       : Using proto config with mendel
+12-12 17:08:09.713  1852  6405 I A       : Using proto config with mendel
+12-12 17:08:09.713  1852  6405 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.713  1852  6405 I A       : Using proto config with mendel
+12-12 17:08:09.713  1852  6405 I A       : Merging legacy hotword config map with new proto.
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: cmn-Hant-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: id-ID modelPrefix: x_google Location:cfffcc1a4c1c084c003c8eb27f73d770 isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Adding from config to map. Locale: ko-KR modelPrefix: x_google Location:0b132163a2eb2c1194b202067475724b isSpeakerIdSupported: true
+12-12 17:08:09.713  1852  6405 I A       : Skipping. Expected model: 2 Found: 1
+12-12 17:08:09.714  1852  6405 I A       : Adding from config to map. Locale: zh-TW modelPrefix: x_google Location:4e7cae00daee30ec565c34e3aa67a51f isSpeakerIdSupported: true
+12-12 17:08:09.714  1852  6405 I HotwordModelPopulator: #updateHotwordFileGroup group name: hotword_model_en-US_okhey, raw locale: en-US, locale: en-US
+12-12 17:08:09.753  1852  2267 I A       : NGA Sync: MDD Task: MDD.MAINTENANCE.PERIODIC.GCM.TASK done.
+12-12 17:08:09.753  1852  2267 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
+12-12 17:08:09.754  1852  2168 I A       : Refresh account policy.
+12-12 17:08:09.755  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.755  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.755  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.755  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.757  5356  5431 D TrafficStats: tagSocket(84) with statsTag=0x30001803, statsUid=-1
+12-12 17:08:09.772  1852  6418 D PhFileGroupPop: Added file groups assistant_appintegration_appactions_config
+12-12 17:08:09.782  1852  3598 E A       : unrecognized content type: text/html; charset=UTF-8
+12-12 17:08:09.788  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task RESTORE_SPEAKER_MODEL.
+12-12 17:08:09.789  1852  6418 D PhFileGroupPop: Added file groups fedass_policy_config_group
+12-12 17:08:09.790  1852  6418 D PhFileGroupPop: Added file groups assistant_appintegration_appactions_config
+12-12 17:08:09.790  1852  6418 D PhFileGroupPop: Added file groups fedass_policy_config_group
+12-12 17:08:09.791  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.791  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.791  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.791  1852  6418 D PhFileGroupPop: Added file groups assistant_appintegration_appactions_config
+12-12 17:08:09.795  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task TNG_DISCOVER_CLEANUP.
+12-12 17:08:09.797  1852  2324 I A       : Using proto config with mendel
+12-12 17:08:09.797  1852  2324 I A       : Using proto config with mendel
+12-12 17:08:09.798  1852  3598 I A       : Canceling restore - user account is null
+12-12 17:08:09.799  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.799  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.799  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.799  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.800  1852  2324 I TngDiscoverClean: Trying to cleanup TNG:Discover flag change
+12-12 17:08:09.800  1852  2324 I TngDiscoverClean: Starting FeedSync in TNG:Discover
+12-12 17:08:09.804  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task UPDATE_GSERVICES_CONFIG.
+12-12 17:08:09.805  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.805  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.805  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.807  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task TNG_MINUS_ONE_SYNC.
+12-12 17:08:09.807  1852  3598 I A       : Updating Gservices keys
+12-12 17:08:09.810  1852  2324 I TngMinusOneSync: Syncing TNG:-1
+12-12 17:08:09.810  1852  2324 W TngMinusOneSync: TNG state changed: FIRST_ENROLLED
+12-12 17:08:09.810  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.810  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.810  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.810  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.812  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task TNG_VOICE_SEARCH_SYNC.
+12-12 17:08:09.814  1852  2324 I TngVoiceSearchSync: Syncing TNG:VoiceSearch
+12-12 17:08:09.819  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.819  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.819  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.819  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.821  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task UPDATE_LAUNCHER_SHORTCUT.
+12-12 17:08:09.823  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.823  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.823  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.823  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.831  1852  1852 I BgTaskExecutorImpl: Starting PERIODIC background task UPDATE_LANGUAGE_PACKS.
+12-12 17:08:09.833  1852  6419 I A       : Skip LanguagePack auto-update because controller is uninitialized.
+12-12 17:08:09.838  1852  2169 I LanguagePackUpdateContr: Queuing language pack download for: en-US
+12-12 17:08:09.840  1852  6418 D PhFileGroupPop: Added file groups tapas_cortex
+12-12 17:08:09.841  1852  6418 D PhFileGroupPop: Added file groups tapas_cortex
+12-12 17:08:09.841  1852  1852 I LanguagePackUpdateContr: #finishInitRunnable run
+12-12 17:08:09.842  1852  2702 I LanguagePackUpdateContr: Proceeding with download, not active: soda-en-US-v1001
+12-12 17:08:09.842  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.842  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.842  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.843  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.844  1852  6418 D PhFileGroupPop: Added file groups fedass_policy_config_group
+12-12 17:08:09.845  1852  6418 D PhFileGroupPop: Added file groups tapas_cortex
+12-12 17:08:09.848  1852  2168 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.849  1852  2165 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.849  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.849  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.849  1852  2324 W SearchServiceCore: Abort, client detached.
+12-12 17:08:09.849  1852  2169 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.849  1852  2150 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.850  1852  2169 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.851  1852  2165 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.851  1852  2165 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.851  1852  2150 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.851  1852  2150 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.851  1852  2169 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.854   334  6428 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 17:08:09.856  1852  2150 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.856  1852  2150 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.856  1852  2168 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.857  1852  2168 I MicroModelsUtil: #getHotwordModelFromMobstore [mobstoreUri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797095231681]
+12-12 17:08:09.857  1852  2165 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.857  1852  2169 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.858  1852  2150 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.862  1852  2168 I HotwordModelPopulator: Updated file group for locale 'hotword_model_en-US_okhey' from location: https://www.gstatic.com/android-search/hotword/x_google/975058821313279e27b2c3f04de0beef/hotword.data. Download already finished.
+12-12 17:08:09.864   334  6430 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:08:09.864   334  6430 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77cd54a36df0
+12-12 17:08:09.864   334  6430 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:08:09.864   334  6429 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:08:09.864   334  6429 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77cd54a375d0
+12-12 17:08:09.864   334  6429 I resolv  : doQuery: rcode=3, ancount=0, return value=107
+12-12 17:08:09.867  1981  6431 D DownloadManager: [15] Starting
+12-12 17:08:09.888   334  6432 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10086 0}
+12-12 17:08:09.889   334  6433 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 17:08:09.896   334  6434 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 17:08:09.896   334  6434 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77cd54a33490
+12-12 17:08:09.896   334  6434 I resolv  : doQuery: rcode=0, ancount=8, return value=159
+12-12 17:08:09.900   334  6433 I resolv  : res_nsend: used send_dg 255 terrno: 0
+12-12 17:08:09.900   334  6433 I resolv  : doQuery: rcode=0, ancount=8, return value=255
+12-12 17:08:09.901  1981  6431 D TrafficStats: tagSocket(74) with statsTag=0xffffff01, statsUid=10132
+12-12 17:08:10.157  1087  1087 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 17:08:10.157  1087  1087 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 17:08:10.157  1113  1113 D CarrierSvcBindHelper: onPackageModified: com.google.android.googlequicksearchbox
+12-12 17:08:10.160   899   899 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-12 17:08:10.160  1113  1113 D CarrierSvcBindHelper: No carrier app for: 0
+12-12 17:08:10.161   901  3666 I PermissionControllerServiceImpl: Updating user sensitive for uid 10132
+12-12 17:08:10.161   519   678 I RoleService: Granting default roles...
+12-12 17:08:10.165   519   689 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-12 17:08:10.170  1113  1400 D ImsResolver: maybeAddedImsService, packageName: com.google.android.googlequicksearchbox
+12-12 17:08:10.177   899   959 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-12 17:08:10.178   899   959 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-12 17:08:10.178   899   959 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-12 17:08:10.178   899   959 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-12 17:08:10.179   899   959 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-12 17:08:10.179   899   959 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-12 17:08:10.179   899   959 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-12 17:08:10.179   899   959 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-12 17:08:10.180   899   959 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-12 17:08:10.180   899   959 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-12 17:08:10.180   899   959 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-12 17:08:10.182   901  6093 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-12 17:08:10.183   901  6093 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-12 17:08:10.183   901  6093 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-12 17:08:10.183   901  6093 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-12 17:08:10.194  1706  1706 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.googlequicksearchbox.
+12-12 17:08:10.195  1706  3260 I AiAiEcho: AppIndexer Package:[com.google.android.googlequicksearchbox] UserProfile:[0] Enabled:[true].
+12-12 17:08:10.195  1706  3260 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.googlequicksearchbox], userId:[0], reason:[package is updated.].
+12-12 17:08:10.219   519  1777 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 17:08:10.294  1662  1944 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:08:10.294  1662  1944 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:08:10.295  1662  1944 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:08:10.295  1662  1944 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 17:08:10.299  1662  1944 I MediaProvider: Open with lower FS for /storage/emulated/0/DCIM/Instagram/sahte.kisi/Reels/.pending-1797700090-2025-10-08_Gönderi 1_C8vOfxsY0Yp.mp4. Uid: 10192
+12-12 17:08:10.308  1662  1944 D MediaProvider: Moving /storage/emulated/0/DCIM/Instagram/sahte.kisi/Reels/.pending-1797700090-2025-10-08_Gönderi 1_C8vOfxsY0Yp.mp4 to /storage/emulated/0/DCIM/Instagram/sahte.kisi/Reels/2025-10-08_Gönderi 1_C8vOfxsY0Yp.mp4
+12-12 17:08:10.315  5293  5329 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+12-12 17:08:10.326  5293  5501 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+12-12 17:08:10.344   462  4754 W MPEG4Extractor: Identified supported mpeg4 through LegacySniffMPEG4.
+12-12 17:08:10.355   462  4754 W MPEG4Extractor: Identified supported mpeg4 through LegacySniffMPEG4.
+12-12 17:08:10.368  1662  1944 W MediaProvider: Ignoring mutation of datetaken from io.github.avsessisozx.instagramindirici
+12-12 17:08:10.414  5293  5329 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+12-12 17:08:10.430  5293  6147 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 24 uptime_millis: 24 exec_start_elapsed_seconds: 115 [CONTEXT service_id=218 ]
+12-12 17:08:10.430  1706  2177 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:08:10.432  1706  2177 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:08:10.442   899   967 D EGL_emulation: app_time_stats: avg=273.32ms min=4.69ms max=905.85ms count=4
+12-12 17:08:10.460  1706  2177 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:08:10.460  1706  2177 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:08:10.490   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:10.498   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:10.597   519   600 I system_server: Background young concurrent copying GC freed 367006(13MB) AllocSpace objects, 28(1784KB) LOS objects, 29% free, 35MB/51MB, paused 6.214ms,86us total 99.740ms
+12-12 17:08:10.662  4524  4593 D EGL_emulation: app_time_stats: avg=120.24ms min=5.53ms max=383.95ms count=9
+12-12 17:08:10.665  4115  4265 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@f5aeff3
+12-12 17:08:10.732  1852  6418 I A       : Scheduled one-off task for batch; batchId=1 taskId=-1000006 corpora=[1004,1008,1014,1015]
+12-12 17:08:10.735  5293  6438 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 17:08:10.743   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:10.745  1852  6418 I A       : Pending callbacks: 1
+12-12 17:08:10.746  5293  5361 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:08:10.747   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:10.765  5356  5402 W Icing   : Package com.google.android.googlequicksearchbox targets Android P and isn't allowed to use AppDataSearch indexing API
+12-12 17:08:10.766  5293  6437 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:08:10.788  5293  5361 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:08:10.826  5356  5402 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 17:08:10.832  5356  5402 I Icing   : Indexing done com.google.android.gms-apps
+12-12 17:08:10.854  5356  5402 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 17:08:10.866  5356  5402 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 17:08:10.913  2540  3804 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$WorkerThreadHandler.handleMessage:221 executing task com.android.voicemail.impl.ActivationTask@5fb301 [CONTEXT enable_persistent_logger=true ]
+12-12 17:08:10.914  2540  2540 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_ACTIVATION_STARTED
+12-12 17:08:10.919  2540  3804 I DialerPreOMigrationHandler: com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
+12-12 17:08:10.926  2540  3804 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.isCarrierAppInstalled:637 carrier app not installed in this device [CONTEXT ratelimit_period="1 MINUTES [skipped: 4]" ]
+12-12 17:08:10.926  2540  3804 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-12 17:08:10.928  2540  3804 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-12 17:08:10.959  2540  3539 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 35]" ]
+12-12 17:08:10.960  2540  3539 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 17]" ]
+12-12 17:08:10.981  2540  3539 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:08:10.982  2540  3539 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-12 17:08:10.984  2540  3804 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-12 17:08:10.985  2540  3804 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.updateVoicemailsWithIccId:477 conversion disabled [CONTEXT enable_persistent_logger=true ]
+12-12 17:08:10.986  2540  3804 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-12 17:08:10.988  2540  3804 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-12 17:08:10.990  2540  3804 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-12 17:08:11.009  2540  3539 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 17:08:11.009  2540  3539 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-12 17:08:11.015  2540  3804 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:339 sending an activation request [CONTEXT enable_persistent_logger=true ]
+12-12 17:08:11.025  1113  5166 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-12 17:08:11.026  1113  5166 D SmsNumberUtils: destAddr is not formatted.
+12-12 17:08:11.026  1113  5166 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-12 17:08:11.038  2540  3804 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: CVVM_SEND_VVM_SMS
+12-12 17:08:11.067  5293  5293 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-12 17:08:11.256   519  2715 I WifiService: releaseWifiLock uid=10192
+12-12 17:08:11.300  5356  5356 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-12 17:08:11.410   334   359 I netd    : tetherGetStats() -> {[]} <1.38ms>
+12-12 17:08:11.417   334   359 I netd    : bandwidthSetGlobalAlert(2097152) <0.14ms>
+12-12 17:08:11.421   334   359 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.56ms>
+12-12 17:08:11.421   334   359 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.34ms>
+12-12 17:08:11.428   334   359 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.29ms>
+12-12 17:08:11.429   334   359 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.21ms>
+12-12 17:08:11.430   519   898 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:519/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3439801 ] accessLevel:3
+12-12 17:08:11.431   519   818 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:519/1000(android) for DataUsageRequest [ requestId=11, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3436566 ] accessLevel:3
+12-12 17:08:11.444  1706  2177 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:08:11.446   334   359 I netd    : tetherGetStats() -> {[]} <0.44ms>
+12-12 17:08:11.446  1706  2177 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:08:11.454   899   967 D EGL_emulation: app_time_stats: avg=125.57ms min=5.68ms max=452.15ms count=8
+12-12 17:08:11.537  2540  2540 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-12 17:08:11.685   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:11.693   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:11.708   901  3241 I PermissionControllerServiceImpl: Updating user sensitive for uid 10154
+12-12 17:08:11.710  1113  1113 D CarrierSvcBindHelper: onPackageModified: com.google.android.contacts
+12-12 17:08:11.710  1113  1113 D CarrierSvcBindHelper: No carrier app for: 0
+12-12 17:08:11.712   519   689 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-12 17:08:11.714   899   959 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-12 17:08:11.728  1087  1087 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 17:08:11.728  1087  1087 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-12 17:08:11.736   899   899 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-12 17:08:11.739   899   959 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-12 17:08:11.746  1113  1400 D ImsResolver: maybeAddedImsService, packageName: com.google.android.contacts
+12-12 17:08:11.746   899   959 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-12 17:08:11.751   899   959 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-12 17:08:11.751   899   959 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-12 17:08:11.752   899   959 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-12 17:08:11.752   899   959 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-12 17:08:11.753   899   959 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-12 17:08:11.754   899   959 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-12 17:08:11.754   899   959 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-12 17:08:11.755   899   959 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-12 17:08:11.757   519   617 E system_server: No package ID 7f found for resource ID 0x7f080107.
+12-12 17:08:11.757   519   617 E system_server: No package ID 7f found for resource ID 0x7f150560.
+12-12 17:08:11.760  1706  1706 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.contacts.
+12-12 17:08:11.761  1706  3080 I AiAiEcho: AppIndexer Package:[com.google.android.contacts] UserProfile:[0] Enabled:[true].
+12-12 17:08:11.762  1706  3080 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.contacts], userId:[0], reason:[package is updated.].
+12-12 17:08:12.091   519  2715 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 17:08:12.143  4524  4593 D EGL_emulation: app_time_stats: avg=42.27ms min=5.53ms max=755.77ms count=33
+12-12 17:08:12.180  1662  6436 W MediaProvider: Ignoring mutation of datetaken from io.github.avsessisozx.instagramindirici
+12-12 17:08:12.205  4115  4265 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@f5aeff3
+12-12 17:08:12.221  5293  6449 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-12 17:08:12.223  5293  5332 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:08:12.226  5293  5332 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 17:08:12.243  5356  5396 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 17:08:12.248  5293  6450 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-12 17:08:12.254  5356  5396 I Icing   : Indexing done com.google.android.gms-apps
+12-12 17:08:12.256  5356  5396 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 17:08:12.260  5356  5396 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 17:08:12.292  1706  2177 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:08:12.293  1706  2177 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:08:12.302  1706  2177 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 17:08:12.303  1706  2177 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 17:08:12.343  1662  6436 I MediaProvider: Deleted 0 0 0 1 0 0 0 items on external due to io.github.avsessisozx.instagramindirici
+12-12 17:08:12.353   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:12.356   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:12.363   899   957 D SplashScreenView: Build android.window.SplashScreenView{7333fe2 V.E...... ......ID 0,0-0,0}
+12-12 17:08:12.363   899   957 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 17:08:12.363   899   957 D SplashScreenView: Branding: view: android.view.View{9153f73 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 17:08:12.365  4524  4524 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@265724 in: PAUSED
+12-12 17:08:12.365  4524  4524 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@265724
+12-12 17:08:12.383   397   397 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:08:12.446  5222  5242 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 17:08:12.559   899   967 D EGL_emulation: app_time_stats: avg=155.69ms min=2.42ms max=581.75ms count=7
+12-12 17:08:12.560   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:12.562  5293  5501 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 117 [CONTEXT service_id=218 ]
+12-12 17:08:12.570   899   959 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 17:08:12.572   334   359 I netd    : tetherGetStats() -> {[]} <0.37ms>
+12-12 17:08:12.574   519   608 W ziparchive: Unable to open '/data/app/~~GsT1p0avv3XVWG0vHdB0YA==/io.github.avsessisozx.instagramindirici.test-N2pvWeFgMXDXltvIMfP1nA==/base.dm': No such file or directory
+12-12 17:08:12.575   519   608 I ActivityTaskManager: Displayed io.github.avsessisozx.instagramindirici.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +225ms
+12-12 17:08:12.583   397   397 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 17:08:12.588  1087  1387 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:08:12.589  1087  1387 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-12 17:08:12.592  5293  5501 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 96 uptime_millis: 96 exec_start_elapsed_seconds: 117 [CONTEXT service_id=218 ]
+12-12 17:08:12.597   334   359 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-12 17:08:12.613   519  1689 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 17:08:12.614  4524  4524 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@265724 in: STOPPED
+12-12 17:08:12.621  1152  2091 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=25, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@7593e41
+12-12 17:08:12.629  4524  4524 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.avsessisozx.instagramindirici.MainActivity@265724
+12-12 17:08:12.644   334   359 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.62ms>
+12-12 17:08:12.645   334   359 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.43ms>
+12-12 17:08:12.665  1852  1852 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 17:08:12.671  4524  4524 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-12 17:08:12.676  4524  4524 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.instagramindirici.MainActivity@265724 in: DESTROYED
+12-12 17:08:12.676  4524  4524 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 17:08:12.677  4524  4553 I TestRunner: finished: c2_singleVideoToGallery(io.github.avsessisozx.instagramindirici.EndToEndTest)
